@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "items": [
   {
    "id": "n20261128a",
@@ -26,6 +26,60 @@
     "c": "Begrijpen: de aanvallers kraakten geen wachtwoord, ze gebruikten toegangstokens die al open stonden. Volgens de pers verving SAP zijn ondertekeningssleutels en beperkte het de toegang tot GitHub. Een rol van AI is niet bevestigd.",
     "r": "Nadenken: zelfs een softwarereus trapt in gestolen toegang. Ook in jouw kmo zijn open tokens en koppelingen (AI-tools, Google, Microsoft, GitHub) een toegangspoort.",
     "a": "Actie: kijk welke apps en AI-tools gekoppeld zijn aan je Google- of Microsoft-account en verwijder wat je niet meer gebruikt."
+   }
+  },
+  {
+   "id": "n20261129a",
+   "d": "2026-11-26",
+   "s": "microsoft",
+   "imp": 2,
+   "t": "Microsoft 365 : les apps People, Files et Calendar s'arrêtent le 16 décembre",
+   "sum": "Microsoft retire les trois apps « Companion » installées d'office sur les PC Windows 11 avec Microsoft 365 Business ou Enterprise. Elles ne marcheront plus à partir du 16 décembre 2026. Selon Windows Latest, Microsoft reconnaît qu'elles consommaient beaucoup de mémoire.",
+   "c": "Comprendre : ces petites apps, avec Copilot intégré, servaient à chercher un collègue, un fichier ou un rendez-vous depuis la barre des tâches. Microsoft dit que les supprimer n'efface aucune donnée : tout reste dans Outlook, Teams et OneDrive.",
+   "r": "Réfléchir : si tes employés les utilisent, ils verront une app qui ne répond plus. C'est aussi l'occasion de libérer de la mémoire sur des PC un peu justes.",
+   "a": "Agir : désinstalle People, Files et Calendar (Microsoft 365) de tes PC avant le 16 décembre, et dis à ton équipe d'utiliser Outlook et Teams à la place.",
+   "url": "https://windowslatest.com/2026/11/26/a-lot-of-memory-and-issues-microsoft-reveals-why-its-force-installed-copilot-filled-microsoft-365-apps-are-being-removed-from-windows-11-saying-they-came-at-a-very-high-cost",
+   "src": "Windows Latest",
+   "en": {
+    "t": "Microsoft 365: the People, Files and Calendar apps stop on 16 December",
+    "sum": "Microsoft is retiring the three \"Companion\" apps installed by default on Windows 11 PCs with Microsoft 365 Business or Enterprise. They will stop working on 16 December 2026. According to Windows Latest, Microsoft admits they used a lot of memory.",
+    "c": "Understand: these small apps, with Copilot built in, let you find a colleague, a file or a meeting from the taskbar. Microsoft says removing them deletes no data: everything stays in Outlook, Teams and OneDrive.",
+    "r": "Think: if your staff use them, they will see an app that no longer responds. It is also a chance to free up memory on PCs that are a bit tight.",
+    "a": "Act: uninstall People, Files and Calendar (Microsoft 365) from your PCs before 16 December, and tell your team to use Outlook and Teams instead."
+   },
+   "nl": {
+    "t": "Microsoft 365: de apps People, Files en Calendar stoppen op 16 december",
+    "sum": "Microsoft schrapt de drie \"Companion\"-apps die standaard op Windows 11-pc's met Microsoft 365 Business of Enterprise stonden. Vanaf 16 december 2026 werken ze niet meer. Volgens Windows Latest geeft Microsoft toe dat ze veel geheugen gebruikten.",
+    "c": "Begrijpen: met deze kleine apps, met ingebouwde Copilot, zocht je vanuit de taakbalk een collega, een bestand of een afspraak. Microsoft zegt dat verwijderen geen gegevens wist: alles blijft in Outlook, Teams en OneDrive.",
+    "r": "Nadenken: gebruiken je medewerkers ze, dan zien ze binnenkort een app die niet meer reageert. Het is ook een kans om geheugen vrij te maken op krappe pc's.",
+    "a": "Actie: verwijder People, Files en Calendar (Microsoft 365) van je pc's vóór 16 december en laat je team Outlook en Teams gebruiken."
+   }
+  },
+  {
+   "id": "n20261129b",
+   "d": "2026-11-26",
+   "s": "openai",
+   "imp": 1,
+   "t": "Allemagne : OpenAI attaqué en justice pour la résiliation et les prix de ChatGPT",
+   "sum": "La Verbraucherzentrale Brandenburg, une association de consommateurs allemande, a porté plainte contre OpenAI le 23 novembre. Elle vise le bouton de résiliation de ChatGPT et une clause qui permet à OpenAI de changer ses prix quand il le veut.",
+   "c": "Comprendre : selon l'association, résilier ChatGPT est plus compliqué que s'abonner, et la clause de prix est trop vague. Elle avait mis OpenAI en demeure en juillet, sans réponse. OpenAI n'a pas commenté publiquement.",
+   "r": "Réfléchir : la plainte protège d'abord les particuliers, mais le fond te concerne aussi : un abonnement IA peut augmenter sans grand préavis. Mieux vaut savoir où et comment résilier.",
+   "a": "Agir : note pour chaque abonnement IA de ton entreprise où il a été pris (site, App Store, Google Play) et qui peut le résilier.",
+   "url": "https://www.computerbase.de/news/wirtschaft/verbraucherzentrale-klagt-chatgpt-abo-schnell-abgeschlossen-aber-schwer-gekuendigt.100530/",
+   "src": "ComputerBase",
+   "en": {
+    "t": "Germany: OpenAI sued over ChatGPT cancellation and pricing",
+    "sum": "The Verbraucherzentrale Brandenburg, a German consumer group, sued OpenAI on 23 November. It targets the ChatGPT cancellation button and a clause that lets OpenAI change its prices whenever it wants.",
+    "c": "Understand: according to the group, cancelling ChatGPT is harder than subscribing, and the pricing clause is too vague. It sent OpenAI a formal warning in July, with no answer. OpenAI has not commented publicly.",
+    "r": "Think: the lawsuit mainly protects consumers, but the point matters to you too: an AI subscription can go up without much notice. Better know where and how to cancel.",
+    "a": "Act: for each AI subscription in your business, write down where it was bought (website, App Store, Google Play) and who can cancel it."
+   },
+   "nl": {
+    "t": "Duitsland: OpenAI voor de rechter om opzegging en prijzen van ChatGPT",
+    "sum": "De Verbraucherzentrale Brandenburg, een Duitse consumentenorganisatie, daagde OpenAI op 23 november voor de rechter. Ze viseert de opzegknop van ChatGPT en een clausule waarmee OpenAI zijn prijzen kan wijzigen wanneer het wil.",
+    "c": "Begrijpen: volgens de organisatie is ChatGPT opzeggen moeilijker dan je abonneren, en is de prijsclausule te vaag. Ze stuurde OpenAI in juli een ingebrekestelling, zonder antwoord. OpenAI reageerde niet publiek.",
+    "r": "Nadenken: de klacht beschermt vooral particulieren, maar ook voor jouw kmo telt het: een AI-abonnement kan zonder veel waarschuwing duurder worden. Weet dus waar en hoe je opzegt.",
+    "a": "Actie: noteer voor elk AI-abonnement van je kmo waar het afgesloten is (website, App Store, Google Play) en wie het kan opzeggen."
    }
   },
   {
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: deze tools waren voorbehouden aan bepaalde Workspace-abonnementen. Ze staan nu standaard aan voor iedereen; elke gebruiker kan ze uitzetten en de beheerder kan ze voor het hele bedrijf blokkeren.",
     "r": "Nadenken: je team ziet AI verschijnen in Gmail zonder erom te vragen. Handig om tijd te winnen, maar je moet beslissen of het past bij je beleid rond klantgegevens.",
     "a": "Doen: beheer je Google Workspace, open dan de beheerconsole en beslis of Gemini actief blijft in Gmail. Laat je team daarna weten wat er verandert en welke regels gelden."
-   }
-  },
-  {
-   "id": "n20261113f",
-   "d": "2026-11-10",
-   "s": "anthropic",
-   "imp": 1,
-   "t": "Anthropic lance la tournée des investisseurs pour son entrée en Bourse",
-   "sum": "Anthropic a lancé le 10 novembre 2026 la tournée de présentation aux investisseurs pour son introduction en Bourse : 825 millions d'actions, à un prix attendu entre 70 et 78 dollars. L'entreprise demande sa cotation au Nasdaq sous le symbole « ANT ».",
-   "c": "L'entreprise qui fait Claude se prépare à devenir une société cotée en Bourse.",
-   "r": "Pour tes clients, rien ne change au quotidien. Mais une société cotée doit publier davantage d'informations, ce qui aide à juger la solidité d'un fournisseur.",
-   "a": "Rien à faire tout de suite : retiens juste l'info si un client te demande si Anthropic est un fournisseur stable.",
-   "url": "https://www.anthropic.com/news/roadshow-launch",
-   "src": "Anthropic",
-   "en": {
-    "t": "Anthropic launches its investor roadshow for its stock market listing",
-    "sum": "On 10 November 2026 Anthropic launched the investor roadshow for its initial public offering: 825 million shares, at an expected price between $70 and $78. The company is applying to list on Nasdaq under the symbol « ANT ».",
-    "c": "The company behind Claude is getting ready to become a publicly listed company.",
-    "r": "For your clients, nothing changes day to day. But a listed company has to publish more information, which helps judge how solid a supplier is.",
-    "a": "Nothing to do right now: just remember this if a client asks whether Anthropic is a stable supplier."
-   },
-   "nl": {
-    "t": "Anthropic start zijn roadshow voor investeerders met het oog op de beursgang",
-    "sum": "Anthropic is op 10 november 2026 gestart met de roadshow voor investeerders voor zijn beursintroductie: 825 miljoen aandelen, aan een verwachte prijs tussen 70 en 78 dollar. Het bedrijf vraagt een notering aan op Nasdaq onder het symbool « ANT ».",
-    "c": "Het bedrijf achter Claude maakt zich klaar om een beursgenoteerd bedrijf te worden.",
-    "r": "Voor je klanten verandert er dagelijks niets. Maar een beursgenoteerd bedrijf moet meer informatie publiceren, wat helpt om de stevigheid van een leverancier te beoordelen.",
-    "a": "Nu niets te doen: onthoud dit gewoon als een klant vraagt of Anthropic een stabiele leverancier is."
-   }
-  },
-  {
-   "id": "n20261113d",
-   "d": "2026-11-10",
-   "s": "anthropic",
-   "imp": 2,
-   "t": "Claude Sheets et Whiteboards en bêta, et Claude Data pour tous les forfaits payants",
-   "sum": "Anthropic lance en bêta Claude Sheets, un tableur que Claude construit et modifie avec toi (onglets, formules, listes déroulantes), et Claude Whiteboards, un tableau blanc partagé pour réfléchir en équipe. Claude Dashboards devient Claude Data, disponible sur tous les forfaits payants avec un connecteur de données ; sur Enterprise, Sheets et Whiteboards sont désactivés par défaut et Claude Data s'active le 19 novembre.",
-   "c": "Claude ne fait plus seulement du texte : il fabrique des tableurs, des tableaux blancs et des tableaux de bord directement dans son interface.",
-   "r": "Pour une PME, cela touche des outils déjà payés (Excel, Miro, Power BI). Anthropic reconnaît que les fonctions de tableur restent simples pour l'instant.",
-   "a": "Si un client a Claude Enterprise, préviens son administrateur : Claude Data s'active par défaut le 19 novembre, il peut le régler dans les paramètres de l'organisation.",
-   "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
-   "src": "Claude",
-   "en": {
-    "t": "Claude Sheets and Whiteboards in beta, and Claude Data for all paid plans",
-    "sum": "Anthropic is launching Claude Sheets in beta, a spreadsheet Claude builds and edits with you (tabs, formulas, drop-downs), and Claude Whiteboards, a shared board for team brainstorming. Claude Dashboards becomes Claude Data, available on all paid plans with a data connector; on Enterprise, Sheets and Whiteboards are off by default and Claude Data turns on on 19 November.",
-    "c": "Claude no longer just writes text: it builds spreadsheets, whiteboards and dashboards right in its interface.",
-    "r": "For an SME, this overlaps with tools already paid for (Excel, Miro, Power BI). Anthropic admits the spreadsheet features are still simple for now.",
-    "a": "If a client has Claude Enterprise, warn their admin: Claude Data turns on by default on 19 November, and they can change it in the organisation settings."
-   },
-   "nl": {
-    "t": "Claude Sheets en Whiteboards in bèta, en Claude Data voor alle betalende abonnementen",
-    "sum": "Anthropic lanceert Claude Sheets in bèta, een rekenblad dat Claude samen met jou bouwt en aanpast (tabbladen, formules, keuzelijsten), en Claude Whiteboards, een gedeeld bord om in team te brainstormen. Claude Dashboards wordt Claude Data, beschikbaar op alle betalende abonnementen met een dataconnector; op Enterprise staan Sheets en Whiteboards standaard uit en gaat Claude Data op 19 november aan.",
-    "c": "Claude schrijft niet langer alleen tekst: het maakt rekenbladen, whiteboards en dashboards rechtstreeks in zijn interface.",
-    "r": "Voor een kmo overlapt dat met tools die al betaald worden (Excel, Miro, Power BI). Anthropic geeft toe dat de rekenbladfuncties voorlopig nog eenvoudig zijn.",
-    "a": "Heeft een klant Claude Enterprise? Verwittig dan zijn beheerder: Claude Data gaat op 19 november standaard aan, en dat kan hij aanpassen in de organisatie-instellingen."
    }
   }
  ]
