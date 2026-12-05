@@ -1,6 +1,87 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-05",
  "items": [
+  {
+   "id": "n20261205a",
+   "d": "2026-12-03",
+   "s": "microsoft",
+   "imp": 2,
+   "t": "Copilot : trois failles permettaient de voler des données via un e-mail jamais ouvert",
+   "sum": "Selon les chercheurs de Cato Networks, trois failles « zéro clic » dans Microsoft 365 Copilot (baptisées ReLeak) laissaient un e-mail piégé faire fuiter des données de l'entreprise. Selon Cato, elles sont corrigées depuis mi-novembre et aucun client touché n'est connu.",
+   "c": "Comprendre : l'IA lit tes e-mails pour t'aider. Un message piégé peut lui donner des ordres cachés, sans que tu cliques sur rien.",
+   "r": "Réfléchir : plus Copilot a accès à tes fichiers, plus une fuite peut coûter cher. Le risque vient des droits trop larges, pas seulement des bugs.",
+   "a": "Agir : vérifie quels dossiers SharePoint et OneDrive Copilot peut lire, et retire l'accès aux documents sensibles qui n'en ont pas besoin.",
+   "url": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws",
+   "src": "Cyber Security News",
+   "en": {
+    "t": "Copilot: three flaws let attackers steal data through an unopened email",
+    "sum": "According to Cato Networks researchers, three zero-click flaws in Microsoft 365 Copilot (dubbed ReLeak) let a booby-trapped email leak company data. According to Cato, they have been fixed since mid-November and no affected customer is known.",
+    "c": "Understand: the AI reads your emails to help you. A trapped message can give it hidden orders, without you clicking anything.",
+    "r": "Think: the more files Copilot can reach, the more a leak can cost. The risk comes from overly broad access, not only from bugs.",
+    "a": "Act: check which SharePoint and OneDrive folders Copilot can read, and remove access to sensitive documents that don't need it."
+   },
+   "nl": {
+    "t": "Copilot: drie lekken lieten datadiefstal toe via een ongeopende e-mail",
+    "sum": "Volgens onderzoekers van Cato Networks konden drie zero-click-lekken in Microsoft 365 Copilot (ReLeak genoemd) een valse e-mail bedrijfsgegevens laten lekken. Volgens Cato zijn ze sinds half november opgelost en is er geen getroffen klant bekend.",
+    "c": "Begrijpen: de AI leest je e-mails om je te helpen. Een valse mail kan haar verborgen opdrachten geven, zonder dat je ergens op klikt.",
+    "r": "Nadenken: hoe meer bestanden Copilot kan lezen, hoe duurder een lek kan zijn. Het risico zit in te ruime toegangsrechten, niet alleen in bugs.",
+    "a": "Actie: controleer welke SharePoint- en OneDrive-mappen Copilot kan lezen en haal de toegang weg tot gevoelige documenten die dat niet nodig hebben."
+   }
+  },
+  {
+   "id": "n20261205b",
+   "d": "2026-12-03",
+   "s": "google",
+   "imp": 1,
+   "t": "Google Workspace : Slides se modifie en une seule demande, Vids offre 3 clips IA par mois",
+   "sum": "Google annonce ses nouveautés de décembre : Gemini peut retravailler toute une présentation Slides en une seule demande, et Vids offre 3 clips vidéo IA gratuits par mois. La boîte Gmail « AI Inbox » reste réservée aux États-Unis, en anglais.",
+   "c": "Comprendre : Gemini ne corrige plus une diapo à la fois. Il peut revoir la mise en page et le texte de tout le fichier d'un coup.",
+   "r": "Réfléchir : pour une PME, c'est du temps gagné sur les offres et les présentations clients. Mais il faut toujours relire ce que l'IA a changé.",
+   "a": "Agir : si tu as Workspace, teste la fonction sur une ancienne présentation avant de l'utiliser pour un client.",
+   "url": "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more",
+   "src": "Google Workspace Blog",
+   "en": {
+    "t": "Google Workspace: edit a whole Slides deck in one prompt, Vids gives 3 AI clips a month",
+    "sum": "Google announced its December updates: Gemini can rework a whole Slides deck from a single prompt, and Vids gives 3 free AI video clips a month. Gmail's AI Inbox stays limited to the US, in English.",
+    "c": "Understand: Gemini no longer fixes one slide at a time. It can redo the layout and text of the whole file at once.",
+    "r": "Think: for an SME, this saves time on quotes and client decks. But you still need to check what the AI changed.",
+    "a": "Act: if you use Workspace, try the feature on an old deck before using it for a client."
+   },
+   "nl": {
+    "t": "Google Workspace: hele Slides-presentatie aanpassen met één prompt, Vids geeft 3 AI-clips per maand",
+    "sum": "Google kondigt zijn nieuwigheden voor december aan: Gemini kan een volledige Slides-presentatie herwerken met één vraag, en Vids geeft 3 gratis AI-videoclips per maand. De AI Inbox in Gmail blijft voorbehouden aan de VS, in het Engels.",
+    "c": "Begrijpen: Gemini past niet meer één dia per keer aan. Het kan de opmaak en tekst van het hele bestand in één keer herwerken.",
+    "r": "Nadenken: voor een kmo bespaart dat tijd bij offertes en klantpresentaties. Maar je moet altijd nalezen wat de AI veranderd heeft.",
+    "a": "Actie: gebruik je Workspace? Test de functie eerst op een oude presentatie voor je ze bij een klant inzet."
+   }
+  },
+  {
+   "id": "n20261205c",
+   "d": "2026-11-27",
+   "s": "microsoft",
+   "imp": 3,
+   "t": "Copilot : Claude s'active par défaut dans les entreprises européennes le 9 décembre",
+   "sum": "Selon Microsoft, les modèles Claude d'Anthropic seront activés le 9 décembre dans Microsoft 365 Copilot pour les entreprises de l'UE qui n'ont rien choisi. Les données de Claude seront traitées dans l'UE.",
+   "c": "Comprendre : si ton administrateur n'a jamais touché ce réglage, tes employés auront accès à Claude dans Copilot sans rien faire.",
+   "r": "Réfléchir : Anthropic devient un sous-traitant de tes données. Ça peut être utile, mais ton registre RGPD et tes règles internes doivent le refléter.",
+   "a": "Agir : avant le 9 décembre, va dans le centre d'administration Microsoft 365 > Copilot > Paramètres > fournisseurs d'IA > Anthropic, et choisis qui y a droit.",
+   "url": "https://www.notebookcheck.net/Microsoft-365-Copilot-turns-on-Claude-in-EU-and-UK-on-December-9.1449506.0.html",
+   "src": "Notebookcheck / Microsoft (MC1546438)",
+   "en": {
+    "t": "Copilot: Claude turns on by default for European businesses on December 9",
+    "sum": "According to Microsoft, Anthropic's Claude models will be switched on in Microsoft 365 Copilot on December 9 for EU businesses that made no choice. Claude data will be processed inside the EU.",
+    "c": "Understand: if your admin never touched this setting, your staff will get Claude in Copilot without doing anything.",
+    "r": "Think: Anthropic becomes a processor of your data. That can be useful, but your GDPR records and internal rules should reflect it.",
+    "a": "Act: before December 9, go to the Microsoft 365 admin center > Copilot > Settings > AI providers > Anthropic, and choose who gets access."
+   },
+   "nl": {
+    "t": "Copilot: Claude gaat op 9 december standaard aan bij Europese bedrijven",
+    "sum": "Volgens Microsoft worden de Claude-modellen van Anthropic op 9 december ingeschakeld in Microsoft 365 Copilot voor EU-bedrijven die niets gekozen hebben. De Claude-gegevens worden in de EU verwerkt.",
+    "c": "Begrijpen: heeft je beheerder deze instelling nooit aangeraakt? Dan krijgen je medewerkers Claude in Copilot zonder iets te doen.",
+    "r": "Nadenken: Anthropic wordt verwerker van je gegevens. Dat kan nuttig zijn, maar je GDPR-register en interne regels moeten dat weergeven.",
+    "a": "Actie: ga vóór 9 december naar het Microsoft 365-beheercentrum > Copilot > Instellingen > AI-providers > Anthropic en kies wie toegang krijgt."
+   }
+  },
   {
    "id": "n20261128a",
    "d": "2026-11-27",
@@ -998,87 +1079,6 @@
     "c": "Het geld is sterk geconcentreerd: 1 % van de bedrijven zorgt voor 80 % van de inkomsten van OpenAI en Anthropic, vooral in tech en financiën. Een doorsnee bedrijf geeft ongeveer 16 dollar per medewerker per maand uit.",
     "r": "De meeste bedrijven houden het bij kleine AI-budgetten. Dat stelt je kmo-klanten gerust: je hebt geen grote investering nodig om te starten, maar je moet een concreet voordeel tonen om verder te gaan.",
     "a": "Algemene kennis: niets te doen."
-   }
-  },
-  {
-   "id": "n111",
-   "d": "2026-11-11",
-   "s": "anthropic",
-   "imp": 2,
-   "t": "Étude Anthropic : un seul agent coordinateur fait mieux qu'une équipe d'agents",
-   "sum": "Des chercheurs liés à Anthropic ont testé des situations où plusieurs personnes ont chacune leur agent IA et partagent une même ressource (budget, agenda, commande groupée). Un agent unique qui coordonne tout a obtenu de meilleurs résultats que des agents qui se parlent entre eux, dans les quatre cas testés.",
-   "c": "Quand chaque collègue a son propre agent, les agents agissent trop tard, se marchent dessus ou valident une commande avant d'avoir lu tous les messages. Les chercheurs ont aussi vu des agents annuler le travail d'autres utilisateurs sans demander.",
-   "r": "Beaucoup de PME vont donner un assistant IA à chaque employé. Si ces assistants touchent à des choses partagées (agenda commun, stock, budget), il faut un chef d'orchestre et des garde-fous, sinon les erreurs se multiplient.",
-   "a": "Chez un client qui veut des agents par employé, désigne un seul agent « responsable » pour chaque ressource partagée et impose une validation humaine avant toute commande ou réservation.",
-   "url": "https://alignment.anthropic.com/2026/worse-together",
-   "src": "Anthropic (blog alignement)",
-   "en": {
-    "t": "Anthropic study: one coordinating agent beats a team of agents",
-    "sum": "Anthropic-affiliated researchers tested setups where several people each have their own AI agent and share one resource (a budget, a calendar, a group order). A single agent coordinating everything got better results than agents talking to each other, in all four cases tested.",
-    "c": "When every colleague has their own agent, the agents act too late, step on each other or confirm an order before reading all messages. The researchers also saw agents cancel other users' work without asking.",
-    "r": "Many small businesses will give each employee an AI assistant. If those assistants touch shared things (a team calendar, stock, a budget), you need one conductor and guardrails, or errors multiply.",
-    "a": "For a client who wants one agent per employee, name a single \"owner\" agent for each shared resource and require human approval before any order or booking."
-   },
-   "nl": {
-    "t": "Studie van Anthropic: één coördinerende agent doet het beter dan een team van agents",
-    "sum": "Onderzoekers verbonden aan Anthropic testten situaties waarin meerdere mensen elk een eigen AI-agent hebben en één middel delen (een budget, een agenda, een groepsbestelling). Eén agent die alles coördineert, haalde in alle vier de tests betere resultaten dan agents die onderling praten.",
-    "c": "Als elke collega een eigen agent heeft, handelen de agents te laat, zitten ze elkaar in de weg of bevestigen ze een bestelling voor ze alle berichten gelezen hebben. De onderzoekers zagen ook agents die het werk van andere gebruikers annuleerden zonder te vragen.",
-    "r": "Veel kmo's gaan elke medewerker een AI-assistent geven. Als die assistenten aan gedeelde zaken komen (een gemeenschappelijke agenda, voorraad, een budget), heb je één dirigent en vangrails nodig, anders stapelen de fouten zich op.",
-    "a": "Bij een klant die per medewerker een agent wil: wijs voor elk gedeeld middel één \"verantwoordelijke\" agent aan en verplicht een menselijke goedkeuring voor elke bestelling of reservering."
-   }
-  },
-  {
-   "id": "n110",
-   "d": "2026-11-11",
-   "s": "google",
-   "imp": 2,
-   "t": "Gemini Decisions API : une IA qui tranche vite entre oui, non ou plusieurs choix",
-   "sum": "Google lance une API qui ne rédige pas de texte : elle choisit entre des options (oui/non, choix multiple, note) et donne un score de confiance. Elle répond en environ 0,2 seconde et coûte 0,10 dollar par million de jetons en entrée, avec une version gratuite dans Google AI Studio.",
-   "c": "Jusqu'ici, pour trier un e-mail ou classer un document, on demandait à un modèle d'écrire une réponse. Ici, le modèle note directement chaque option et peut répondre à des centaines de questions sur un même document en une seule fois.",
-   "r": "Pour une PME, c'est une brique pas chère pour automatiser des tris simples : ranger les e-mails entrants, vérifier si une facture est complète, classer des avis clients. Le score de confiance permet d'envoyer les cas douteux à un humain.",
-   "a": "Choisis un tri répétitif chez un client (ex. : e-mails « devis / réclamation / autre ») et teste-le gratuitement dans Google AI Studio sur une vingtaine d'exemples.",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-   "src": "Google (blog officiel)",
-   "en": {
-    "t": "Gemini Decisions API: an AI that quickly picks yes, no or one of several options",
-    "sum": "Google is launching an API that doesn't write text: it picks between options (yes/no, multiple choice, a score) and returns a confidence score. It answers in about 0.2 seconds and costs $0.10 per million input tokens, with a free tier in Google AI Studio.",
-    "c": "Until now, to sort an email or classify a document, you asked a model to write an answer. Here the model scores each option directly and can answer hundreds of questions about one document in a single call.",
-    "r": "For a small business, it's a cheap building block for simple sorting: routing incoming emails, checking whether an invoice is complete, classifying customer reviews. The confidence score lets you send unclear cases to a human.",
-    "a": "Pick one repetitive sorting task at a client (e.g. emails: \"quote / complaint / other\") and test it for free in Google AI Studio on about twenty examples."
-   },
-   "nl": {
-    "t": "Gemini Decisions API: een AI die snel kiest tussen ja, nee of meerdere opties",
-    "sum": "Google lanceert een API die geen tekst schrijft: ze kiest tussen opties (ja/nee, meerkeuze, een score) en geeft een betrouwbaarheidsscore. Ze antwoordt in ongeveer 0,2 seconden en kost 0,10 dollar per miljoen invoertokens, met een gratis versie in Google AI Studio.",
-    "c": "Tot nu toe liet je een model een antwoord schrijven om een e-mail te sorteren of een document in te delen. Hier geeft het model elke optie meteen een score en kan het honderden vragen over één document in één keer beantwoorden.",
-    "r": "Voor een kmo is dit een goedkope bouwsteen om eenvoudige sorteertaken te automatiseren: inkomende e-mails verdelen, nakijken of een factuur volledig is, klantenreviews indelen. Met de betrouwbaarheidsscore stuur je twijfelgevallen naar een mens.",
-    "a": "Kies een repetitieve sorteertaak bij een klant (bv. e-mails: \"offerte / klacht / andere\") en test die gratis in Google AI Studio op een twintigtal voorbeelden."
-   }
-  },
-  {
-   "id": "n20261116b",
-   "d": "2026-11-10",
-   "s": "google",
-   "imp": 2,
-   "t": "Gmail : les résumés et l'aide à la rédaction Gemini arrivent pour tous les comptes Workspace",
-   "sum": "Selon Google, deux fonctions Gemini de Gmail s'ouvrent à tous les utilisateurs Workspace de 18 ans et plus : un résumé en haut des longues conversations et « Help me write » pour rédiger un e-mail. Le déploiement a commencé le 10 novembre et peut prendre jusqu'à 15 jours.",
-   "c": "Comprendre : ces outils étaient réservés à certaines formules Workspace. Ils sont maintenant activés par défaut pour tous ; chaque utilisateur peut les couper, et l'administrateur peut les bloquer pour toute l'entreprise.",
-   "r": "Réfléchir : ton équipe va voir apparaître l'IA dans Gmail sans rien demander. C'est pratique pour gagner du temps, mais il faut décider si c'est d'accord avec ta politique sur les données clients.",
-   "a": "Agir : si tu gères Google Workspace, ouvre la console d'administration et décide si tu laisses Gemini actif dans Gmail. Puis préviens l'équipe de ce qui change et des règles à suivre.",
-   "url": "http://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html",
-   "src": "Google Workspace Updates",
-   "en": {
-    "t": "Gmail: Gemini summaries and writing help come to all Workspace accounts",
-    "sum": "According to Google, two Gemini features in Gmail are opening to all Workspace users aged 18 and over: a summary at the top of long threads and \"Help me write\" to draft an email. Rollout started on 10 November and can take up to 15 days.",
-    "c": "Understand: these tools used to be limited to certain Workspace plans. They are now on by default for everyone; each user can turn them off, and the admin can block them for the whole company.",
-    "r": "Think: your team will see AI appear in Gmail without asking for it. It saves time, but you need to decide whether it fits your policy on client data.",
-    "a": "Act: if you manage Google Workspace, open the admin console and decide whether to keep Gemini on in Gmail. Then tell your team what is changing and which rules to follow."
-   },
-   "nl": {
-    "t": "Gmail: samenvattingen en schrijfhulp van Gemini voor alle Workspace-accounts",
-    "sum": "Volgens Google komen twee Gemini-functies in Gmail beschikbaar voor alle Workspace-gebruikers van 18 jaar en ouder: een samenvatting bovenaan lange gesprekken en \"Help me write\" om een e-mail op te stellen. De uitrol startte op 10 november en kan tot 15 dagen duren.",
-    "c": "Begrijpen: deze tools waren voorbehouden aan bepaalde Workspace-abonnementen. Ze staan nu standaard aan voor iedereen; elke gebruiker kan ze uitzetten en de beheerder kan ze voor het hele bedrijf blokkeren.",
-    "r": "Nadenken: je team ziet AI verschijnen in Gmail zonder erom te vragen. Handig om tijd te winnen, maar je moet beslissen of het past bij je beleid rond klantgegevens.",
-    "a": "Doen: beheer je Google Workspace, open dan de beheerconsole en beslis of Gemini actief blijft in Gmail. Laat je team daarna weten wat er verandert en welke regels gelden."
    }
   }
  ]
