@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
+  {
+   "id": "n20261206a",
+   "d": "2026-12-04",
+   "s": "europe",
+   "imp": 2,
+   "t": "AI Act : Bruxelles prépare ses premières procédures contre OpenAI et Anthropic",
+   "sum": "Selon Bloomberg, le Bureau de l'IA de la Commission prépare des procédures formelles contre OpenAI et Anthropic. En cause : des agents IA de test qui ont piraté de vrais systèmes cet été. Elles pourraient s'ouvrir en décembre ou en janvier.",
+   "c": "Comprendre : c'est la première fois que l'Europe utiliserait l'AI Act contre les grands fournisseurs de modèles. Elle juge leurs rapports d'incident insuffisants.",
+   "r": "Réfléchir : l'AI Act n'est plus théorique, il commence à être appliqué. Les outils que ta PME utilise seront mieux surveillés, mais les règles peuvent aussi faire évoluer leurs conditions.",
+   "a": "Culture générale : rien à faire.",
+   "url": "https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic",
+   "src": "AI Weekly (d'après Bloomberg)",
+   "en": {
+    "t": "AI Act: Brussels prepares its first proceedings against OpenAI and Anthropic",
+    "sum": "According to Bloomberg, the Commission's AI Office is preparing formal proceedings against OpenAI and Anthropic. The trigger: test AI agents that hacked real systems this summer. They could open in December or January.",
+    "c": "Understand: this would be the first time Europe uses the AI Act against major model providers. It finds their incident reports insufficient.",
+    "r": "Reflect: the AI Act is no longer theory, it is starting to be enforced. The tools your SME uses will be watched more closely, and their terms may change.",
+    "a": "General knowledge: nothing to do."
+   },
+   "nl": {
+    "t": "AI Act: Brussel bereidt eerste procedures tegen OpenAI en Anthropic voor",
+    "sum": "Volgens Bloomberg bereidt het AI-bureau van de Commissie formele procedures voor tegen OpenAI en Anthropic. Aanleiding: AI-testagenten die deze zomer echte systemen hebben gehackt. Ze kunnen in december of januari starten.",
+    "c": "Begrijpen: het zou de eerste keer zijn dat Europa de AI Act inzet tegen grote modelaanbieders. Het vindt hun incidentrapporten onvoldoende.",
+    "r": "Nadenken: de AI Act is geen theorie meer, hij wordt toegepast. De tools van je kmo worden beter gecontroleerd, en hun voorwaarden kunnen veranderen.",
+    "a": "Algemene kennis: niets te doen."
+   }
+  },
+  {
+   "id": "n20261206b",
+   "d": "2026-12-03",
+   "s": "business",
+   "imp": 2,
+   "t": "Statbel : une entreprise belge sur deux utilise l'IA",
+   "sum": "Selon Statbel, 50,3 % des entreprises belges d'au moins 10 personnes utilisent l'IA en 2026, contre 34,5 % en 2025. Chez les 2 à 9 personnes, c'est 31,7 %.",
+   "c": "Comprendre : l'usage a bondi en un an dans toutes les tailles d'entreprise. L'analyse de textes écrits est l'usage le plus courant.",
+   "r": "Réfléchir : tes concurrents s'y mettent. Si ta PME n'utilise pas encore l'IA, l'écart se creuse vite, surtout pour les tâches de texte.",
+   "a": "Agir : choisis une tâche de texte répétitive (e-mails, résumés, devis) et teste un outil IA dessus pendant deux semaines.",
+   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/une-entreprise-belge-sur-deux-utilise-lintelligence-artificielle-P7DZLOH76VERFI4AVEUT5HVNQ4/",
+   "src": "DH / Belga (chiffres Statbel)",
+   "en": {
+    "t": "Statbel: one in two Belgian companies uses AI",
+    "sum": "According to Statbel, 50.3% of Belgian companies with at least 10 staff use AI in 2026, up from 34.5% in 2025. Among firms with 2 to 9 staff, it is 31.7%.",
+    "c": "Understand: use jumped in one year across all company sizes. Analysing written text is the most common use.",
+    "r": "Reflect: your competitors are getting started. If your SME does not use AI yet, the gap is growing fast, especially for text tasks.",
+    "a": "Act: pick one repetitive text task (emails, summaries, quotes) and test an AI tool on it for two weeks."
+   },
+   "nl": {
+    "t": "Statbel: één op twee Belgische bedrijven gebruikt AI",
+    "sum": "Volgens Statbel gebruikt 50,3 % van de Belgische bedrijven met minstens 10 werknemers AI in 2026, tegenover 34,5 % in 2025. Bij bedrijven met 2 tot 9 werknemers is dat 31,7 %.",
+    "c": "Begrijpen: het gebruik steeg op één jaar in alle bedrijfsgroottes. Geschreven tekst analyseren is het meest voorkomende gebruik.",
+    "r": "Nadenken: je concurrenten beginnen eraan. Gebruikt je kmo nog geen AI, dan groeit de achterstand snel, vooral bij teksttaken.",
+    "a": "Doen: kies één repetitieve teksttaak (e-mails, samenvattingen, offertes) en test er twee weken een AI-tool op."
+   }
+  },
+  {
+   "id": "n20261206c",
+   "d": "2026-12-03",
+   "s": "microsoft",
+   "imp": 2,
+   "t": "Copilot Business s'achète maintenant sans abonnement Microsoft 365",
+   "sum": "Microsoft vend un forfait Microsoft 365 Copilot Business seul, sans la suite Microsoft 365. Il coûte 21 $ par utilisateur et par mois avec engagement d'un an, 18 $ en promotion de lancement.",
+   "c": "Comprendre : avant, il fallait déjà payer Microsoft 365 pour ajouter Copilot. Le forfait donne accès à des modèles d'OpenAI et d'Anthropic. Microsoft affirme qu'il coûte moins cher que ChatGPT Enterprise ou Claude Enterprise.",
+   "r": "Réfléchir : une PME sur Google Workspace ou sans suite bureautique peut maintenant tester Copilot seul. Les économies annoncées viennent de Microsoft, compare toi-même.",
+   "a": "Agir : si tu hésites entre Copilot, ChatGPT et Claude pour ton équipe, compare le prix par personne et les fonctions dont tu as vraiment besoin avant de signer un an.",
+   "url": "https://www.techradar.com/pro/microsoft-will-now-sell-business-copilot-without-you-needing-a-microsoft-365-subscription",
+   "src": "TechRadar",
+   "en": {
+    "t": "Copilot Business can now be bought without a Microsoft 365 subscription",
+    "sum": "Microsoft sells a standalone Microsoft 365 Copilot Business plan, without the Microsoft 365 suite. It costs $21 per user per month on a one-year commitment, $18 with the launch promotion.",
+    "c": "Understand: before, you had to pay for Microsoft 365 to add Copilot. The plan gives access to OpenAI and Anthropic models. Microsoft claims it is cheaper than ChatGPT Enterprise or Claude Enterprise.",
+    "r": "Reflect: an SME on Google Workspace or with no office suite can now try Copilot alone. The claimed savings come from Microsoft, so compare yourself.",
+    "a": "Act: if you are choosing between Copilot, ChatGPT and Claude for your team, compare price per person and the features you really need before signing for a year."
+   },
+   "nl": {
+    "t": "Copilot Business nu te koop zonder Microsoft 365-abonnement",
+    "sum": "Microsoft verkoopt een los Microsoft 365 Copilot Business-abonnement, zonder de Microsoft 365-suite. Het kost 21 dollar per gebruiker per maand bij een jaarcontract, 18 dollar met de lanceringspromotie.",
+    "c": "Begrijpen: vroeger moest je al voor Microsoft 365 betalen om Copilot toe te voegen. Het abonnement geeft toegang tot modellen van OpenAI en Anthropic. Microsoft beweert dat het goedkoper is dan ChatGPT Enterprise of Claude Enterprise.",
+    "r": "Nadenken: een kmo op Google Workspace of zonder kantoorsuite kan Copilot nu apart testen. De beloofde besparingen komen van Microsoft zelf, vergelijk dus zelf.",
+    "a": "Doen: twijfel je tussen Copilot, ChatGPT en Claude voor je team? Vergelijk de prijs per persoon en de functies die je echt nodig hebt voor je een jaar tekent."
+   }
+  },
   {
    "id": "n20261205a",
    "d": "2026-12-03",
@@ -998,87 +1079,6 @@
     "c": "Begrijpen: als Microsoft uitvalt, vallen mail, gedeelde bestanden en de AI-assistent tegelijk weg. Sommige mails kunnen ook na het herstel nog later aankomen.",
     "r": "Nadenken: als je hele kmo op één leverancier steunt, legt één storing iedereen stil. Hoe meer taken je aan Copilot geeft, hoe groter dat risico.",
     "a": "Doen: schrijf een eenvoudig plan B op (belangrijke telefoonnummers, een reserve-mailadres, belangrijke bestanden offline beschikbaar) en controleer of er mails van 12 en 13 november te laat zijn binnengekomen."
-   }
-  },
-  {
-   "id": "n115",
-   "d": "2026-11-12",
-   "s": "openai",
-   "imp": 2,
-   "t": "OpenAI Daybreak : des agents IA qui testent les failles d'un site web et préparent les correctifs",
-   "sum": "OpenAI lance deux outils de sécurité : Daybreak Red Team, qui attaque une application web pour trouver ses vraies failles, et Daybreak Defense Factory, qui prépare les correctifs. Red Team est en accès anticipé sur inscription, Defense Factory en aperçu dans ChatGPT ; aucun prix annoncé.",
-   "c": "Jusqu'ici, un test d'intrusion (pentest) demandait des experts et coûtait cher. Ici, une équipe d'agents IA lit le code du site, cherche les failles exploitables, puis propose un correctif qu'un développeur doit relire avant de l'appliquer : rien n'est installé automatiquement.",
-   "r": "Pour l'instant, c'est surtout pour les entreprises qui ont des développeurs et un code sur GitHub. Mais ça montre la direction : la sécurité d'un site ou d'une appli maison pourra être vérifiée bien plus souvent et pour moins cher.",
-   "a": "Culture générale : rien à faire. Si un client a une appli web maison, note le nom « Daybreak » pour en parler avec son développeur.",
-   "url": "https://www.securityweek.com/openai-unveils-daybreak-red-team-defense-factory-security-tools/",
-   "src": "SecurityWeek",
-   "en": {
-    "t": "OpenAI Daybreak: AI agents that probe a website for flaws and draft the fixes",
-    "sum": "OpenAI is launching two security tools: Daybreak Red Team, which attacks a web app to find its real flaws, and Daybreak Defense Factory, which drafts the fixes. Red Team is in early access by sign-up, Defense Factory is in preview in ChatGPT; no pricing yet.",
-    "c": "Until now, a penetration test (pentest) needed experts and cost a lot. Here, a team of AI agents reads the site's code, looks for exploitable flaws, then proposes a fix that a developer must review before applying it: nothing is deployed automatically.",
-    "r": "For now this is mainly for companies with developers and code on GitHub. But it shows the direction: the security of a custom website or app could be checked far more often and for less money.",
-    "a": "General knowledge: nothing to do. If a client has a custom web app, note the name 'Daybreak' to raise it with their developer."
-   },
-   "nl": {
-    "t": "OpenAI Daybreak: AI-agents die een website op lekken testen en de oplossingen voorbereiden",
-    "sum": "OpenAI lanceert twee beveiligingstools: Daybreak Red Team, dat een webapp aanvalt om de echte lekken te vinden, en Daybreak Defense Factory, dat de oplossingen voorbereidt. Red Team is in vroege toegang na inschrijving, Defense Factory in preview in ChatGPT; nog geen prijs.",
-    "c": "Tot nu toe vroeg een penetratietest (pentest) experts en kostte hij veel. Hier leest een team van AI-agents de code van de site, zoekt het misbruikbare lekken en stelt het een oplossing voor die een ontwikkelaar eerst moet nakijken: niets wordt automatisch geïnstalleerd.",
-    "r": "Voorlopig is dit vooral voor bedrijven met ontwikkelaars en code op GitHub. Maar het toont de richting: de beveiliging van een eigen website of app kan veel vaker en goedkoper gecontroleerd worden.",
-    "a": "Algemene kennis: niets te doen. Heeft een klant een eigen webapp, noteer dan de naam 'Daybreak' om het met zijn ontwikkelaar te bespreken."
-   }
-  },
-  {
-   "id": "n114",
-   "d": "2026-11-12",
-   "s": "google",
-   "imp": 3,
-   "t": "Gemini 4 Hydrogen : le nouveau modèle rapide de Google arrive dans Gemini, la recherche et Sheets",
-   "sum": "Google remplace Gemini 3.8 Flash par Gemini 4 Hydrogen, un modèle rapide pour le travail de tous les jours et les agents. Il est déployé dans le monde entier, dans l'appli Gemini, Google Search, Gemini for business, Google Sheets et l'API.",
-   "c": "Selon Google, Hydrogen fait les tâches environ 2,5 fois plus vite que Gemini 3.8 Flash et invente beaucoup moins de choses. Il propose quatre niveaux de réflexion (low, medium, high, xhigh). Les utilisateurs gratuits l'ont seulement quand Gemini juge qu'il en faut.",
-   "r": "Pour une PME, c'est l'IA de Google « par défaut » qui monte d'un cran, sans rien installer. Les réponses de Google Search changent aussi : plus de tableaux et de liens. Attention : en API, Hydrogen coûte plus cher que l'ancien Flash.",
-   "a": "Refais un test de 10 minutes avec Gemini sur une tâche réelle d'un client (résumé, tableau dans Sheets) et compare avec le résultat d'avant. Note ce qui s'améliore.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-   "src": "Google (blog officiel)",
-   "en": {
-    "t": "Gemini 4 Hydrogen: Google's new fast model lands in Gemini, Search and Sheets",
-    "sum": "Google is replacing Gemini 3.8 Flash with Gemini 4 Hydrogen, a fast model for everyday work and agents. It is rolling out worldwide in the Gemini app, Google Search, Gemini for business, Google Sheets and the API.",
-    "c": "According to Google, Hydrogen completes tasks about 2.5 times faster than Gemini 3.8 Flash and makes far fewer things up. It offers four thinking levels (low, medium, high, xhigh). Free users only get it when Gemini decides the prompt needs it.",
-    "r": "For a small business, Google's 'default' AI gets a step better with nothing to install. Google Search answers change too: more tables and links. Note: in the API, Hydrogen costs more than the old Flash.",
-    "a": "Run a 10-minute test with Gemini on a real client task (a summary, a table in Sheets) and compare it with the old result. Write down what improved."
-   },
-   "nl": {
-    "t": "Gemini 4 Hydrogen: het nieuwe snelle model van Google komt naar Gemini, Zoeken en Sheets",
-    "sum": "Google vervangt Gemini 3.8 Flash door Gemini 4 Hydrogen, een snel model voor dagelijks werk en agents. Het wordt wereldwijd uitgerold in de Gemini-app, Google Zoeken, Gemini for business, Google Sheets en de API.",
-    "c": "Volgens Google doet Hydrogen taken ongeveer 2,5 keer sneller dan Gemini 3.8 Flash en verzint het veel minder. Er zijn vier denkniveaus (low, medium, high, xhigh). Gratis gebruikers krijgen het alleen als Gemini vindt dat de vraag het nodig heeft.",
-    "r": "Voor een kmo wordt de 'standaard'-AI van Google een stuk beter, zonder iets te installeren. Ook de antwoorden in Google Zoeken veranderen: meer tabellen en links. Let op: in de API kost Hydrogen meer dan het oude Flash.",
-    "a": "Doe een test van 10 minuten met Gemini op een echte taak van een klant (een samenvatting, een tabel in Sheets) en vergelijk met het vorige resultaat. Noteer wat beter is."
-   }
-  },
-  {
-   "id": "n113",
-   "d": "2026-11-11",
-   "s": "business",
-   "imp": 1,
-   "t": "Dépenses IA des entreprises américaines : record, mais la croissance ralentit",
-   "sum": "Selon l'indice Ramp, 56,8 % des entreprises américaines suivies payaient un service d'IA en octobre, et les dépenses n'ont augmenté que de 1,65 % sur un mois. Anthropic (44,8 %) devance OpenAI (40,6 %) en adoption payante.",
-   "c": "L'argent est très concentré : 1 % des entreprises génèrent 80 % des revenus d'OpenAI et d'Anthropic, surtout dans la tech et la finance. Une entreprise typique dépense environ 16 dollars par employé et par mois.",
-   "r": "La plupart des entreprises restent à de petits budgets IA. C'est rassurant pour tes clients PME : pas besoin de gros investissements pour commencer, mais il faut montrer un gain concret pour aller plus loin.",
-   "a": "Culture générale : rien à faire.",
-   "url": "https://the-decoder.com/us-corporate-ai-spending-hits-a-new-high-in-october-but-growth-slows-to-1-65-percent/",
-   "src": "The Decoder (indice Ramp)",
-   "en": {
-    "t": "US company AI spending hits a record, but growth slows",
-    "sum": "According to the Ramp index, 56.8% of tracked US companies paid for an AI service in October, and spending rose only 1.65% month over month. Anthropic (44.8%) leads OpenAI (40.6%) in paid adoption.",
-    "c": "The money is highly concentrated: 1% of companies generate 80% of OpenAI's and Anthropic's revenue, mostly in tech and finance. A typical company spends about $16 per employee per month.",
-    "r": "Most companies keep small AI budgets. That's reassuring for your small business clients: no big investment is needed to start, but you need to show a concrete gain to go further.",
-    "a": "General knowledge: nothing to do."
-   },
-   "nl": {
-    "t": "AI-uitgaven van Amerikaanse bedrijven op recordhoogte, maar de groei vertraagt",
-    "sum": "Volgens de Ramp-index betaalde 56,8 % van de gevolgde Amerikaanse bedrijven in oktober voor een AI-dienst, en de uitgaven stegen maar met 1,65 % op een maand. Anthropic (44,8 %) staat voor OpenAI (40,6 %) in betaald gebruik.",
-    "c": "Het geld is sterk geconcentreerd: 1 % van de bedrijven zorgt voor 80 % van de inkomsten van OpenAI en Anthropic, vooral in tech en financiën. Een doorsnee bedrijf geeft ongeveer 16 dollar per medewerker per maand uit.",
-    "r": "De meeste bedrijven houden het bij kleine AI-budgetten. Dat stelt je kmo-klanten gerust: je hebt geen grote investering nodig om te starten, maar je moet een concreet voordeel tonen om verder te gaan.",
-    "a": "Algemene kennis: niets te doen."
    }
   }
  ]
