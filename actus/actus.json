@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
+  {
+   "id": "n20261207b",
+   "d": "2026-12-05",
+   "s": "openai",
+   "imp": 2,
+   "t": "ChatGPT : les GPT personnalisés s'arrêtent le 11 décembre",
+   "sum": "Selon OpenAI, les GPT personnalisés seront retirés et remplacés par des « plugins ». La date du 11 décembre est fixée pour les espaces Enterprise ; les autres formules pourraient suivre le même calendrier.",
+   "c": "Comprendre : après le retrait, un GPT personnalisé ne fonctionne plus. Lors de la migration, ses instructions deviennent une compétence du plugin, mais les actions personnalisées et les anciennes discussions ne suivent pas forcément.",
+   "r": "Réfléchir : si ton équipe utilise un GPT maison (devis, réponses clients, FAQ), il peut s'arrêter du jour au lendemain. C'est le moment de vérifier ce qui en dépend.",
+   "a": "Agir : avant le 11 décembre, copie les instructions de tes GPT et télécharge leurs fichiers, puis recrée-les dans un Projet ChatGPT ou migre-les vers un plugin.",
+   "url": "https://help.openai.com/en/articles/20001519",
+   "src": "OpenAI (centre d'aide)",
+   "en": {
+    "t": "ChatGPT: custom GPTs shut down on December 11",
+    "sum": "According to OpenAI, custom GPTs will be retired and replaced by plugins. The December 11 date is set for Enterprise workspaces; other plans may follow the same timeline.",
+    "c": "Understand: after retirement, a custom GPT no longer works. When migrated, its instructions become a plugin skill, but custom actions and past chats may not carry over.",
+    "r": "Think: if your team uses a home-made GPT (quotes, customer replies, FAQ), it may stop overnight. Now is the time to check what depends on it.",
+    "a": "Act: before December 11, copy your GPTs' instructions and download their files, then rebuild them in a ChatGPT Project or migrate them to a plugin."
+   },
+   "nl": {
+    "t": "ChatGPT: eigen GPT's stoppen op 11 december",
+    "sum": "Volgens OpenAI verdwijnen de eigen GPT's en komen er plugins in de plaats. De datum van 11 december geldt voor Enterprise-werkruimtes; andere abonnementen kunnen hetzelfde schema volgen.",
+    "c": "Begrijpen: na de stopzetting werkt een eigen GPT niet meer. Bij de migratie worden de instructies een vaardigheid van de plugin, maar eigen acties en oude gesprekken gaan niet altijd mee.",
+    "r": "Nadenken: gebruikt je team een eigen GPT (offertes, klantantwoorden, FAQ), dan kan die van de ene dag op de andere stoppen. Kijk nu wat ervan afhangt.",
+    "a": "Doen: kopieer vóór 11 december de instructies van je GPT's en download hun bestanden, en bouw ze opnieuw in een ChatGPT-project of migreer ze naar een plugin."
+   }
+  },
   {
    "id": "n20261206a",
    "d": "2026-12-04",
@@ -29,30 +56,30 @@
    }
   },
   {
-   "id": "n20261206b",
+   "id": "n20261207a",
    "d": "2026-12-03",
    "s": "business",
    "imp": 2,
-   "t": "Statbel : une entreprise belge sur deux utilise l'IA",
-   "sum": "Selon Statbel, 50,3 % des entreprises belges d'au moins 10 personnes utilisent l'IA en 2026, contre 34,5 % en 2025. Chez les 2 à 9 personnes, c'est 31,7 %.",
-   "c": "Comprendre : l'usage a bondi en un an dans toutes les tailles d'entreprise. L'analyse de textes écrits est l'usage le plus courant.",
-   "r": "Réfléchir : tes concurrents s'y mettent. Si ta PME n'utilise pas encore l'IA, l'écart se creuse vite, surtout pour les tâches de texte.",
-   "a": "Agir : choisis une tâche de texte répétitive (e-mails, résumés, devis) et teste un outil IA dessus pendant deux semaines.",
-   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/une-entreprise-belge-sur-deux-utilise-lintelligence-artificielle-P7DZLOH76VERFI4AVEUT5HVNQ4/",
-   "src": "DH / Belga (chiffres Statbel)",
+   "t": "Chiffrement : les géants de l'IA poussent à passer au « post-quantique »",
+   "sum": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI et d'autres soutiennent l'appel des autorités américaines à adopter vite un chiffrement résistant aux futures attaques. Selon la NSA, les progrès de l'IA ne menacent pas encore le chiffrement actuel de façon immédiate.",
+   "c": "Comprendre : le chiffrement protège tes mails, ton site et tes paiements. Les grandes entreprises veulent le remplacer plus tôt que prévu par de nouvelles normes (NIST). L'UE vise fin 2030 pour les systèmes à haut risque.",
+   "r": "Réfléchir : pour une PME, pas de panique. Selon le centre de cybersécurité britannique, des appareils modernes tenus à jour recevront ces protections via les mises à jour des fournisseurs.",
+   "a": "Agir : active les mises à jour automatiques sur tous tes appareils et logiciels, et demande à ton prestataire informatique son plan « post-quantique ».",
+   "url": "https://www.itv.com/news/2026-12-03/openai-anthropic-and-google-back-us-push-to-tighten-digital-security-standards",
+   "src": "ITV News (AP) / OpenAI",
    "en": {
-    "t": "Statbel: one in two Belgian companies uses AI",
-    "sum": "According to Statbel, 50.3% of Belgian companies with at least 10 staff use AI in 2026, up from 34.5% in 2025. Among firms with 2 to 9 staff, it is 31.7%.",
-    "c": "Understand: use jumped in one year across all company sizes. Analysing written text is the most common use.",
-    "r": "Reflect: your competitors are getting started. If your SME does not use AI yet, the gap is growing fast, especially for text tasks.",
-    "a": "Act: pick one repetitive text task (emails, summaries, quotes) and test an AI tool on it for two weeks."
+    "t": "Encryption: AI giants push for a fast switch to post-quantum",
+    "sum": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others back the US authorities' call to adopt encryption that resists future attacks quickly. According to the NSA, AI progress does not yet pose an immediate threat to current encryption.",
+    "c": "Understand: encryption protects your emails, website and payments. Big companies want to replace it sooner with new standards (NIST). The EU targets end of 2030 for high-risk systems.",
+    "r": "Think: for an SME, no need to panic. According to the UK cyber security centre, modern devices kept up to date will get these protections through vendor updates.",
+    "a": "Act: turn on automatic updates on all your devices and software, and ask your IT provider about their post-quantum plan."
    },
    "nl": {
-    "t": "Statbel: één op twee Belgische bedrijven gebruikt AI",
-    "sum": "Volgens Statbel gebruikt 50,3 % van de Belgische bedrijven met minstens 10 werknemers AI in 2026, tegenover 34,5 % in 2025. Bij bedrijven met 2 tot 9 werknemers is dat 31,7 %.",
-    "c": "Begrijpen: het gebruik steeg op één jaar in alle bedrijfsgroottes. Geschreven tekst analyseren is het meest voorkomende gebruik.",
-    "r": "Nadenken: je concurrenten beginnen eraan. Gebruikt je kmo nog geen AI, dan groeit de achterstand snel, vooral bij teksttaken.",
-    "a": "Doen: kies één repetitieve teksttaak (e-mails, samenvattingen, offertes) en test er twee weken een AI-tool op."
+    "t": "Versleuteling: AI-reuzen willen snel over naar post-kwantum",
+    "sum": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI en anderen steunen de oproep van de Amerikaanse overheid om snel versleuteling in te voeren die bestand is tegen toekomstige aanvallen. Volgens de NSA vormt AI nog geen directe bedreiging voor de huidige versleuteling.",
+    "c": "Begrijpen: versleuteling beschermt je mails, je website en je betalingen. Grote bedrijven willen ze sneller vervangen door nieuwe normen (NIST). De EU mikt op eind 2030 voor systemen met een hoog risico.",
+    "r": "Nadenken: voor een kmo is er geen reden tot paniek. Volgens het Britse cyberveiligheidscentrum krijgen moderne, bijgewerkte toestellen die bescherming via updates van de leveranciers.",
+    "a": "Doen: zet automatische updates aan op al je toestellen en software, en vraag je IT-leverancier naar zijn post-kwantumplan."
    }
   },
   {
@@ -83,30 +110,30 @@
    }
   },
   {
-   "id": "n20261205a",
+   "id": "n20261206b",
    "d": "2026-12-03",
-   "s": "microsoft",
+   "s": "business",
    "imp": 2,
-   "t": "Copilot : trois failles permettaient de voler des données via un e-mail jamais ouvert",
-   "sum": "Selon les chercheurs de Cato Networks, trois failles « zéro clic » dans Microsoft 365 Copilot (baptisées ReLeak) laissaient un e-mail piégé faire fuiter des données de l'entreprise. Selon Cato, elles sont corrigées depuis mi-novembre et aucun client touché n'est connu.",
-   "c": "Comprendre : l'IA lit tes e-mails pour t'aider. Un message piégé peut lui donner des ordres cachés, sans que tu cliques sur rien.",
-   "r": "Réfléchir : plus Copilot a accès à tes fichiers, plus une fuite peut coûter cher. Le risque vient des droits trop larges, pas seulement des bugs.",
-   "a": "Agir : vérifie quels dossiers SharePoint et OneDrive Copilot peut lire, et retire l'accès aux documents sensibles qui n'en ont pas besoin.",
-   "url": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws",
-   "src": "Cyber Security News",
+   "t": "Statbel : une entreprise belge sur deux utilise l'IA",
+   "sum": "Selon Statbel, 50,3 % des entreprises belges d'au moins 10 personnes utilisent l'IA en 2026, contre 34,5 % en 2025. Chez les 2 à 9 personnes, c'est 31,7 %.",
+   "c": "Comprendre : l'usage a bondi en un an dans toutes les tailles d'entreprise. L'analyse de textes écrits est l'usage le plus courant.",
+   "r": "Réfléchir : tes concurrents s'y mettent. Si ta PME n'utilise pas encore l'IA, l'écart se creuse vite, surtout pour les tâches de texte.",
+   "a": "Agir : choisis une tâche de texte répétitive (e-mails, résumés, devis) et teste un outil IA dessus pendant deux semaines.",
+   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/une-entreprise-belge-sur-deux-utilise-lintelligence-artificielle-P7DZLOH76VERFI4AVEUT5HVNQ4/",
+   "src": "DH / Belga (chiffres Statbel)",
    "en": {
-    "t": "Copilot: three flaws let attackers steal data through an unopened email",
-    "sum": "According to Cato Networks researchers, three zero-click flaws in Microsoft 365 Copilot (dubbed ReLeak) let a booby-trapped email leak company data. According to Cato, they have been fixed since mid-November and no affected customer is known.",
-    "c": "Understand: the AI reads your emails to help you. A trapped message can give it hidden orders, without you clicking anything.",
-    "r": "Think: the more files Copilot can reach, the more a leak can cost. The risk comes from overly broad access, not only from bugs.",
-    "a": "Act: check which SharePoint and OneDrive folders Copilot can read, and remove access to sensitive documents that don't need it."
+    "t": "Statbel: one in two Belgian companies uses AI",
+    "sum": "According to Statbel, 50.3% of Belgian companies with at least 10 staff use AI in 2026, up from 34.5% in 2025. Among firms with 2 to 9 staff, it is 31.7%.",
+    "c": "Understand: use jumped in one year across all company sizes. Analysing written text is the most common use.",
+    "r": "Reflect: your competitors are getting started. If your SME does not use AI yet, the gap is growing fast, especially for text tasks.",
+    "a": "Act: pick one repetitive text task (emails, summaries, quotes) and test an AI tool on it for two weeks."
    },
    "nl": {
-    "t": "Copilot: drie lekken lieten datadiefstal toe via een ongeopende e-mail",
-    "sum": "Volgens onderzoekers van Cato Networks konden drie zero-click-lekken in Microsoft 365 Copilot (ReLeak genoemd) een valse e-mail bedrijfsgegevens laten lekken. Volgens Cato zijn ze sinds half november opgelost en is er geen getroffen klant bekend.",
-    "c": "Begrijpen: de AI leest je e-mails om je te helpen. Een valse mail kan haar verborgen opdrachten geven, zonder dat je ergens op klikt.",
-    "r": "Nadenken: hoe meer bestanden Copilot kan lezen, hoe duurder een lek kan zijn. Het risico zit in te ruime toegangsrechten, niet alleen in bugs.",
-    "a": "Actie: controleer welke SharePoint- en OneDrive-mappen Copilot kan lezen en haal de toegang weg tot gevoelige documenten die dat niet nodig hebben."
+    "t": "Statbel: één op twee Belgische bedrijven gebruikt AI",
+    "sum": "Volgens Statbel gebruikt 50,3 % van de Belgische bedrijven met minstens 10 werknemers AI in 2026, tegenover 34,5 % in 2025. Bij bedrijven met 2 tot 9 werknemers is dat 31,7 %.",
+    "c": "Begrijpen: het gebruik steeg op één jaar in alle bedrijfsgroottes. Geschreven tekst analyseren is het meest voorkomende gebruik.",
+    "r": "Nadenken: je concurrenten beginnen eraan. Gebruikt je kmo nog geen AI, dan groeit de achterstand snel, vooral bij teksttaken.",
+    "a": "Doen: kies één repetitieve teksttaak (e-mails, samenvattingen, offertes) en test er twee weken een AI-tool op."
    }
   },
   {
@@ -134,6 +161,33 @@
     "c": "Begrijpen: Gemini past niet meer één dia per keer aan. Het kan de opmaak en tekst van het hele bestand in één keer herwerken.",
     "r": "Nadenken: voor een kmo bespaart dat tijd bij offertes en klantpresentaties. Maar je moet altijd nalezen wat de AI veranderd heeft.",
     "a": "Actie: gebruik je Workspace? Test de functie eerst op een oude presentatie voor je ze bij een klant inzet."
+   }
+  },
+  {
+   "id": "n20261205a",
+   "d": "2026-12-03",
+   "s": "microsoft",
+   "imp": 2,
+   "t": "Copilot : trois failles permettaient de voler des données via un e-mail jamais ouvert",
+   "sum": "Selon les chercheurs de Cato Networks, trois failles « zéro clic » dans Microsoft 365 Copilot (baptisées ReLeak) laissaient un e-mail piégé faire fuiter des données de l'entreprise. Selon Cato, elles sont corrigées depuis mi-novembre et aucun client touché n'est connu.",
+   "c": "Comprendre : l'IA lit tes e-mails pour t'aider. Un message piégé peut lui donner des ordres cachés, sans que tu cliques sur rien.",
+   "r": "Réfléchir : plus Copilot a accès à tes fichiers, plus une fuite peut coûter cher. Le risque vient des droits trop larges, pas seulement des bugs.",
+   "a": "Agir : vérifie quels dossiers SharePoint et OneDrive Copilot peut lire, et retire l'accès aux documents sensibles qui n'en ont pas besoin.",
+   "url": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws",
+   "src": "Cyber Security News",
+   "en": {
+    "t": "Copilot: three flaws let attackers steal data through an unopened email",
+    "sum": "According to Cato Networks researchers, three zero-click flaws in Microsoft 365 Copilot (dubbed ReLeak) let a booby-trapped email leak company data. According to Cato, they have been fixed since mid-November and no affected customer is known.",
+    "c": "Understand: the AI reads your emails to help you. A trapped message can give it hidden orders, without you clicking anything.",
+    "r": "Think: the more files Copilot can reach, the more a leak can cost. The risk comes from overly broad access, not only from bugs.",
+    "a": "Act: check which SharePoint and OneDrive folders Copilot can read, and remove access to sensitive documents that don't need it."
+   },
+   "nl": {
+    "t": "Copilot: drie lekken lieten datadiefstal toe via een ongeopende e-mail",
+    "sum": "Volgens onderzoekers van Cato Networks konden drie zero-click-lekken in Microsoft 365 Copilot (ReLeak genoemd) een valse e-mail bedrijfsgegevens laten lekken. Volgens Cato zijn ze sinds half november opgelost en is er geen getroffen klant bekend.",
+    "c": "Begrijpen: de AI leest je e-mails om je te helpen. Een valse mail kan haar verborgen opdrachten geven, zonder dat je ergens op klikt.",
+    "r": "Nadenken: hoe meer bestanden Copilot kan lezen, hoe duurder een lek kan zijn. Het risico zit in te ruime toegangsrechten, niet alleen in bugs.",
+    "a": "Actie: controleer welke SharePoint- en OneDrive-mappen Copilot kan lezen en haal de toegang weg tot gevoelige documenten die dat niet nodig hebben."
    }
   },
   {
@@ -191,33 +245,6 @@
    }
   },
   {
-   "id": "n20261129a",
-   "d": "2026-11-26",
-   "s": "microsoft",
-   "imp": 2,
-   "t": "Microsoft 365 : les apps People, Files et Calendar s'arrêtent le 16 décembre",
-   "sum": "Microsoft retire les trois apps « Companion » installées d'office sur les PC Windows 11 avec Microsoft 365 Business ou Enterprise. Elles ne marcheront plus à partir du 16 décembre 2026. Selon Windows Latest, Microsoft reconnaît qu'elles consommaient beaucoup de mémoire.",
-   "c": "Comprendre : ces petites apps, avec Copilot intégré, servaient à chercher un collègue, un fichier ou un rendez-vous depuis la barre des tâches. Microsoft dit que les supprimer n'efface aucune donnée : tout reste dans Outlook, Teams et OneDrive.",
-   "r": "Réfléchir : si tes employés les utilisent, ils verront une app qui ne répond plus. C'est aussi l'occasion de libérer de la mémoire sur des PC un peu justes.",
-   "a": "Agir : désinstalle People, Files et Calendar (Microsoft 365) de tes PC avant le 16 décembre, et dis à ton équipe d'utiliser Outlook et Teams à la place.",
-   "url": "https://windowslatest.com/2026/11/26/a-lot-of-memory-and-issues-microsoft-reveals-why-its-force-installed-copilot-filled-microsoft-365-apps-are-being-removed-from-windows-11-saying-they-came-at-a-very-high-cost",
-   "src": "Windows Latest",
-   "en": {
-    "t": "Microsoft 365: the People, Files and Calendar apps stop on 16 December",
-    "sum": "Microsoft is retiring the three \"Companion\" apps installed by default on Windows 11 PCs with Microsoft 365 Business or Enterprise. They will stop working on 16 December 2026. According to Windows Latest, Microsoft admits they used a lot of memory.",
-    "c": "Understand: these small apps, with Copilot built in, let you find a colleague, a file or a meeting from the taskbar. Microsoft says removing them deletes no data: everything stays in Outlook, Teams and OneDrive.",
-    "r": "Think: if your staff use them, they will see an app that no longer responds. It is also a chance to free up memory on PCs that are a bit tight.",
-    "a": "Act: uninstall People, Files and Calendar (Microsoft 365) from your PCs before 16 December, and tell your team to use Outlook and Teams instead."
-   },
-   "nl": {
-    "t": "Microsoft 365: de apps People, Files en Calendar stoppen op 16 december",
-    "sum": "Microsoft schrapt de drie \"Companion\"-apps die standaard op Windows 11-pc's met Microsoft 365 Business of Enterprise stonden. Vanaf 16 december 2026 werken ze niet meer. Volgens Windows Latest geeft Microsoft toe dat ze veel geheugen gebruikten.",
-    "c": "Begrijpen: met deze kleine apps, met ingebouwde Copilot, zocht je vanuit de taakbalk een collega, een bestand of een afspraak. Microsoft zegt dat verwijderen geen gegevens wist: alles blijft in Outlook, Teams en OneDrive.",
-    "r": "Nadenken: gebruiken je medewerkers ze, dan zien ze binnenkort een app die niet meer reageert. Het is ook een kans om geheugen vrij te maken op krappe pc's.",
-    "a": "Actie: verwijder People, Files en Calendar (Microsoft 365) van je pc's vóór 16 december en laat je team Outlook en Teams gebruiken."
-   }
-  },
-  {
    "id": "n20261129b",
    "d": "2026-11-26",
    "s": "openai",
@@ -242,6 +269,33 @@
     "c": "Begrijpen: volgens de organisatie is ChatGPT opzeggen moeilijker dan je abonneren, en is de prijsclausule te vaag. Ze stuurde OpenAI in juli een ingebrekestelling, zonder antwoord. OpenAI reageerde niet publiek.",
     "r": "Nadenken: de klacht beschermt vooral particulieren, maar ook voor jouw kmo telt het: een AI-abonnement kan zonder veel waarschuwing duurder worden. Weet dus waar en hoe je opzegt.",
     "a": "Actie: noteer voor elk AI-abonnement van je kmo waar het afgesloten is (website, App Store, Google Play) en wie het kan opzeggen."
+   }
+  },
+  {
+   "id": "n20261129a",
+   "d": "2026-11-26",
+   "s": "microsoft",
+   "imp": 2,
+   "t": "Microsoft 365 : les apps People, Files et Calendar s'arrêtent le 16 décembre",
+   "sum": "Microsoft retire les trois apps « Companion » installées d'office sur les PC Windows 11 avec Microsoft 365 Business ou Enterprise. Elles ne marcheront plus à partir du 16 décembre 2026. Selon Windows Latest, Microsoft reconnaît qu'elles consommaient beaucoup de mémoire.",
+   "c": "Comprendre : ces petites apps, avec Copilot intégré, servaient à chercher un collègue, un fichier ou un rendez-vous depuis la barre des tâches. Microsoft dit que les supprimer n'efface aucune donnée : tout reste dans Outlook, Teams et OneDrive.",
+   "r": "Réfléchir : si tes employés les utilisent, ils verront une app qui ne répond plus. C'est aussi l'occasion de libérer de la mémoire sur des PC un peu justes.",
+   "a": "Agir : désinstalle People, Files et Calendar (Microsoft 365) de tes PC avant le 16 décembre, et dis à ton équipe d'utiliser Outlook et Teams à la place.",
+   "url": "https://windowslatest.com/2026/11/26/a-lot-of-memory-and-issues-microsoft-reveals-why-its-force-installed-copilot-filled-microsoft-365-apps-are-being-removed-from-windows-11-saying-they-came-at-a-very-high-cost",
+   "src": "Windows Latest",
+   "en": {
+    "t": "Microsoft 365: the People, Files and Calendar apps stop on 16 December",
+    "sum": "Microsoft is retiring the three \"Companion\" apps installed by default on Windows 11 PCs with Microsoft 365 Business or Enterprise. They will stop working on 16 December 2026. According to Windows Latest, Microsoft admits they used a lot of memory.",
+    "c": "Understand: these small apps, with Copilot built in, let you find a colleague, a file or a meeting from the taskbar. Microsoft says removing them deletes no data: everything stays in Outlook, Teams and OneDrive.",
+    "r": "Think: if your staff use them, they will see an app that no longer responds. It is also a chance to free up memory on PCs that are a bit tight.",
+    "a": "Act: uninstall People, Files and Calendar (Microsoft 365) from your PCs before 16 December, and tell your team to use Outlook and Teams instead."
+   },
+   "nl": {
+    "t": "Microsoft 365: de apps People, Files en Calendar stoppen op 16 december",
+    "sum": "Microsoft schrapt de drie \"Companion\"-apps die standaard op Windows 11-pc's met Microsoft 365 Business of Enterprise stonden. Vanaf 16 december 2026 werken ze niet meer. Volgens Windows Latest geeft Microsoft toe dat ze veel geheugen gebruikten.",
+    "c": "Begrijpen: met deze kleine apps, met ingebouwde Copilot, zocht je vanuit de taakbalk een collega, een bestand of een afspraak. Microsoft zegt dat verwijderen geen gegevens wist: alles blijft in Outlook, Teams en OneDrive.",
+    "r": "Nadenken: gebruiken je medewerkers ze, dan zien ze binnenkort een app die niet meer reageert. Het is ook een kans om geheugen vrij te maken op krappe pc's.",
+    "a": "Actie: verwijder People, Files en Calendar (Microsoft 365) van je pc's vóór 16 december en laat je team Outlook en Teams gebruiken."
    }
   },
   {
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: hackers kopen adressen die bijna identiek zijn aan de echte (bijvoorbeeld \"cluade\" in plaats van \"claude\"). De valse site vraagt je een \"verificatie\"-commando te kopiëren en plakken: dat commando installeert de malware.",
     "r": "Nadenken: in een kmo typt iedereen het adres van zijn AI-tool met de hand. Eén fout volstaat om een pc te besmetten, en valse extensies kunnen namen van klanten of projecten zien die je in de zoekbalk typt.",
     "a": "Doen: maak officiële bladwijzers voor de AI-tools van je team en herinner iedereen eraan dat geen echte website vraagt om een commando in Windows of Terminal te plakken. Controleer ook de geïnstalleerde extensies in Chrome."
-   }
-  },
-  {
-   "id": "n20261114b",
-   "d": "2026-11-12",
-   "s": "anthropic",
-   "imp": 2,
-   "t": "Claude for Manufacturing : 17 compétences IA pour les ateliers et les usines",
-   "sum": "Anthropic lance un plugin pour l'industrie, réservé aux forfaits Claude Team et Enterprise. Il prépare des devis, des rapports qualité et des demandes aux fournisseurs à partir des données de l'entreprise.",
-   "c": "Comprendre : le plugin se branche sur Microsoft 365, Oracle NetSuite, Infor et Autodesk Fusion. Pour les autres logiciels, il suffit d'exporter les données vers Microsoft 365. Une personne valide toujours le résultat avant envoi.",
-   "r": "Réfléchir : une PME industrielle peut gagner du temps sur les devis et les rapports de non-conformité. Mais il faut un forfait d'équipe payant et des données propres pour que ça marche bien.",
-   "a": "Agir : si tu travailles dans l'industrie, choisis une tâche répétitive (par exemple les devis) et teste le plugin sur quelques dossiers passés avant de l'utiliser pour de vrais clients.",
-   "url": "https://claude.com/resources/articles/claude-for-manufacturing",
-   "src": "Claude (Anthropic)",
-   "en": {
-    "t": "Claude for Manufacturing: 17 AI skills for workshops and factories",
-    "sum": "Anthropic is launching a plugin for manufacturing, available on Claude Team and Enterprise plans only. It drafts quotes, quality reports and supplier requests from the company's own records.",
-    "c": "Understand: the plugin connects to Microsoft 365, Oracle NetSuite, Infor and Autodesk Fusion. For other software, you can export data to Microsoft 365. A person always approves the output before it goes out.",
-    "r": "Think: an industrial SME can save time on quotes and non-conformity reports. But it needs a paid team plan and clean data to work well.",
-    "a": "Act: if you work in manufacturing, pick one repetitive task (quotes, for example) and test the plugin on a few past files before using it with real customers."
-   },
-   "nl": {
-    "t": "Claude for Manufacturing: 17 AI-vaardigheden voor werkplaatsen en fabrieken",
-    "sum": "Anthropic lanceert een plug-in voor de maakindustrie, alleen voor Claude Team en Enterprise. Hij maakt offertes, kwaliteitsrapporten en aanvragen aan leveranciers op basis van de eigen bedrijfsgegevens.",
-    "c": "Begrijpen: de plug-in koppelt met Microsoft 365, Oracle NetSuite, Infor en Autodesk Fusion. Voor andere software kun je gegevens naar Microsoft 365 exporteren. Een mens keurt het resultaat altijd goed voor het vertrekt.",
-    "r": "Nadenken: een industriële kmo kan tijd winnen op offertes en non-conformiteitsrapporten. Maar je hebt een betaald teamabonnement en nette gegevens nodig.",
-    "a": "Doen: werk je in de industrie? Kies één repetitieve taak (bijvoorbeeld offertes) en test de plug-in eerst op enkele oude dossiers voor je hem bij echte klanten gebruikt."
-   }
-  },
-  {
-   "id": "n20261114a",
-   "d": "2026-11-12",
-   "s": "microsoft",
-   "imp": 2,
-   "t": "Panne mondiale chez Microsoft : Outlook, Teams et Copilot coupés près d'une journée",
-   "sum": "Le 12 novembre, Outlook, Microsoft 365 et Copilot ont été fortement perturbés dans au moins 74 pays, Europe comprise. Selon Microsoft, la cause est un problème technique réseau, pas une cyberattaque.",
-   "c": "Comprendre : quand Microsoft tombe, la messagerie, les fichiers partagés et l'assistant IA tombent en même temps. Des e-mails peuvent arriver en retard même après le retour à la normale.",
-   "r": "Réfléchir : si toute ton entreprise dépend d'un seul fournisseur, une panne bloque tout le monde. Plus tu confies de tâches à Copilot, plus ce risque compte.",
-   "a": "Agir : note un plan B simple (numéros de téléphone clés, adresse e-mail de secours, fichiers importants disponibles hors ligne) et vérifie les e-mails reçus en retard le 12 et le 13 novembre.",
-   "url": "https://www.techradar.com/news/live/outlook-outage-nov-2026",
-   "src": "TechRadar",
-   "en": {
-    "t": "Global Microsoft outage: Outlook, Teams and Copilot down for almost a day",
-    "sum": "On 12 November, Outlook, Microsoft 365 and Copilot were heavily disrupted in at least 74 countries, including Europe. According to Microsoft, the cause was a technical network issue, not a cyberattack.",
-    "c": "Understand: when Microsoft goes down, email, shared files and the AI assistant all stop at once. Some emails may arrive late even after services recover.",
-    "r": "Think: if your whole business relies on one provider, a single outage stops everyone. The more tasks you hand to Copilot, the more this risk matters.",
-    "a": "Act: write down a simple plan B (key phone numbers, a backup email address, important files available offline) and check for delayed emails from 12 and 13 November."
-   },
-   "nl": {
-    "t": "Wereldwijde storing bij Microsoft: Outlook, Teams en Copilot bijna een dag plat",
-    "sum": "Op 12 november waren Outlook, Microsoft 365 en Copilot zwaar verstoord in minstens 74 landen, ook in Europa. Volgens Microsoft ging het om een technisch netwerkprobleem, niet om een cyberaanval.",
-    "c": "Begrijpen: als Microsoft uitvalt, vallen mail, gedeelde bestanden en de AI-assistent tegelijk weg. Sommige mails kunnen ook na het herstel nog later aankomen.",
-    "r": "Nadenken: als je hele kmo op één leverancier steunt, legt één storing iedereen stil. Hoe meer taken je aan Copilot geeft, hoe groter dat risico.",
-    "a": "Doen: schrijf een eenvoudig plan B op (belangrijke telefoonnummers, een reserve-mailadres, belangrijke bestanden offline beschikbaar) en controleer of er mails van 12 en 13 november te laat zijn binnengekomen."
    }
   }
  ]
