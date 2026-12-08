@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "items": [
+  {
+   "id": "n20261208a",
+   "d": "2026-12-06",
+   "s": "business",
+   "imp": 2,
+   "t": "Pipedream piraté : des clés API de clients volées",
+   "sum": "Pipedream, un service qui relie des agents IA à des milliers d'applis métier, a été piraté début décembre. Selon Pipedream, des clés API d'un nombre limité de clients ont été volées et la plateforme a été mise hors ligne.",
+   "c": "Comprendre : quand tu branches un outil IA sur tes applis, il garde souvent des clés d'accès. Si ce service intermédiaire est piraté, ces clés peuvent servir à agir à ta place.",
+   "r": "Réfléchir : une PME qui automatise avec des connecteurs (Zapier, Make, Pipedream…) dépend aussi de leur sécurité. Plus tu donnes de clés, plus le risque grandit.",
+   "a": "Agir : fais la liste des services qui ont une clé API de ton entreprise. Si tu utilises Pipedream ou un connecteur Perplexity, change ces clés maintenant.",
+   "url": "https://ai.info/news/pipedream-offline-api-key-breach",
+   "src": "AI.info",
+   "en": {
+    "t": "Pipedream hacked: customers' API keys stolen",
+    "sum": "Pipedream, a service that links AI agents to thousands of business apps, was hacked in early December. According to Pipedream, API keys from a limited number of customers were stolen and the platform was taken offline.",
+    "c": "Understand: when you connect an AI tool to your apps, it often stores access keys. If that middle service is hacked, those keys can be used to act on your behalf.",
+    "r": "Think: an SME that automates with connectors (Zapier, Make, Pipedream…) also depends on their security. The more keys you hand out, the bigger the risk.",
+    "a": "Act: list every service holding an API key for your business. If you use Pipedream or a Perplexity connector, rotate those keys now."
+   },
+   "nl": {
+    "t": "Pipedream gehackt: API-sleutels van klanten gestolen",
+    "sum": "Pipedream, een dienst die AI-agents met duizenden bedrijfsapps verbindt, werd begin december gehackt. Volgens Pipedream zijn API-sleutels van een beperkt aantal klanten gestolen en ging het platform offline.",
+    "c": "Begrijpen: als je een AI-tool aan je apps koppelt, bewaart die vaak toegangssleutels. Wordt die tussendienst gehackt, dan kan iemand met die sleutels in jouw naam handelen.",
+    "r": "Nadenken: een kmo die automatiseert met connectoren (Zapier, Make, Pipedream…) hangt ook af van hun beveiliging. Hoe meer sleutels je uitdeelt, hoe groter het risico.",
+    "a": "Doen: maak een lijst van alle diensten met een API-sleutel van je bedrijf. Gebruik je Pipedream of een Perplexity-connector? Vervang die sleutels nu."
+   }
+  },
+  {
+   "id": "n20261208b",
+   "d": "2026-12-05",
+   "s": "anthropic",
+   "imp": 1,
+   "t": "Anthropic et OpenAI découvrent des failles dans le chiffrement d'internet",
+   "sum": "En testant des modèles pas encore publiés, Anthropic et OpenAI ont trouvé chacun des faiblesses dans une partie du chiffrement qui protège internet. Selon leur déclaration commune, il n'y a pas de menace immédiate et les nouvelles normes « post-quantiques » ne sont pas touchées.",
+   "c": "Comprendre : les IA les plus puissantes deviennent capables de trouver des failles dans les maths qui sécurisent nos connexions. Les deux entreprises ont prévenu le gouvernement américain et accélèrent leur passage au chiffrement post-quantique.",
+   "r": "Réfléchir : pour une PME, rien ne change aujourd'hui. Mais le passage au nouveau chiffrement va devenir un sujet pour tes logiciels et prestataires dans les prochaines années.",
+   "a": "Culture générale : rien à faire.",
+   "url": "https://ai.info/news/openai-anthropic-ai-cryptography-weaknesses",
+   "src": "AI.info",
+   "en": {
+    "t": "Anthropic and OpenAI find weaknesses in internet encryption",
+    "sum": "While testing unreleased models, Anthropic and OpenAI each found weaknesses in part of the encryption that protects the internet. According to their joint statement, there is no immediate threat and the new post-quantum standards are not affected.",
+    "c": "Understand: the most powerful AIs are becoming able to find flaws in the maths that secures our connections. Both companies warned the US government and are speeding up their move to post-quantum encryption.",
+    "r": "Think: for an SME, nothing changes today. But the switch to new encryption will become a topic for your software and suppliers in the coming years.",
+    "a": "General knowledge: nothing to do."
+   },
+   "nl": {
+    "t": "Anthropic en OpenAI vinden zwakke plekken in de versleuteling van het internet",
+    "sum": "Bij tests van nog niet gepubliceerde modellen vonden Anthropic en OpenAI elk zwakke plekken in een deel van de versleuteling die het internet beschermt. Volgens hun gezamenlijke verklaring is er geen onmiddellijke dreiging en zijn de nieuwe post-kwantumnormen niet geraakt.",
+    "c": "Begrijpen: de krachtigste AI's kunnen fouten vinden in de wiskunde die onze verbindingen beveiligt. Beide bedrijven verwittigden de Amerikaanse overheid en versnellen hun overstap naar post-kwantumversleuteling.",
+    "r": "Nadenken: voor een kmo verandert er vandaag niets. Maar de overstap naar nieuwe versleuteling wordt de komende jaren een onderwerp voor je software en leveranciers.",
+    "a": "Algemene kennis: niets te doen."
+   }
+  },
   {
    "id": "n20261207b",
    "d": "2026-12-05",
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: voorlopig enkel voor ChatGPT Pro-abonnees in de VS met een Amerikaanse kaart. Visa, Mastercard en American Express zijn partners. Er is nog geen datum voor Europa.",
     "r": "Nadenken: aankopen door AI-agents komen eraan. Voor een webshop betekent dat nieuwe \"robot\"-klanten, maar sommige sites blokkeren ze misschien per ongeluk.",
     "a": "Algemene kennis: voorlopig niets te doen in België. Heb je een webshop, vraag dan aan je leverancier of die aankopen via AI-agents zal aanvaarden."
-   }
-  },
-  {
-   "id": "n20261115a",
-   "d": "2026-11-13",
-   "s": "google",
-   "imp": 2,
-   "t": "Failles de sécurité : Google les publiera plus vite, même sans correctif",
-   "sum": "L'équipe Project Zero de Google publiera les détails d'une faille 90 jours après l'avoir signalée, qu'elle soit corrigée ou non. Le délai passera à 60 jours en février 2027, puis à 30 jours en janvier 2028.",
-   "c": "Comprendre : avant, Google laissait encore 30 jours aux gens pour installer le correctif. C'est fini. Selon Google, l'IA permet aux pirates d'exploiter une faille presque dès qu'un correctif sort.",
-   "r": "Réfléchir : le temps entre la sortie d'un correctif et la première attaque devient très court. Une PME qui attend des semaines pour faire ses mises à jour prend un vrai risque.",
-   "a": "Agir : active les mises à jour automatiques sur tes PC, téléphones, navigateurs et routeur, et fixe un moment par semaine pour vérifier celles qui restent.",
-   "url": "https://projectzero.google/2026/11/disclosure-policy.html",
-   "src": "Google Project Zero",
-   "en": {
-    "t": "Security flaws: Google will publish them faster, even without a fix",
-    "sum": "Google's Project Zero team will publish flaw details 90 days after reporting them, fixed or not. The window drops to 60 days in February 2027, then 30 days in January 2028.",
-    "c": "Understand: Google used to give people 30 extra days to install the fix. That is gone. According to Google, AI lets attackers exploit a flaw almost as soon as a patch is out.",
-    "r": "Reflect: the time between a patch and the first attack is getting very short. A small business that waits weeks to update is taking a real risk.",
-    "a": "Act: turn on automatic updates on your PCs, phones, browsers and router, and set a weekly slot to check the ones left."
-   },
-   "nl": {
-    "t": "Beveiligingslekken: Google maakt ze sneller bekend, ook zonder oplossing",
-    "sum": "Het Project Zero-team van Google publiceert de details van een lek 90 dagen na de melding, of het nu opgelost is of niet. Die termijn daalt naar 60 dagen in februari 2027 en naar 30 dagen in januari 2028.",
-    "c": "Begrijpen: vroeger gaf Google nog 30 dagen extra om de update te installeren. Dat valt weg. Volgens Google laat AI hackers een lek bijna meteen misbruiken zodra er een patch is.",
-    "r": "Nadenken: de tijd tussen een patch en de eerste aanval wordt heel kort. Een kmo die weken wacht met updaten, neemt een echt risico.",
-    "a": "Doen: zet automatische updates aan op je pc's, smartphones, browsers en router, en plan elke week een moment om de rest na te kijken."
-   }
-  },
-  {
-   "id": "n20261116a",
-   "d": "2026-11-12",
-   "s": "business",
-   "imp": 3,
-   "t": "Faux sites ChatGPT, Claude ou Copilot : une faute de frappe peut installer un virus",
-   "sum": "La société de sécurité Island a repéré 186 faux domaines qui imitent 27 outils d'IA (Claude, ChatGPT, Gemini, Copilot, Mistral…). Une simple faute de frappe dans l'adresse mène à de fausses vérifications, des logiciels espions ou des extensions qui détournent tes recherches.",
-   "c": "Comprendre : des pirates achètent des adresses presque identiques aux vraies (par exemple « cluade » au lieu de « claude »). Le faux site te demande de copier-coller une commande « de vérification » : c'est elle qui installe le logiciel malveillant.",
-   "r": "Réfléchir : dans une PME, chacun tape l'adresse de son outil d'IA à la main. Une seule erreur suffit pour infecter un PC, et les extensions pirates peuvent voir les noms de clients ou de projets tapés dans la barre de recherche.",
-   "a": "Agir : crée des favoris officiels pour les outils d'IA de l'équipe, et rappelle à tous qu'aucun vrai site ne demande de coller une commande dans Windows ou le Terminal. Vérifie aussi les extensions installées dans Chrome.",
-   "url": "https://thehackernews.com/2026/11/186-fake-ai-domains-redirect-users-to.html",
-   "src": "The Hacker News",
-   "en": {
-    "t": "Fake ChatGPT, Claude or Copilot sites: one typo can install malware",
-    "sum": "Security firm Island found 186 fake domains copying 27 AI tools (Claude, ChatGPT, Gemini, Copilot, Mistral…). A simple typo in the address leads to fake checks, spyware or extensions that hijack your searches.",
-    "c": "Understand: attackers buy addresses that look almost like the real ones (for example \"cluade\" instead of \"claude\"). The fake site asks you to copy and paste a \"verification\" command: that command installs the malware.",
-    "r": "Think: in a small business, everyone types their AI tool's address by hand. One mistake is enough to infect a PC, and rogue extensions can see client or project names typed into the search bar.",
-    "a": "Act: set up official bookmarks for your team's AI tools, and remind everyone that no real website asks you to paste a command into Windows or Terminal. Also check the extensions installed in Chrome."
-   },
-   "nl": {
-    "t": "Valse sites van ChatGPT, Claude of Copilot: één tikfout kan een virus installeren",
-    "sum": "Beveiligingsbedrijf Island vond 186 valse domeinen die 27 AI-tools nabootsen (Claude, ChatGPT, Gemini, Copilot, Mistral…). Een simpele tikfout in het adres leidt naar valse controles, spyware of extensies die je zoekopdrachten kapen.",
-    "c": "Begrijpen: hackers kopen adressen die bijna identiek zijn aan de echte (bijvoorbeeld \"cluade\" in plaats van \"claude\"). De valse site vraagt je een \"verificatie\"-commando te kopiëren en plakken: dat commando installeert de malware.",
-    "r": "Nadenken: in een kmo typt iedereen het adres van zijn AI-tool met de hand. Eén fout volstaat om een pc te besmetten, en valse extensies kunnen namen van klanten of projecten zien die je in de zoekbalk typt.",
-    "a": "Doen: maak officiële bladwijzers voor de AI-tools van je team en herinner iedereen eraan dat geen echte website vraagt om een commando in Windows of Terminal te plakken. Controleer ook de geïnstalleerde extensies in Chrome."
    }
   }
  ]
