@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-12",
  "items": [
+  {
+   "id": "n20261212b",
+   "d": "2026-12-10",
+   "s": "anthropic",
+   "imp": 1,
+   "t": "Claude Duet sort de l'aperçu, mais pas encore en Europe",
+   "sum": "Anthropic ouvre Claude Duet, son agent personnel qui gère mails, agenda et petites tâches, aux abonnés payants de plus de 150 pays. Selon The Rundown, l'Espace économique européen, le Royaume-Uni et la Suisse sont exclus pour l'instant.",
+   "c": "Comprendre : Duet travaille sur son propre ordinateur dans le cloud, avec un navigateur. Il reprend la mémoire et les apps connectées de ton compte Claude. Les paiements et suppressions demandent ton accord.",
+   "r": "Réfléchir : ce type d'assistant arrivera tôt ou tard en Belgique. C'est le moment de réfléchir à ce que tu acceptes de déléguer à une IA.",
+   "a": "Culture générale : rien à faire.",
+   "url": "https://www.therundown.ai/news/claude-duet-global-rollout",
+   "src": "The Rundown AI",
+   "en": {
+    "t": "Claude Duet leaves preview, but not yet in Europe",
+    "sum": "Anthropic is opening Claude Duet, its personal agent for email, calendar and small tasks, to paid subscribers in over 150 countries. According to The Rundown, the European Economic Area, the UK and Switzerland are excluded for now.",
+    "c": "Understand: Duet works on its own cloud computer with a browser. It reuses the memory and connected apps of your Claude account. Payments and deletions need your approval.",
+    "r": "Think: this kind of assistant will reach Belgium sooner or later. Now is the time to decide what you are willing to hand over to an AI.",
+    "a": "General knowledge: nothing to do."
+   },
+   "nl": {
+    "t": "Claude Duet uit preview, maar nog niet in Europa",
+    "sum": "Anthropic opent Claude Duet, zijn persoonlijke agent voor mails, agenda en kleine taken, voor betalende abonnees in meer dan 150 landen. Volgens The Rundown vallen de Europese Economische Ruimte, het VK en Zwitserland voorlopig uit de boot.",
+    "c": "Begrijpen: Duet werkt op een eigen computer in de cloud, met een browser. Hij gebruikt het geheugen en de gekoppelde apps van je Claude-account. Betalingen en verwijderingen vragen jouw akkoord.",
+    "r": "Nadenken: zo'n assistent komt vroeg of laat naar België. Denk nu al na over wat je aan een AI wilt overlaten.",
+    "a": "Algemene kennis: niets te doen."
+   }
+  },
+  {
+   "id": "n20261212a",
+   "d": "2026-12-09",
+   "s": "google",
+   "imp": 2,
+   "t": "Gemini : l'agent de travail et les « Minis » s'ouvrent à toutes les entreprises",
+   "sum": "Selon Google, son agent Gemini arrive dans Gmail, Docs et les autres apps Workspace pour les entreprises de toute taille. Google présente aussi les « Minis », des agents collègues personnels ou d'équipe, d'abord en aperçu.",
+   "c": "Comprendre : l'agent fait des tâches dans tes apps Workspace. Le déploiement se fait par étapes : nouveaux clients d'abord, clients actuels dans les semaines à venir. Aucune date précise n'est donnée pour l'Europe.",
+   "r": "Réfléchir : un agent qui agit dans les mails et les fichiers peut faire gagner du temps, mais il touche à des données sensibles. Les options de stockage des données dans une région précise sont prévues début 2027.",
+   "a": "Agir : si ta PME est sur Google Workspace, regarde dans la console admin quand l'agent apparaît et décide qui peut l'utiliser avant de l'ouvrir à tous.",
+   "url": "https://betanews.com/article/google-gemini-agent-every-business-minis/",
+   "src": "BetaNews",
+   "en": {
+    "t": "Gemini: the work agent and \"Minis\" open to all businesses",
+    "sum": "According to Google, its Gemini agent is coming to Gmail, Docs and other Workspace apps for businesses of any size. Google is also previewing \"Minis\", personal or team coworker agents.",
+    "c": "Understand: the agent carries out tasks inside your Workspace apps. Rollout is staged: new customers first, existing customers in the coming weeks. No specific date is given for Europe.",
+    "r": "Think: an agent acting in email and files can save time, but it touches sensitive data. Data residency options are planned for early 2027.",
+    "a": "Act: if your SME uses Google Workspace, watch the admin console for the agent and decide who may use it before opening it to everyone."
+   },
+   "nl": {
+    "t": "Gemini: de werkagent en \"Minis\" openen voor alle bedrijven",
+    "sum": "Volgens Google komt zijn Gemini-agent naar Gmail, Docs en andere Workspace-apps voor bedrijven van elke grootte. Google toont ook \"Minis\", persoonlijke of teamagenten, eerst als preview.",
+    "c": "Begrijpen: de agent voert taken uit in je Workspace-apps. De uitrol gebeurt in fases: eerst nieuwe klanten, bestaande klanten in de komende weken. Voor Europa is er geen precieze datum.",
+    "r": "Nadenken: een agent die in mails en bestanden werkt, bespaart tijd, maar raakt gevoelige gegevens. Opties om data in een bepaalde regio te bewaren komen begin 2027.",
+    "a": "Doen: werkt je kmo met Google Workspace? Volg in de adminconsole wanneer de agent verschijnt en beslis wie hem mag gebruiken voor je hem voor iedereen opent."
+   }
+  },
   {
    "id": "n20261208a",
    "d": "2026-12-06",
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: in plaats van alles zelf in te stellen, kun je kant-en-klare pakketten aan Copilot toevoegen voor een taak (offertes, klantopvolging…). Microsoft zegt nog niet welke abonnementen, landen of prijzen gelden.",
     "r": "Nadenken: als je kmo Microsoft 365 gebruikt, kunnen die pakketten tijd besparen. Maar elke plug-in die aan je software gekoppeld is, ziet gegevens: je moet weten wie hem maakte en wat hij kan lezen.",
     "a": "Doen: bekijk de catalogus (aka.ms/plugins) en noteer één of twee nuttige plug-ins. Vraag je IT-verantwoordelijke welke gegevens een plug-in kan lezen voor je hem aanzet."
-   }
-  },
-  {
-   "id": "n20261117a",
-   "d": "2026-11-16",
-   "s": "google",
-   "imp": 3,
-   "t": "Des pirates utilisent une IA qui transforme les correctifs en attaques, sans humain",
-   "sum": "Selon Google, des pirates utilisent un outil IA qui compare le code d'un logiciel avant et après un correctif, trouve la faille et l'attaque tout seul. Des sites web français (médias, éducation) étaient visés.",
-   "c": "Comprendre : dès qu'un correctif sort, l'IA peut fabriquer l'attaque en quelques jours, voire en un jour. Le temps entre « mise à jour disponible » et « attaque » se réduit fortement.",
-   "r": "Réfléchir : une PME qui attend des semaines pour mettre à jour son site, son imprimante réseau ou son serveur devient une cible facile. Les petits sites WordPress ou PHP sont concernés.",
-   "a": "Agir : active les mises à jour automatiques de ton site, de tes extensions et de tes logiciels. Demande à ton prestataire web en combien de jours il installe les correctifs de sécurité.",
-   "url": "https://thenextweb.com/news/google-gtig-ai-exploits-patches-no-human",
-   "src": "The Next Web (rapport Google Threat Intelligence)",
-   "en": {
-    "t": "Hackers use an AI that turns security patches into attacks, with no human involved",
-    "sum": "According to Google, attackers use an AI tool that compares software code before and after a patch, finds the flaw and attacks on its own. French websites (media, education) were targeted.",
-    "c": "Understand: as soon as a patch is released, AI can build the attack within days, sometimes within a day. The gap between \"update available\" and \"attack\" is shrinking fast.",
-    "r": "Reflect: a small business that waits weeks to update its website, network printer or server becomes an easy target. Small WordPress or PHP sites are affected.",
-    "a": "Act: turn on automatic updates for your website, plugins and software. Ask your web provider how many days it takes them to install security patches."
-   },
-   "nl": {
-    "t": "Hackers gebruiken AI die beveiligingsupdates omzet in aanvallen, zonder mens",
-    "sum": "Volgens Google gebruiken hackers een AI-tool die de code van software vóór en na een update vergelijkt, het lek vindt en zelf aanvalt. Franse websites (media, onderwijs) waren het doelwit.",
-    "c": "Begrijpen: zodra een update verschijnt, kan AI de aanval binnen enkele dagen bouwen, soms binnen één dag. De tijd tussen \"update beschikbaar\" en \"aanval\" wordt veel korter.",
-    "r": "Nadenken: een kmo die weken wacht om haar website, netwerkprinter of server bij te werken, wordt een makkelijk doelwit. Kleine WordPress- of PHP-sites lopen risico.",
-    "a": "Doen: zet automatische updates aan voor je website, plug-ins en software. Vraag je webbouwer binnen hoeveel dagen hij beveiligingsupdates installeert."
-   }
-  },
-  {
-   "id": "n20261115b",
-   "d": "2026-11-13",
-   "s": "openai",
-   "imp": 1,
-   "t": "ChatGPT Wallet : les agents de ChatGPT peuvent payer tes achats (États-Unis)",
-   "sum": "Selon OpenAI, ChatGPT Wallet permet à ses agents « dots » d'acheter en ligne pour toi. Chaque achat doit être validé par Face ID ou empreinte, et le vendeur reçoit un numéro de carte de remplacement, pas ta vraie carte.",
-   "c": "Comprendre : c'est réservé pour l'instant aux abonnés ChatGPT Pro aux États-Unis, avec une carte américaine. Visa, Mastercard et American Express sont partenaires. Aucune date n'est donnée pour l'Europe.",
-   "r": "Réfléchir : les achats faits par des agents IA arrivent. Pour une boutique en ligne, ça veut dire de nouveaux clients « robots », mais certains sites risquent de les bloquer sans le vouloir.",
-   "a": "Culture générale : rien à faire pour l'instant en Belgique. Si tu as un e-shop, demande à ton prestataire s'il prévoit d'accepter les achats par agents IA.",
-   "url": "https://ppc.land/openai-hands-its-ai-agents-a-wallet-without-the-real-card-number-in-it/",
-   "src": "PPC Land",
-   "en": {
-    "t": "ChatGPT Wallet: ChatGPT agents can pay for your purchases (US)",
-    "sum": "According to OpenAI, ChatGPT Wallet lets its \"dots\" agents shop online for you. Each purchase must be approved with Face ID or a fingerprint, and the merchant gets a substitute card number, not your real card.",
-    "c": "Understand: for now it is limited to ChatGPT Pro subscribers in the US with a US card. Visa, Mastercard and American Express are partners. No date has been given for Europe.",
-    "r": "Reflect: purchases made by AI agents are coming. For an online shop, that means new \"robot\" customers, but some sites may block them by accident.",
-    "a": "General knowledge: nothing to do yet in Belgium. If you run an online shop, ask your provider whether they plan to accept AI agent purchases."
-   },
-   "nl": {
-    "t": "ChatGPT Wallet: agents van ChatGPT kunnen je aankopen betalen (VS)",
-    "sum": "Volgens OpenAI laat ChatGPT Wallet zijn \"dots\"-agents online aankopen doen voor jou. Elke aankoop moet je goedkeuren met Face ID of vingerafdruk, en de verkoper krijgt een vervangend kaartnummer, niet je echte kaart.",
-    "c": "Begrijpen: voorlopig enkel voor ChatGPT Pro-abonnees in de VS met een Amerikaanse kaart. Visa, Mastercard en American Express zijn partners. Er is nog geen datum voor Europa.",
-    "r": "Nadenken: aankopen door AI-agents komen eraan. Voor een webshop betekent dat nieuwe \"robot\"-klanten, maar sommige sites blokkeren ze misschien per ongeluk.",
-    "a": "Algemene kennis: voorlopig niets te doen in België. Heb je een webshop, vraag dan aan je leverancier of die aankopen via AI-agents zal aanvaarden."
    }
   }
  ]
