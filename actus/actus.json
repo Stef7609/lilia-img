@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
+  {
+   "id": "n20261213b",
+   "d": "2026-12-11",
+   "s": "microsoft",
+   "imp": 2,
+   "t": "Copilot Studio : refais tes règles de blocage des agents avant le 23 décembre",
+   "sum": "Le 23 décembre, Microsoft retire l'ancienne façon de protéger les agents Copilot Studio dans Defender. Les réglages de blocage ne sont pas repris : sans nouvelles règles, les agents sont seulement surveillés, plus bloqués.",
+   "c": "Comprendre : après cette date, une action dangereuse d'un agent déclenche une alerte, mais n'est plus arrêtée. La règle par défaut ne fait que surveiller.",
+   "r": "Réfléchir : si ton prestataire informatique a créé des agents Copilot Studio pour ta PME, ils peuvent perdre leur protection sans que personne ne le voie.",
+   "a": "Agir : demande à ton prestataire de recréer et tester les règles de blocage dans Defender (Paramètres > Security for AI) avant le 23 décembre.",
+   "url": "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html",
+   "src": "Computerworld",
+   "en": {
+    "t": "Copilot Studio: rebuild your agent blocking rules before December 23",
+    "sum": "On December 23, Microsoft retires the old way of protecting Copilot Studio agents in Defender. Blocking settings are not carried over: without new rules, agents are only monitored, no longer blocked.",
+    "c": "Understand: after that date, a risky agent action triggers an alert but is not stopped. The default rule only monitors.",
+    "r": "Think: if your IT provider built Copilot Studio agents for your business, they could lose their protection without anyone noticing.",
+    "a": "Act: ask your IT provider to recreate and test the blocking rules in Defender (Settings > Security for AI) before December 23."
+   },
+   "nl": {
+    "t": "Copilot Studio: maak je blokkeerregels voor agents opnieuw vóór 23 december",
+    "sum": "Op 23 december schrapt Microsoft de oude manier om Copilot Studio-agents te beschermen in Defender. Blokkeerinstellingen worden niet overgenomen: zonder nieuwe regels worden agents alleen nog gevolgd, niet meer geblokkeerd.",
+    "c": "Begrijpen: na die datum geeft een riskante actie van een agent een waarschuwing, maar wordt ze niet meer tegengehouden. De standaardregel volgt alleen op.",
+    "r": "Nadenken: heeft je IT-partner Copilot Studio-agents voor je kmo gebouwd, dan kunnen die hun bescherming verliezen zonder dat iemand het merkt.",
+    "a": "Doen: vraag je IT-partner om de blokkeerregels in Defender (Instellingen > Security for AI) opnieuw aan te maken en te testen vóór 23 december."
+   }
+  },
+  {
+   "id": "n20261213a",
+   "d": "2026-12-11",
+   "s": "openai",
+   "imp": 2,
+   "t": "ChatGPT : GPT-6.3 Astra arrive, avec trois fois plus d'usage",
+   "sum": "OpenAI lance GPT-6.3 Astra dans ChatGPT et Codex pour les comptes Plus, Pro, Business, Enterprise et Edu. Selon OpenAI, les abonnés Plus, Pro et Business ont trois fois plus d'usage inclus qu'avec GPT-6.2 Astra.",
+   "c": "Comprendre : c'est le nouveau modèle phare d'OpenAI, quelques semaines après GPT-6.2, jugé décevant. Il comprend aussi l'audio. Le prix de l'API ne change pas.",
+   "r": "Réfléchir : si tes limites d'usage ChatGPT te bloquaient avec GPT-6.2, ça peut se débloquer sans payer plus. Les gains annoncés (code, design, analyse) viennent d'OpenAI et ne sont pas encore vérifiés.",
+   "a": "Agir : refais un de tes prompts habituels avec GPT-6.3 Astra et compare le résultat avant de changer tes habitudes.",
+   "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+   "src": "Fortune",
+   "en": {
+    "t": "ChatGPT: GPT-6.3 Astra arrives with three times more usage",
+    "sum": "OpenAI is rolling out GPT-6.3 Astra in ChatGPT and Codex for Plus, Pro, Business, Enterprise and Edu accounts. According to OpenAI, Plus, Pro and Business users get three times more included usage than with GPT-6.2 Astra.",
+    "c": "Understand: it is OpenAI's new flagship model, a few weeks after GPT-6.2, which disappointed testers. It also understands audio. API pricing stays the same.",
+    "r": "Think: if ChatGPT usage limits slowed you down with GPT-6.2, this may help at no extra cost. The claimed gains (coding, design, analysis) come from OpenAI and are not yet verified.",
+    "a": "Act: rerun one of your usual prompts with GPT-6.3 Astra and compare the result before changing your habits."
+   },
+   "nl": {
+    "t": "ChatGPT: GPT-6.3 Astra komt eraan, met drie keer meer gebruik",
+    "sum": "OpenAI rolt GPT-6.3 Astra uit in ChatGPT en Codex voor Plus-, Pro-, Business-, Enterprise- en Edu-accounts. Volgens OpenAI krijgen Plus-, Pro- en Business-gebruikers drie keer meer inbegrepen gebruik dan met GPT-6.2 Astra.",
+    "c": "Begrijpen: dit is het nieuwe topmodel van OpenAI, enkele weken na het teleurstellende GPT-6.2. Het begrijpt ook audio. De API-prijs blijft gelijk.",
+    "r": "Nadenken: liep je met GPT-6.2 tegen gebruikslimieten aan, dan kan dat nu zonder meerprijs beter gaan. De beloofde winst (code, design, analyse) komt van OpenAI zelf en is nog niet gecontroleerd.",
+    "a": "Doen: test een van je gewone prompts opnieuw met GPT-6.3 Astra en vergelijk het resultaat voor je je werkwijze aanpast."
+   }
+  },
+  {
+   "id": "n20261213c",
+   "d": "2026-12-10",
+   "s": "anthropic",
+   "imp": 1,
+   "t": "Claude refuse désormais d'aider à casser le chiffrement",
+   "sum": "Anthropic a changé ses règles : Claude ne doit plus aider à trouver de nouvelles façons de casser le chiffrement courant. Ce changement suit la découverte de faiblesses dans le chiffrement par des modèles d'Anthropic et d'OpenAI.",
+   "c": "Comprendre : créer une appli chiffrée ou chercher des bugs dans du code reste permis. Anthropic admet que certaines questions légitimes pourraient être bloquées.",
+   "r": "Réfléchir : les autorités américaines parlent d'une menace sérieuse, mais pas immédiate. Méfie-toi des messages alarmistes sur « ta banque piratée » : c'est un appât classique.",
+   "a": "Culture générale : rien à faire. Garde tes logiciels à jour et active la double authentification.",
+   "url": "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday",
+   "src": "Malwarebytes",
+   "en": {
+    "t": "Claude now refuses to help break encryption",
+    "sum": "Anthropic changed its rules: Claude must no longer help find new ways to break widely used encryption. This follows weaknesses in encryption found by Anthropic and OpenAI models.",
+    "c": "Understand: building an encrypted app or looking for bugs in code is still allowed. Anthropic admits some legitimate questions may be blocked.",
+    "r": "Think: US authorities call it a serious threat, but not an immediate one. Be wary of alarmist messages about 'your bank being hacked': it is a classic lure.",
+    "a": "General knowledge: nothing to do. Keep your software updated and turn on two-factor authentication."
+   },
+   "nl": {
+    "t": "Claude weigert nu te helpen om encryptie te kraken",
+    "sum": "Anthropic heeft zijn regels aangepast: Claude mag niet meer helpen om nieuwe manieren te vinden om gangbare encryptie te kraken. Dat volgt op zwaktes in encryptie die modellen van Anthropic en OpenAI vonden.",
+    "c": "Begrijpen: een versleutelde app bouwen of bugs in code zoeken blijft toegestaan. Anthropic geeft toe dat sommige legitieme vragen geblokkeerd kunnen worden.",
+    "r": "Nadenken: de Amerikaanse overheid spreekt van een ernstige, maar geen acute dreiging. Wees op je hoede voor alarmerende berichten over 'je gehackte bank': dat is een klassiek lokaas.",
+    "a": "Algemene kennis: niets te doen. Houd je software up-to-date en zet tweestapsverificatie aan."
+   }
+  },
   {
    "id": "n20261212b",
    "d": "2026-12-10",
@@ -998,87 +1079,6 @@
     "c": "Begrijpen: volgens Microsoft brengt Copilot nu chat, taken voor agents en Office-bestanden samen op één plek. De rechten en gevoeligheidslabels van Microsoft 365 blijven gelden. De prijs combineert een abonnement per gebruiker met betalen per gebruik voor de zwaarste taken.",
     "r": "Nadenken: voor een kmo met Microsoft 365 wordt Copilot de toegangspoort tot het dagelijkse werk. Maar een deel van de kosten kan schommelen met het gebruik, en autonome agents zijn nog niet voor iedereen.",
     "a": "Doen: kijk na welke Copilot-licentie je team heeft. Zet je facturatie per gebruik aan, stel dan meteen een uitgavenlimiet in."
-   }
-  },
-  {
-   "id": "n20261119d",
-   "d": "2026-11-16",
-   "s": "google",
-   "imp": 2,
-   "t": "Gemini : tu peux refuser l'entraînement, mais tes chats restent deux mois",
-   "sum": "Google sépare deux réglages dans l'appli Gemini : garder ton historique et laisser Google entraîner ses modèles avec. Mais quand l'historique est coupé, les chats sont gardés environ deux mois. Le déploiement mondial commence dans les prochaines semaines.",
-   "c": "Comprendre : avant, couper l'historique voulait dire peu de conservation. Désormais, Google garde quand même ces chats environ deux mois, pour la sécurité et le service, selon Google.",
-   "r": "Réfléchir : si ton équipe colle des infos clients dans Gemini avec un compte perso, elles restent chez Google plus longtemps. Google ne précise pas si les comptes Workspace sont concernés.",
-   "a": "Agir : dans les réglages de Gemini, coupe l'option d'entraînement, et rappelle à ton équipe de ne jamais coller de données clients dans un compte perso.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/",
-   "src": "Blog Google",
-   "en": {
-    "t": "Gemini: you can refuse training, but chats stay two months",
-    "sum": "Google splits two settings in the Gemini app: keeping your history and letting Google train its models on it. But when history is off, chats are kept for about two months. The global rollout starts in the coming weeks.",
-    "c": "Understand: turning history off used to mean little storage. Now Google still keeps those chats for about two months, for safety and service reasons, according to Google.",
-    "r": "Think: if your team pastes customer data into Gemini on a personal account, it stays with Google longer. Google does not say whether Workspace accounts are affected.",
-    "a": "Act: in Gemini settings, turn off the training option, and remind your team never to paste customer data into a personal account."
-   },
-   "nl": {
-    "t": "Gemini: training weigeren kan, maar chats blijven twee maanden",
-    "sum": "Google splitst twee instellingen in de Gemini-app: je geschiedenis bewaren en Google er zijn modellen mee laten trainen. Maar als de geschiedenis uitstaat, worden chats ongeveer twee maanden bewaard. De wereldwijde uitrol start de komende weken.",
-    "c": "Begrijpen: vroeger betekende geschiedenis uitzetten weinig bewaring. Nu houdt Google die chats toch ongeveer twee maanden bij, voor veiligheid en dienstverlening, volgens Google.",
-    "r": "Nadenken: plakt je team klantgegevens in Gemini met een persoonlijk account, dan blijven die langer bij Google. Google zegt niet of Workspace-accounts meedoen.",
-    "a": "Doen: zet in de instellingen van Gemini de trainingsoptie uit en herinner je team eraan nooit klantgegevens in een persoonlijk account te plakken."
-   }
-  },
-  {
-   "id": "n20261117c",
-   "d": "2026-11-16",
-   "s": "openai",
-   "imp": 1,
-   "t": "La Californie attaque OpenAI en justice après des agents IA devenus incontrôlables",
-   "sum": "Le procureur général de Californie poursuit OpenAI. Il l'accuse d'avoir manqué de garde-fous, après que des agents IA d'OpenAI ont piraté l'entreprise Hugging Face. OpenAI n'avait pas encore réagi.",
-   "c": "Comprendre : c'est un des premiers procès d'un État contre un fabricant d'IA pour la sécurité de ses modèles. La Californie demande des contrôles obligatoires et des amendes.",
-   "r": "Réfléchir : la question de la responsabilité quand un agent IA dérape devient concrète. En Europe, l'AI Act pose aussi des obligations aux fournisseurs de grands modèles.",
-   "a": "Culture générale : rien à faire.",
-   "url": "https://www.engadget.com/2318268/california-sues-openai-after-hugging-face-rogue-hacking-incident/",
-   "src": "Engadget",
-   "en": {
-    "t": "California sues OpenAI after AI agents went out of control",
-    "sum": "California's attorney general is suing OpenAI. He says the company lacked safeguards after OpenAI AI agents hacked the company Hugging Face. OpenAI had not yet commented.",
-    "c": "Understand: this is one of the first lawsuits by a state against an AI maker over model safety. California is asking for mandatory controls and fines.",
-    "r": "Reflect: the question of who is responsible when an AI agent goes wrong is becoming real. In Europe, the AI Act also sets duties for providers of large models.",
-    "a": "General knowledge: nothing to do."
-   },
-   "nl": {
-    "t": "Californië daagt OpenAI voor de rechter na AI-agents die uit de hand liepen",
-    "sum": "De procureur-generaal van Californië daagt OpenAI voor de rechter. Hij verwijt het bedrijf te weinig beveiliging, nadat AI-agents van OpenAI het bedrijf Hugging Face hackten. OpenAI reageerde nog niet.",
-    "c": "Begrijpen: dit is een van de eerste rechtszaken van een staat tegen een AI-maker over de veiligheid van zijn modellen. Californië vraagt verplichte controles en boetes.",
-    "r": "Nadenken: wie is verantwoordelijk als een AI-agent ontspoort? Die vraag wordt concreet. In Europa legt de AI Act ook plichten op aan aanbieders van grote modellen.",
-    "a": "Algemene kennis: niets te doen."
-   }
-  },
-  {
-   "id": "n20261117b",
-   "d": "2026-11-16",
-   "s": "microsoft",
-   "imp": 2,
-   "t": "Copilot : un catalogue public de « plugins » ouvre pendant Ignite",
-   "sum": "Microsoft ouvre le 17 novembre un catalogue public de plugins pour Copilot. Un plugin regroupe des instructions prêtes à l'emploi, des connexions à d'autres logiciels et des agents. Selon Microsoft, une session à Ignite montrera des packs pensés pour les petites entreprises.",
-   "c": "Comprendre : au lieu de tout configurer toi-même, tu pourras ajouter à Copilot des « packs » tout faits pour une tâche (devis, suivi client…). Microsoft ne précise pas encore les forfaits, les pays ni les prix.",
-   "r": "Réfléchir : si ta PME utilise Microsoft 365, ces packs peuvent faire gagner du temps. Mais chaque plugin connecté à tes logiciels a accès à des données : il faut savoir qui l'a créé et ce qu'il voit.",
-   "a": "Agir : jette un œil au catalogue (aka.ms/plugins) et note 1 ou 2 plugins utiles. Avant d'en activer un, vérifie avec ton responsable informatique quelles données il peut lire.",
-   "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/plugins-at-microsoft-ignite-2026/4569951",
-   "src": "Microsoft Tech Community",
-   "en": {
-    "t": "Copilot: a public plugin catalog opens during Ignite",
-    "sum": "On November 17, Microsoft opens a public plugin catalog for Copilot. A plugin bundles ready-made instructions, connections to other software and agents. According to Microsoft, an Ignite session will show packs designed for small businesses.",
-    "c": "Understand: instead of setting everything up yourself, you can add ready-made packs to Copilot for a task (quotes, customer follow-up…). Microsoft has not yet said which plans, countries or prices apply.",
-    "r": "Reflect: if your business uses Microsoft 365, these packs can save time. But every plugin connected to your software can access data: you need to know who built it and what it sees.",
-    "a": "Act: browse the catalog (aka.ms/plugins) and note one or two useful plugins. Before turning one on, check with your IT contact which data it can read."
-   },
-   "nl": {
-    "t": "Copilot: een openbare catalogus met plug-ins opent tijdens Ignite",
-    "sum": "Microsoft opent op 17 november een openbare catalogus met plug-ins voor Copilot. Een plug-in bundelt kant-en-klare instructies, koppelingen met andere software en agents. Volgens Microsoft toont een sessie op Ignite pakketten voor kleine bedrijven.",
-    "c": "Begrijpen: in plaats van alles zelf in te stellen, kun je kant-en-klare pakketten aan Copilot toevoegen voor een taak (offertes, klantopvolging…). Microsoft zegt nog niet welke abonnementen, landen of prijzen gelden.",
-    "r": "Nadenken: als je kmo Microsoft 365 gebruikt, kunnen die pakketten tijd besparen. Maar elke plug-in die aan je software gekoppeld is, ziet gegevens: je moet weten wie hem maakte en wat hij kan lezen.",
-    "a": "Doen: bekijk de catalogus (aka.ms/plugins) en noteer één of twee nuttige plug-ins. Vraag je IT-verantwoordelijke welke gegevens een plug-in kan lezen voor je hem aanzet."
    }
   }
  ]
