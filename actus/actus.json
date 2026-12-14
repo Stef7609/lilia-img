@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
+  {
+   "id": "n20261214a",
+   "d": "2026-12-12",
+   "s": "microsoft",
+   "imp": 2,
+   "t": "Copilot : connecte-toi avant le 31 décembre pour garder tes anciennes discussions",
+   "sum": "Microsoft passe les comptes personnels vers une nouvelle version de Copilot. Selon Microsoft, les discussions et images non transférées au 31 décembre 2026 ne pourront plus l'être ensuite.",
+   "c": "Comprendre : il suffit de te connecter avec le même compte personnel sur copilot.com ou dans la nouvelle appli. Les comptes de travail ou d'école changent peu : surtout le nom et l'icône.",
+   "r": "Réfléchir : dans beaucoup de PME, on utilise Copilot avec un compte perso. Des prompts ou des textes utiles peuvent disparaître sans qu'on s'en rende compte.",
+   "a": "Agir : avant le 31 décembre, demande à ton équipe qui utilise Copilot avec un compte personnel de s'y connecter une fois, et de copier ce qui est important.",
+   "url": "https://support.microsoft.com/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
+   "src": "Microsoft Support",
+   "en": {
+    "t": "Copilot: sign in before December 31 to keep your old chats",
+    "sum": "Microsoft is moving personal accounts to a new version of Copilot. According to Microsoft, chats and images not migrated by December 31, 2026 cannot be moved afterwards.",
+    "c": "Understand: you just need to sign in with the same personal account at copilot.com or in the new app. Work and school accounts barely change: mostly the name and icon.",
+    "r": "Think: in many small businesses, people use Copilot with a personal account. Useful prompts or texts can vanish without anyone noticing.",
+    "a": "Act: before December 31, ask team members who use Copilot with a personal account to sign in once and copy anything important."
+   },
+   "nl": {
+    "t": "Copilot: meld je aan vóór 31 december om je oude gesprekken te houden",
+    "sum": "Microsoft zet persoonlijke accounts over naar een nieuwe versie van Copilot. Volgens Microsoft kunnen gesprekken en afbeeldingen die op 31 december 2026 niet zijn overgezet, daarna niet meer mee.",
+    "c": "Begrijpen: je hoeft je alleen aan te melden met hetzelfde persoonlijke account op copilot.com of in de nieuwe app. Werk- en schoolaccounts veranderen weinig: vooral de naam en het icoon.",
+    "r": "Nadenken: in veel kmo's gebruikt men Copilot met een persoonlijk account. Nuttige prompts of teksten kunnen ongemerkt verdwijnen.",
+    "a": "Doen: vraag vóór 31 december aan wie Copilot met een persoonlijk account gebruikt om zich één keer aan te melden en het belangrijkste te kopiëren."
+   }
+  },
   {
    "id": "n20261213b",
    "d": "2026-12-11",
@@ -53,6 +80,33 @@
     "c": "Begrijpen: dit is het nieuwe topmodel van OpenAI, enkele weken na het teleurstellende GPT-6.2. Het begrijpt ook audio. De API-prijs blijft gelijk.",
     "r": "Nadenken: liep je met GPT-6.2 tegen gebruikslimieten aan, dan kan dat nu zonder meerprijs beter gaan. De beloofde winst (code, design, analyse) komt van OpenAI zelf en is nog niet gecontroleerd.",
     "a": "Doen: test een van je gewone prompts opnieuw met GPT-6.3 Astra en vergelijk het resultaat voor je je werkwijze aanpast."
+   }
+  },
+  {
+   "id": "n20261214b",
+   "d": "2026-12-10",
+   "s": "anthropic",
+   "imp": 1,
+   "t": "Anthropic juge les risques de l'IA plus élevés et retarde son prochain modèle",
+   "sum": "Selon son propre rapport, Anthropic relève son niveau de risque pour une IA qui échappe au contrôle, de « très bas » à « bas ». L'entraînement de son prochain grand modèle est repoussé au moins à janvier.",
+   "c": "Comprendre : Anthropic dit voir ses modèles améliorer en partie eux-mêmes ses outils de recherche. Elle préfère ralentir et tester une pause de 14 jours avant d'utiliser un nouveau modèle en interne.",
+   "r": "Réfléchir : pour une PME, rien ne change dans Claude aujourd'hui. Mais le prochain gros modèle pourrait arriver plus tard que prévu.",
+   "a": "Culture générale : rien à faire.",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "src": "Anthropic",
+   "en": {
+    "t": "Anthropic rates AI risks higher and delays its next model",
+    "sum": "According to its own report, Anthropic raises its risk rating for AI escaping control, from \"very low\" to \"low\". Training of its next large model is pushed back to January at the earliest.",
+    "c": "Understand: Anthropic says its models are partly improving its own research tools. It prefers to slow down and is testing a 14-day pause before using a new model internally.",
+    "r": "Think: for a small business, nothing changes in Claude today. But the next big model may arrive later than expected.",
+    "a": "General knowledge: nothing to do."
+   },
+   "nl": {
+    "t": "Anthropic schat AI-risico's hoger in en stelt volgend model uit",
+    "sum": "Volgens haar eigen rapport verhoogt Anthropic het risico dat AI uit de hand loopt van \"zeer laag\" naar \"laag\". De training van haar volgende grote model wordt uitgesteld tot minstens januari.",
+    "c": "Begrijpen: Anthropic zegt dat haar modellen deels zelf haar onderzoekstools verbeteren. Ze vertraagt liever en test een pauze van 14 dagen voor ze een nieuw model intern gebruikt.",
+    "r": "Nadenken: voor een kmo verandert er vandaag niets in Claude. Maar het volgende grote model kan later komen dan verwacht.",
+    "a": "Algemene kennis: niets te doen."
    }
   },
   {
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: een aanvaller kan een server met Java overnemen zonder wachtwoord. Op 17 november waren nog geen echte aanvallen gemeld.",
     "r": "Nadenken: Java zit verstopt in tools zoals Jira, Confluence, Jenkins of Elasticsearch. En AI vindt zulke lekken steeds sneller.",
     "a": "Doen: vraag je IT-partner of je servers of software Java gebruiken, laat de update installeren en de diensten herstarten."
-   }
-  },
-  {
-   "id": "n20261118b",
-   "d": "2026-11-17",
-   "s": "openai",
-   "imp": 2,
-   "t": "GPT-6.2 Astra et Sol : deux nouveaux modèles OpenAI, dont un nettement moins cher",
-   "sum": "OpenAI a lancé GPT-6.2 Astra, pour les gros projets, et GPT-6.2 Sol, plus rapide et environ cinq fois moins cher. Ils arrivent dans ChatGPT Work et Codex pour les forfaits Plus, Pro, Enterprise et Edu, et dans l'API.",
-   "c": "Comprendre : selon OpenAI, Astra coûte moins d'un tiers par tâche que GPT-6 Astra. Dans l'API, Sol coûte 2 $ par million de jetons en entrée et 10 $ en sortie, contre 8 $ et 40 $ pour Astra. Le forfait Business n'est pas cité dans l'annonce.",
-   "r": "Réfléchir : pour une PME, le plus intéressant est Sol. Il peut faire tourner des tâches répétitives (mails, résumés, petits agents) pour beaucoup moins cher. Astra se garde pour les dossiers complexes.",
-   "a": "Agir : si tu utilises l'API d'OpenAI, teste Sol sur une tâche courante et compare la qualité et la facture avec ton modèle actuel.",
-   "url": "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531",
-   "src": "OpenAI Developer Community",
-   "en": {
-    "t": "GPT-6.2 Astra and Sol: two new OpenAI models, one much cheaper",
-    "sum": "OpenAI launched GPT-6.2 Astra, for big projects, and GPT-6.2 Sol, faster and about five times cheaper. They come to ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu plans, and to the API.",
-    "c": "Understand: according to OpenAI, Astra costs less than a third per task compared with GPT-6 Astra. In the API, Sol costs $2 per million input tokens and $10 output, versus $8 and $40 for Astra. The Business plan is not mentioned in the announcement.",
-    "r": "Think: for an SME, Sol is the most interesting one. It can run repetitive tasks (emails, summaries, small agents) for much less. Keep Astra for complex work.",
-    "a": "Act: if you use the OpenAI API, test Sol on an everyday task and compare quality and cost with your current model."
-   },
-   "nl": {
-    "t": "GPT-6.2 Astra en Sol: twee nieuwe OpenAI-modellen, waarvan één veel goedkoper",
-    "sum": "OpenAI lanceerde GPT-6.2 Astra, voor grote projecten, en GPT-6.2 Sol, sneller en ongeveer vijf keer goedkoper. Ze komen naar ChatGPT Work en Codex voor de abonnementen Plus, Pro, Enterprise en Edu, en naar de API.",
-    "c": "Begrijpen: volgens OpenAI kost Astra per taak minder dan een derde van GPT-6 Astra. In de API kost Sol 2 dollar per miljoen tokens invoer en 10 dollar uitvoer, tegenover 8 en 40 dollar voor Astra. Het Business-abonnement staat niet in de aankondiging.",
-    "r": "Nadenken: voor een kmo is Sol het interessantst. Het kan repetitieve taken (mails, samenvattingen, kleine agents) veel goedkoper uitvoeren. Astra hou je voor complexe dossiers.",
-    "a": "Doen: gebruik je de API van OpenAI, test Sol dan op een gewone taak en vergelijk kwaliteit en kostprijs met je huidige model."
-   }
-  },
-  {
-   "id": "n20261118a",
-   "d": "2026-11-17",
-   "s": "microsoft",
-   "imp": 2,
-   "t": "Ignite : Copilot devient une plateforme de travail, avec Word, Excel et PowerPoint intégrés",
-   "sum": "À Ignite, Microsoft a lancé « Home » et « Office in Copilot » : tu crées tes documents Word, Excel et PowerPoint directement dans l'appli Copilot. Un agent autonome, Autopilot, arrive aussi, mais seulement pour le programme d'essai Frontier.",
-   "c": "Comprendre : selon Microsoft, Copilot réunit maintenant le chat, les tâches confiées aux agents et les fichiers Office au même endroit. Les droits et étiquettes de sécurité de Microsoft 365 restent appliqués. Le prix mélange un abonnement par personne et un paiement à l'usage pour les tâches les plus lourdes.",
-   "r": "Réfléchir : pour une PME sous Microsoft 365, Copilot devient la porte d'entrée du travail quotidien. Mais une partie des coûts peut varier selon l'usage, et les agents autonomes ne sont pas encore pour tout le monde.",
-   "a": "Agir : vérifie quelle licence Copilot ton équipe possède. Si tu actives la facturation à l'usage, fixe tout de suite une limite de dépenses.",
-   "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
-   "src": "Microsoft Copilot Blog",
-   "en": {
-    "t": "Ignite: Copilot becomes a work platform, with Word, Excel and PowerPoint built in",
-    "sum": "At Ignite, Microsoft launched \"Home\" and \"Office in Copilot\": you create Word, Excel and PowerPoint files directly in the Copilot app. An autonomous agent, Autopilot, is also coming, but only for the Frontier early-access program.",
-    "c": "Understand: according to Microsoft, Copilot now brings chat, tasks handed to agents and Office files into one place. Microsoft 365 permissions and sensitivity labels still apply. Pricing mixes a per-user subscription with pay-as-you-go for the heaviest tasks.",
-    "r": "Think: for an SME on Microsoft 365, Copilot becomes the front door to daily work. But part of the cost can vary with usage, and autonomous agents are not available to everyone yet.",
-    "a": "Act: check which Copilot licence your team has. If you turn on usage-based billing, set a spending limit right away."
-   },
-   "nl": {
-    "t": "Ignite: Copilot wordt een werkplatform, met Word, Excel en PowerPoint ingebouwd",
-    "sum": "Op Ignite lanceerde Microsoft \"Home\" en \"Office in Copilot\": je maakt Word-, Excel- en PowerPoint-bestanden rechtstreeks in de Copilot-app. Er komt ook een autonome agent, Autopilot, maar enkel voor het testprogramma Frontier.",
-    "c": "Begrijpen: volgens Microsoft brengt Copilot nu chat, taken voor agents en Office-bestanden samen op één plek. De rechten en gevoeligheidslabels van Microsoft 365 blijven gelden. De prijs combineert een abonnement per gebruiker met betalen per gebruik voor de zwaarste taken.",
-    "r": "Nadenken: voor een kmo met Microsoft 365 wordt Copilot de toegangspoort tot het dagelijkse werk. Maar een deel van de kosten kan schommelen met het gebruik, en autonome agents zijn nog niet voor iedereen.",
-    "a": "Doen: kijk na welke Copilot-licentie je team heeft. Zet je facturatie per gebruik aan, stel dan meteen een uitgavenlimiet in."
    }
   }
  ]
