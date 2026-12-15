@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
+  {
+   "id": "n20261215a",
+   "d": "2026-12-14",
+   "s": "openai",
+   "imp": 2,
+   "t": "ChatGPT : les onglets Chat et Work fusionnent, Instant reste illimité",
+   "sum": "OpenAI supprime l'onglet séparé « Work » : ses outils (slides, sites, fichiers, navigateur) arrivent dans la conversation normale. Le déploiement commence pour Plus, Pro et Business, Enterprise suivra dans les prochaines semaines.",
+   "c": "Comprendre : une discussion démarre en mode Instant, qui ne compte pas dans tes limites. Les réflexions plus poussées, les images et la voix puisent dans un quota commun avec Codex. Tu vois ce qu'il te reste dans Réglages → Usage.",
+   "r": "Réfléchir : plus besoin de choisir le bon onglet, mais une équipe qui génère beaucoup d'images ou utilise beaucoup Codex peut atteindre la limite plus vite.",
+   "a": "Agir : montre à ton équipe où voir le quota (Réglages → Usage) et garde le mode Instant pour les questions simples.",
+   "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+   "src": "OpenAI Help Center",
+   "en": {
+    "t": "ChatGPT: Chat and Work tabs merge, Instant stays unlimited",
+    "sum": "OpenAI is removing the separate “Work” tab: its tools (slides, sites, files, browser) now live in the normal chat. Rollout starts for Plus, Pro and Business, with Enterprise in the coming weeks.",
+    "c": "Understand: a chat starts in Instant mode, which does not count toward your limits. Deeper reasoning, images and voice draw on one allowance shared with Codex. You can check what is left under Settings → Usage.",
+    "r": "Think: no more picking the right tab, but a team that makes many images or uses Codex a lot may hit the limit sooner.",
+    "a": "Act: show your team where to check the allowance (Settings → Usage) and keep Instant mode for simple questions."
+   },
+   "nl": {
+    "t": "ChatGPT: tabbladen Chat en Work samengevoegd, Instant blijft onbeperkt",
+    "sum": "OpenAI schrapt het aparte tabblad ‘Work’: de tools (slides, sites, bestanden, browser) zitten nu in het gewone gesprek. De uitrol start voor Plus, Pro en Business, Enterprise volgt de komende weken.",
+    "c": "Begrijpen: een gesprek start in de Instant-modus, die niet meetelt voor je limieten. Dieper nadenken, beelden en spraak gebruiken één gedeeld tegoed met Codex. Wat er overblijft, zie je bij Instellingen → Gebruik.",
+    "r": "Nadenken: je hoeft geen tabblad meer te kiezen, maar een team dat veel beelden maakt of veel Codex gebruikt, kan sneller aan de limiet zitten.",
+    "a": "Doen: toon je team waar ze het tegoed zien (Instellingen → Gebruik) en gebruik Instant voor eenvoudige vragen."
+   }
+  },
+  {
+   "id": "n20261215b",
+   "d": "2026-12-14",
+   "s": "microsoft",
+   "imp": 3,
+   "t": "Logiciel piraté : une IA d'attaque a sans doute volé des mots de passe dans des centaines d'entreprises",
+   "sum": "Selon Microsoft, la mise à jour du logiciel de diagnostic moteur SerDia (DEUTZ) a diffusé un programme voleur de mots de passe sur plus de mille ordinateurs. Microsoft pense qu'un outil d'attaque automatisé par IA a été utilisé, sans en être certain.",
+   "c": "Comprendre : les pirates n'ont pas attaqué les victimes une par une. Ils ont piégé un outil de mise à jour de confiance. Le script a été corrigé sept fois en moins de deux heures, un rythme typique d'agents IA.",
+   "r": "Réfléchir : un logiciel métier qui se met à jour seul peut devenir une porte d'entrée. Un antivirus silencieux ne prouve pas que tout va bien.",
+   "a": "Agir : si tu utilises SerDia (garages, flottes, ateliers moteurs), bloque l'outil de mise à jour et change les mots de passe enregistrés sur ces PC. Pour tous : arrête de stocker les mots de passe dans le navigateur des postes partagés.",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "src": "Microsoft Security Blog",
+   "en": {
+    "t": "Hijacked software: an AI attack tool likely stole passwords at hundreds of companies",
+    "sum": "According to Microsoft, the updater of the SerDia engine diagnostic software (DEUTZ) spread a password-stealing program to more than a thousand computers. Microsoft believes an AI-automated attack tool was used, but is not certain.",
+    "c": "Understand: the attackers did not target victims one by one. They booby-trapped a trusted update tool. The script was revised seven times in under two hours, a pace typical of AI agents.",
+    "r": "Think: business software that updates itself can become a way in. A quiet antivirus does not prove everything is fine.",
+    "a": "Act: if you use SerDia (garages, fleets, engine workshops), block the update tool and change the passwords saved on those PCs. For everyone: stop saving passwords in the browser on shared computers."
+   },
+   "nl": {
+    "t": "Gekaapte software: AI-aanvalstool stal wellicht wachtwoorden bij honderden bedrijven",
+    "sum": "Volgens Microsoft verspreidde de update van de motordiagnosesoftware SerDia (DEUTZ) een programma dat wachtwoorden steelt, op meer dan duizend computers. Microsoft denkt dat een door AI geautomatiseerde aanvalstool werd gebruikt, maar is niet zeker.",
+    "c": "Begrijpen: de aanvallers vielen de slachtoffers niet één voor één aan. Ze vergiftigden een vertrouwde updatetool. Het script werd zeven keer aangepast in minder dan twee uur, een tempo dat typisch is voor AI-agents.",
+    "r": "Nadenken: bedrijfssoftware die zichzelf bijwerkt, kan een toegangspoort worden. Een stille antivirus bewijst niet dat alles in orde is.",
+    "a": "Doen: gebruik je SerDia (garages, wagenparken, motorwerkplaatsen)? Blokkeer de updatetool en wijzig de wachtwoorden die op die pc's bewaard zijn. Voor iedereen: bewaar geen wachtwoorden meer in de browser van gedeelde pc's."
+   }
+  },
   {
    "id": "n20261214a",
    "d": "2026-12-12",
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: in plaats van elk bestand met de hand te labelen (\"vertrouwelijk\", \"HR\"…), beschrijf je de regel in zinnen en past Gemini die toe. Handmatige labels blijven ongemoeid.",
     "r": "Nadenken: handig voor de GDPR: weten waar gevoelige gegevens staan helpt ze te beschermen. Maar het is alleen voor dure abonnementen (Enterprise Plus, Frontline Plus), dus weinig kmo's hebben het.",
     "a": "Doen: heb je Enterprise Plus, kijk dan in de beheerconsole bij Beveiliging > Toegang en gegevensbeheer > Gegevensclassificatie en test een eenvoudige instructie. Anders: Algemene kennis: niets te doen."
-   }
-  },
-  {
-   "id": "n20261119c",
-   "d": "2026-11-17",
-   "s": "openai",
-   "imp": 2,
-   "t": "ChatGPT for Sales : ChatGPT se branche sur ton CRM",
-   "sum": "OpenAI lance ChatGPT for Sales, avec plus de 30 connexions vers des outils de vente comme Salesforce, HubSpot ou monday CRM. Un agent peut préparer tes rendez-vous et proposer les prochaines étapes. C'est réservé aux offres Business et Enterprise.",
-   "c": "Comprendre : ChatGPT peut lire et mettre à jour ton CRM, préparer un appel ou écrire un mail de suivi. L'administrateur doit l'activer.",
-   "r": "Réfléchir : ça peut faire gagner du temps à un petit commercial. Mais tes données clients passent par ChatGPT : vérifie le contrat et le RGPD. OpenAI précise que tout n'est pas dispo dans toutes les régions.",
-   "a": "Agir : si tu as ChatGPT Business, teste-le sur un seul compte client fictif avant de connecter ton vrai CRM.",
-   "url": "https://openai.com/index/introducing-chatgpt-for-sales/",
-   "src": "OpenAI",
-   "en": {
-    "t": "ChatGPT for Sales: ChatGPT connects to your CRM",
-    "sum": "OpenAI launches ChatGPT for Sales, with over 30 connections to sales tools such as Salesforce, HubSpot or monday CRM. An agent can prepare your meetings and suggest next steps. It is limited to Business and Enterprise plans.",
-    "c": "Understand: ChatGPT can read and update your CRM, prepare a call or draft a follow-up email. An admin has to switch it on.",
-    "r": "Think: it can save time for a small sales team. But your customer data goes through ChatGPT, so check the contract and GDPR. OpenAI says not everything is available in every region.",
-    "a": "Act: if you have ChatGPT Business, test it on a single dummy customer before connecting your real CRM."
-   },
-   "nl": {
-    "t": "ChatGPT for Sales: ChatGPT koppelt aan je CRM",
-    "sum": "OpenAI lanceert ChatGPT for Sales, met meer dan 30 koppelingen naar verkooptools zoals Salesforce, HubSpot of monday CRM. Een agent kan je afspraken voorbereiden en volgende stappen voorstellen. Enkel voor Business- en Enterprise-abonnementen.",
-    "c": "Begrijpen: ChatGPT kan je CRM lezen en bijwerken, een gesprek voorbereiden of een opvolgmail schrijven. Een beheerder moet het inschakelen.",
-    "r": "Nadenken: dat kan tijd besparen voor een klein verkoopteam. Maar je klantgegevens gaan via ChatGPT: check het contract en de GDPR. OpenAI zegt dat niet alles in elke regio beschikbaar is.",
-    "a": "Doen: heb je ChatGPT Business, test het eerst op één fictieve klant voor je je echte CRM koppelt."
-   }
-  },
-  {
-   "id": "n20261119b",
-   "d": "2026-11-17",
-   "s": "business",
-   "imp": 3,
-   "t": "Java4Shell : une faille grave dans Java, trouvée grâce à l'IA",
-   "sum": "Une faille critique (CVE-2026-114938) touche Java, utilisé dans beaucoup de logiciels d'entreprise. Oracle et OpenJDK ont publié des correctifs le 17 novembre. Les chercheurs de Calif disent l'avoir trouvée en une heure avec l'IA Codex d'OpenAI.",
-   "c": "Comprendre : un pirate pourrait prendre le contrôle d'un serveur qui fait tourner Java, sans mot de passe. Aucune attaque réelle n'était signalée au 17 novembre.",
-   "r": "Réfléchir : Java se cache dans des outils comme Jira, Confluence, Jenkins ou Elasticsearch. Et l'IA permet de trouver ces failles de plus en plus vite.",
-   "a": "Agir : demande à ton prestataire informatique si tes serveurs ou logiciels utilisent Java, et fais installer la mise à jour, puis redémarrer les services.",
-   "url": "https://cyberscoop.com/java4shell-critical-java-flaw-openjdk/",
-   "src": "CyberScoop",
-   "en": {
-    "t": "Java4Shell: a serious Java flaw found with AI",
-    "sum": "A critical flaw (CVE-2026-114938) affects Java, which runs inside many business applications. Oracle and OpenJDK released fixes on 17 November. Researchers at Calif say they found it in one hour using OpenAI's Codex.",
-    "c": "Understand: an attacker could take over a server running Java without a password. No real attacks had been reported as of 17 November.",
-    "r": "Think: Java hides inside tools like Jira, Confluence, Jenkins or Elasticsearch. And AI makes finding such flaws faster and faster.",
-    "a": "Act: ask your IT provider whether your servers or software use Java, have the update installed, then restart the services."
-   },
-   "nl": {
-    "t": "Java4Shell: ernstig lek in Java, gevonden met AI",
-    "sum": "Een kritiek lek (CVE-2026-114938) treft Java, dat in veel bedrijfssoftware draait. Oracle en OpenJDK brachten op 17 november updates uit. Onderzoekers van Calif zeggen dat ze het in een uur vonden met Codex van OpenAI.",
-    "c": "Begrijpen: een aanvaller kan een server met Java overnemen zonder wachtwoord. Op 17 november waren nog geen echte aanvallen gemeld.",
-    "r": "Nadenken: Java zit verstopt in tools zoals Jira, Confluence, Jenkins of Elasticsearch. En AI vindt zulke lekken steeds sneller.",
-    "a": "Doen: vraag je IT-partner of je servers of software Java gebruiken, laat de update installeren en de diensten herstarten."
    }
   }
  ]
