@@ -1,31 +1,58 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-19",
  "items": [
   {
-   "id": "n20261215a",
-   "d": "2026-12-14",
-   "s": "openai",
+   "id": "n20261219b",
+   "d": "2026-12-17",
+   "s": "mistral",
    "imp": 2,
-   "t": "ChatGPT : les onglets Chat et Work fusionnent, Instant reste illimité",
-   "sum": "OpenAI supprime l'onglet séparé « Work » : ses outils (slides, sites, fichiers, navigateur) arrivent dans la conversation normale. Le déploiement commence pour Plus, Pro et Business, Enterprise suivra dans les prochaines semaines.",
-   "c": "Comprendre : une discussion démarre en mode Instant, qui ne compte pas dans tes limites. Les réflexions plus poussées, les images et la voix puisent dans un quota commun avec Codex. Tu vois ce qu'il te reste dans Réglages → Usage.",
-   "r": "Réfléchir : plus besoin de choisir le bon onglet, mais une équipe qui génère beaucoup d'images ou utilise beaucoup Codex peut atteindre la limite plus vite.",
-   "a": "Agir : montre à ton équipe où voir le quota (Réglages → Usage) et garde le mode Instant pour les questions simples.",
-   "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
-   "src": "OpenAI Help Center",
+   "t": "Mistral 5 Nano et Flash : deux modèles européens ouverts et bon marché",
+   "sum": "Mistral AI a présenté Mistral 5 Nano et Mistral 5 Flash, conçus avec Nvidia. Leurs poids sont téléchargeables gratuitement, et ils sont aussi proposés via l'API de Mistral.",
+   "c": "Comprendre : selon les prix publiés par Mistral, Nano coûte environ 0,11 $ par million de mots-clés (tokens) en entrée et 0,30 $ en sortie ; Flash le double. Les deux lisent texte et images. Les bons scores annoncés viennent de Mistral lui-même.",
+   "r": "Réfléchir : pour une PME, c'est une option européenne pas chère pour des tâches simples (trier, résumer, classer). D'après JustGeek, la licence permet un usage commercial gratuit, sauf pour les très grosses entreprises.",
+   "a": "Agir : si tu paies déjà une API d'IA pour des tâches répétitives, teste Mistral 5 Nano sur quelques exemples et compare la qualité et la facture.",
+   "url": "https://www.justgeek.fr/mistral-5-nano-flash-163040/",
+   "src": "JustGeek",
    "en": {
-    "t": "ChatGPT: Chat and Work tabs merge, Instant stays unlimited",
-    "sum": "OpenAI is removing the separate “Work” tab: its tools (slides, sites, files, browser) now live in the normal chat. Rollout starts for Plus, Pro and Business, with Enterprise in the coming weeks.",
-    "c": "Understand: a chat starts in Instant mode, which does not count toward your limits. Deeper reasoning, images and voice draw on one allowance shared with Codex. You can check what is left under Settings → Usage.",
-    "r": "Think: no more picking the right tab, but a team that makes many images or uses Codex a lot may hit the limit sooner.",
-    "a": "Act: show your team where to check the allowance (Settings → Usage) and keep Instant mode for simple questions."
+    "t": "Mistral 5 Nano and Flash: two cheap, open European models",
+    "sum": "Mistral AI unveiled Mistral 5 Nano and Mistral 5 Flash, built with Nvidia. Their weights can be downloaded for free, and they are also available through Mistral's API.",
+    "c": "Understand: according to Mistral's published prices, Nano costs about $0.11 per million tokens in and $0.30 out; Flash costs double. Both read text and images. The strong scores come from Mistral itself.",
+    "r": "Think: for a small business, it's a cheap European option for simple tasks (sorting, summarising, classifying). According to JustGeek, the licence allows free commercial use, except for very large companies.",
+    "a": "Act: if you already pay for an AI API for repetitive tasks, test Mistral 5 Nano on a few examples and compare quality and cost."
    },
    "nl": {
-    "t": "ChatGPT: tabbladen Chat en Work samengevoegd, Instant blijft onbeperkt",
-    "sum": "OpenAI schrapt het aparte tabblad ‘Work’: de tools (slides, sites, bestanden, browser) zitten nu in het gewone gesprek. De uitrol start voor Plus, Pro en Business, Enterprise volgt de komende weken.",
-    "c": "Begrijpen: een gesprek start in de Instant-modus, die niet meetelt voor je limieten. Dieper nadenken, beelden en spraak gebruiken één gedeeld tegoed met Codex. Wat er overblijft, zie je bij Instellingen → Gebruik.",
-    "r": "Nadenken: je hoeft geen tabblad meer te kiezen, maar een team dat veel beelden maakt of veel Codex gebruikt, kan sneller aan de limiet zitten.",
-    "a": "Doen: toon je team waar ze het tegoed zien (Instellingen → Gebruik) en gebruik Instant voor eenvoudige vragen."
+    "t": "Mistral 5 Nano en Flash: twee goedkope, open Europese modellen",
+    "sum": "Mistral AI stelde Mistral 5 Nano en Mistral 5 Flash voor, gebouwd met Nvidia. De gewichten kun je gratis downloaden, en ze zijn ook beschikbaar via de API van Mistral.",
+    "c": "Begrijpen: volgens de prijzen van Mistral kost Nano ongeveer 0,11 dollar per miljoen tokens in en 0,30 dollar uit; Flash kost het dubbele. Beide lezen tekst en beelden. De sterke scores komen van Mistral zelf.",
+    "r": "Nadenken: voor een kmo is dit een goedkope Europese optie voor eenvoudige taken (sorteren, samenvatten, indelen). Volgens JustGeek laat de licentie gratis commercieel gebruik toe, behalve voor zeer grote bedrijven.",
+    "a": "Doen: betaal je al voor een AI-API voor herhaalde taken, test Mistral 5 Nano op enkele voorbeelden en vergelijk kwaliteit en kostprijs."
+   }
+  },
+  {
+   "id": "n20261219a",
+   "d": "2026-12-17",
+   "s": "anthropic",
+   "imp": 2,
+   "t": "Claude Quick Write : dicte ton texte dans n'importe quelle appli",
+   "sum": "Anthropic lance en bêta Quick Write dans l'appli Claude Desktop (Windows, Mac, Linux). Tu gardes une touche enfoncée, tu parles, et le texte s'écrit là où se trouve ton curseur.",
+   "c": "Comprendre : la dictée marche dans tes mails, documents ou sites web, en 60 langues. Claude peut aussi nettoyer ce que tu dis ou rédiger une réponse. C'est réservé aux offres Free, Pro, Max et Ultra : pas encore Team ni Enterprise.",
+   "r": "Réfléchir : c'est un vrai gain de temps pour les mails. Mais selon Notebookcheck, les dictées nettoyées sont gardées en texte, et Claude peut lire le texte de la fenêtre, y compris les messages de tes clients. Anthropic dit ne pas s'en servir pour entraîner ses modèles.",
+   "a": "Agir : si tu testes, active-le dans Paramètres > Appli de bureau, laisse « demander » pour chaque appli (pas « toujours ») et efface l'historique dans Paramètres > Confidentialité > Quick Write.",
+   "url": "https://www.notebookcheck.net/Claude-quick-write-dictates-into-any-app-What-Anthropic-keeps.1482408.0.html",
+   "src": "Notebookcheck",
+   "en": {
+    "t": "Claude Quick Write: dictate text into any app",
+    "sum": "Anthropic is launching Quick Write in beta in the Claude Desktop app (Windows, Mac, Linux). You hold a key, speak, and the text appears where your cursor is.",
+    "c": "Understand: dictation works in your emails, documents and websites, in 60 languages. Claude can also clean up what you say or draft a reply. It's for Free, Pro, Max and Ultra plans only: not Team or Enterprise yet.",
+    "r": "Think: it saves real time on emails. But according to Notebookcheck, cleaned-up dictations are kept as text, and Claude can read the window's text, including your customers' messages. Anthropic says it doesn't use them to train its models.",
+    "a": "Act: if you try it, turn it on in Settings > Desktop app, keep \"ask\" for each app (not \"always\") and clear the history in Settings > Privacy > Quick Write."
+   },
+   "nl": {
+    "t": "Claude Quick Write: dicteer tekst in elke app",
+    "sum": "Anthropic lanceert Quick Write in bèta in de Claude Desktop-app (Windows, Mac, Linux). Je houdt een toets ingedrukt, spreekt, en de tekst verschijnt waar je cursor staat.",
+    "c": "Begrijpen: dicteren werkt in je mails, documenten en websites, in 60 talen. Claude kan wat je zegt ook opschonen of een antwoord opstellen. Het is enkel voor Free, Pro, Max en Ultra: nog niet voor Team of Enterprise.",
+    "r": "Nadenken: het bespaart echt tijd bij mails. Maar volgens Notebookcheck worden opgeschoonde dictaten als tekst bewaard, en kan Claude de tekst van het venster lezen, ook berichten van je klanten. Anthropic zegt die niet te gebruiken om zijn modellen te trainen.",
+    "a": "Doen: test je het, zet het aan via Instellingen > Desktop-app, laat « vragen » staan per app (niet « altijd ») en wis de geschiedenis via Instellingen > Privacy > Quick Write."
    }
   },
   {
@@ -53,6 +80,33 @@
     "c": "Begrijpen: de aanvallers vielen de slachtoffers niet één voor één aan. Ze vergiftigden een vertrouwde updatetool. Het script werd zeven keer aangepast in minder dan twee uur, een tempo dat typisch is voor AI-agents.",
     "r": "Nadenken: bedrijfssoftware die zichzelf bijwerkt, kan een toegangspoort worden. Een stille antivirus bewijst niet dat alles in orde is.",
     "a": "Doen: gebruik je SerDia (garages, wagenparken, motorwerkplaatsen)? Blokkeer de updatetool en wijzig de wachtwoorden die op die pc's bewaard zijn. Voor iedereen: bewaar geen wachtwoorden meer in de browser van gedeelde pc's."
+   }
+  },
+  {
+   "id": "n20261215a",
+   "d": "2026-12-14",
+   "s": "openai",
+   "imp": 2,
+   "t": "ChatGPT : les onglets Chat et Work fusionnent, Instant reste illimité",
+   "sum": "OpenAI supprime l'onglet séparé « Work » : ses outils (slides, sites, fichiers, navigateur) arrivent dans la conversation normale. Le déploiement commence pour Plus, Pro et Business, Enterprise suivra dans les prochaines semaines.",
+   "c": "Comprendre : une discussion démarre en mode Instant, qui ne compte pas dans tes limites. Les réflexions plus poussées, les images et la voix puisent dans un quota commun avec Codex. Tu vois ce qu'il te reste dans Réglages → Usage.",
+   "r": "Réfléchir : plus besoin de choisir le bon onglet, mais une équipe qui génère beaucoup d'images ou utilise beaucoup Codex peut atteindre la limite plus vite.",
+   "a": "Agir : montre à ton équipe où voir le quota (Réglages → Usage) et garde le mode Instant pour les questions simples.",
+   "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+   "src": "OpenAI Help Center",
+   "en": {
+    "t": "ChatGPT: Chat and Work tabs merge, Instant stays unlimited",
+    "sum": "OpenAI is removing the separate “Work” tab: its tools (slides, sites, files, browser) now live in the normal chat. Rollout starts for Plus, Pro and Business, with Enterprise in the coming weeks.",
+    "c": "Understand: a chat starts in Instant mode, which does not count toward your limits. Deeper reasoning, images and voice draw on one allowance shared with Codex. You can check what is left under Settings → Usage.",
+    "r": "Think: no more picking the right tab, but a team that makes many images or uses Codex a lot may hit the limit sooner.",
+    "a": "Act: show your team where to check the allowance (Settings → Usage) and keep Instant mode for simple questions."
+   },
+   "nl": {
+    "t": "ChatGPT: tabbladen Chat en Work samengevoegd, Instant blijft onbeperkt",
+    "sum": "OpenAI schrapt het aparte tabblad ‘Work’: de tools (slides, sites, bestanden, browser) zitten nu in het gewone gesprek. De uitrol start voor Plus, Pro en Business, Enterprise volgt de komende weken.",
+    "c": "Begrijpen: een gesprek start in de Instant-modus, die niet meetelt voor je limieten. Dieper nadenken, beelden en spraak gebruiken één gedeeld tegoed met Codex. Wat er overblijft, zie je bij Instellingen → Gebruik.",
+    "r": "Nadenken: je hoeft geen tabblad meer te kiezen, maar een team dat veel beelden maakt of veel Codex gebruikt, kan sneller aan de limiet zitten.",
+    "a": "Doen: toon je team waar ze het tegoed zien (Instellingen → Gebruik) en gebruik Instant voor eenvoudige vragen."
    }
   },
   {
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: vroeger sprak je en wachtte je daarna op de tekst. Nu zie je de tekst live verschijnen, en kun je lang dicteren.",
     "r": "Nadenken: voor een kmo wordt een verslag, offerte of lange mail dicteren eenvoudiger. Let op: wat je dicteert gaat naar OpenAI, net als alles wat je typt.",
     "a": "Doen: test het dicteren op een vergaderverslag van 15 minuten, en lees en verbeter het voor je het verstuurt. Dicteer geen gevoelige klantgegevens."
-   }
-  },
-  {
-   "id": "n20261119a",
-   "d": "2026-11-18",
-   "s": "anthropic",
-   "imp": 1,
-   "t": "Anthropic entre en Bourse : la plus grosse introduction jamais vue",
-   "sum": "Anthropic, l'entreprise derrière Claude, a fixé son action à 83 dollars, au-dessus de la fourchette prévue. Elle lève environ 81 milliards de dollars et commence à être cotée au Nasdaq ce jeudi 19 novembre, selon l'agence AP.",
-   "c": "Comprendre : Anthropic devient une société cotée en Bourse. Elle devra publier ses résultats et rendre des comptes à ses actionnaires.",
-   "r": "Réfléchir : pour une PME, Claude ne change pas du jour au lendemain. Mais une entreprise cotée peut revoir ses prix et ses offres plus souvent.",
-   "a": "Culture générale : rien à faire.",
-   "url": "https://www.news4jax.com/news/2026/11/19/anthropic-set-to-begin-trading-after-pricing-its-stock-at-83-per-share-in-biggest-ipo-on-record/",
-   "src": "Associated Press (via News4JAX)",
-   "en": {
-    "t": "Anthropic goes public in the biggest IPO on record",
-    "sum": "Anthropic, the company behind Claude, priced its shares at $83, above the expected range. It raises about $81 billion and starts trading on Nasdaq on Thursday 19 November, according to AP.",
-    "c": "Understand: Anthropic becomes a listed company. It will have to publish results and answer to shareholders.",
-    "r": "Think: for a small business, Claude does not change overnight. But a listed company may adjust its prices and plans more often.",
-    "a": "General knowledge: nothing to do."
-   },
-   "nl": {
-    "t": "Anthropic gaat naar de beurs: de grootste beursgang ooit",
-    "sum": "Anthropic, het bedrijf achter Claude, prijst zijn aandeel op 83 dollar, boven de verwachte vork. Het haalt ongeveer 81 miljard dollar op en noteert vanaf donderdag 19 november op de Nasdaq, volgens persbureau AP.",
-    "c": "Begrijpen: Anthropic wordt een beursgenoteerd bedrijf. Het moet resultaten publiceren en verantwoording afleggen aan aandeelhouders.",
-    "r": "Nadenken: voor een kmo verandert Claude niet van vandaag op morgen. Maar een beursbedrijf kan zijn prijzen en formules vaker aanpassen.",
-    "a": "Algemene kennis: niets te doen."
-   }
-  },
-  {
-   "id": "n20261121c",
-   "d": "2026-11-17",
-   "s": "google",
-   "imp": 2,
-   "t": "Google Drive : Gemini peut classer et étiqueter tes fichiers sensibles automatiquement",
-   "sum": "Google rend disponible pour tous la classification des fichiers Drive par Gemini, après une bêta en août. L'admin écrit des consignes en langage simple, et Gemini pose les étiquettes ; déploiement jusqu'au 15 décembre.",
-   "c": "Comprendre : au lieu d'étiqueter chaque fichier à la main (« confidentiel », « RH »…), tu décris la règle en phrases et Gemini l'applique. Il ne touche pas aux étiquettes posées à la main.",
-   "r": "Réfléchir : c'est utile pour le RGPD : savoir où sont les données sensibles aide à les protéger. Mais c'est réservé aux offres haut de gamme (Enterprise Plus, Frontline Plus), donc peu de PME y ont accès.",
-   "a": "Agir : si tu as Enterprise Plus, regarde dans la console admin, Sécurité > Accès et contrôle des données > Classification des données, et teste une consigne simple. Sinon : Culture générale : rien à faire.",
-   "url": "https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html",
-   "src": "Google Workspace Updates",
-   "en": {
-    "t": "Google Drive: Gemini can classify and label your sensitive files automatically",
-    "sum": "Google makes Gemini-powered classification of Drive files generally available, after a beta in August. The admin writes plain-language instructions and Gemini applies the labels; rollout runs until December 15.",
-    "c": "Understand: instead of labelling each file by hand (\"confidential\", \"HR\"…), you describe the rule in sentences and Gemini applies it. It does not change labels set by hand.",
-    "r": "Think: it helps with GDPR: knowing where sensitive data sits helps protect it. But it is only for top-tier plans (Enterprise Plus, Frontline Plus), so few small businesses have it.",
-    "a": "Act: if you have Enterprise Plus, check the Admin console under Security > Access and data control > Data classification, and test a simple instruction. Otherwise: General knowledge: nothing to do."
-   },
-   "nl": {
-    "t": "Google Drive: Gemini kan je gevoelige bestanden automatisch classificeren en labelen",
-    "sum": "Google maakt de classificatie van Drive-bestanden door Gemini algemeen beschikbaar, na een bèta in augustus. De beheerder schrijft instructies in gewone taal en Gemini zet de labels; uitrol tot 15 december.",
-    "c": "Begrijpen: in plaats van elk bestand met de hand te labelen (\"vertrouwelijk\", \"HR\"…), beschrijf je de regel in zinnen en past Gemini die toe. Handmatige labels blijven ongemoeid.",
-    "r": "Nadenken: handig voor de GDPR: weten waar gevoelige gegevens staan helpt ze te beschermen. Maar het is alleen voor dure abonnementen (Enterprise Plus, Frontline Plus), dus weinig kmo's hebben het.",
-    "a": "Doen: heb je Enterprise Plus, kijk dan in de beheerconsole bij Beveiliging > Toegang en gegevensbeheer > Gegevensclassificatie en test een eenvoudige instructie. Anders: Algemene kennis: niets te doen."
    }
   }
  ]
