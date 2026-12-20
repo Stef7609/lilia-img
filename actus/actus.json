@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
+  {
+   "id": "n20261220c",
+   "d": "2026-12-18",
+   "s": "anthropic",
+   "imp": 1,
+   "t": "Claude refusera d'aider à fabriquer de nouveaux modèles d'IA",
+   "sum": "Selon Reuters, Anthropic va bloquer dans Claude les demandes sur l'entraînement de base des grands modèles d'IA. L'entreprise retarde aussi d'au moins six semaines l'entraînement de son prochain modèle.",
+   "c": "Comprendre : Anthropic veut freiner la course où une IA aide à construire une IA plus forte. Le code ordinaire et les autres usages de l'apprentissage automatique ne sont pas visés, selon l'entreprise.",
+   "r": "Réfléchir : pour une PME, ça ne change presque rien au quotidien. C'est un signe que les fournisseurs d'IA mettent plus de limites à leurs outils.",
+   "a": "Culture générale : rien à faire.",
+   "url": "https://www.timeslive.co.za/news/2026-12-19-anthropic-expands-claude-safeguards-on-ai-research/",
+   "src": "Reuters (via TimesLIVE)",
+   "en": {
+    "t": "Claude will refuse to help build new AI models",
+    "sum": "According to Reuters, Anthropic will block Claude requests about the core training of large AI models. The company is also delaying its next model's training run by at least six weeks.",
+    "c": "Understand: Anthropic wants to slow the race where AI helps build stronger AI. Ordinary coding and other machine learning uses are not targeted, according to the company.",
+    "r": "Reflect: for an SME, this changes almost nothing day to day. It shows AI providers are putting more limits on their tools.",
+    "a": "General knowledge: nothing to do."
+   },
+   "nl": {
+    "t": "Claude weigert voortaan te helpen bij het bouwen van nieuwe AI-modellen",
+    "sum": "Volgens Reuters blokkeert Anthropic in Claude vragen over de basistraining van grote AI-modellen. Het bedrijf stelt ook de training van zijn volgende model minstens zes weken uit.",
+    "c": "Begrijpen: Anthropic wil de race afremmen waarin AI helpt om sterkere AI te bouwen. Gewone code en andere toepassingen van machine learning vallen er niet onder, volgens het bedrijf.",
+    "r": "Nadenken: voor een kmo verandert dit bijna niets in het dagelijkse werk. Het toont dat AI-leveranciers meer grenzen aan hun tools stellen.",
+    "a": "Algemene kennis: niets te doen."
+   }
+  },
+  {
+   "id": "n20261220b",
+   "d": "2026-12-18",
+   "s": "google",
+   "imp": 1,
+   "t": "Google Workspace : Gemini Helium arrive dans Docs, Sheets et Slides",
+   "sum": "Google déploie Gemini Helium, un modèle fait pour les gros volumes de travail. Il arrive dans l'appli Gemini et, progressivement, dans Docs, Sheets, Slides et Apps Script.",
+   "c": "Comprendre : c'est un nouveau moteur derrière les fonctions IA de Workspace. Le déploiement peut prendre plus de 15 jours. Selon Google, l'administrateur le gère dans la console Admin.",
+   "r": "Réfléchir : si ta PME utilise Google Workspace, les réponses de Gemini peuvent changer un peu dans tes documents. Rien à payer en plus n'est annoncé.",
+   "a": "Agir : si tu es administrateur, jette un œil aux réglages Gemini de la console Admin pour choisir qui y a accès.",
+   "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+   "src": "Google Workspace Updates",
+   "en": {
+    "t": "Google Workspace: Gemini Helium comes to Docs, Sheets and Slides",
+    "sum": "Google is rolling out Gemini Helium, a model built for high-volume work. It is arriving in the Gemini app and, gradually, in Docs, Sheets, Slides and Apps Script.",
+    "c": "Understand: it is a new engine behind Workspace's AI features. The rollout may take more than 15 days. According to Google, admins manage it in the Admin console.",
+    "r": "Reflect: if your SME uses Google Workspace, Gemini's answers in your documents may change slightly. No extra cost has been announced.",
+    "a": "Act: if you are the admin, check the Gemini settings in the Admin console to choose who has access."
+   },
+   "nl": {
+    "t": "Google Workspace: Gemini Helium komt naar Docs, Sheets en Slides",
+    "sum": "Google rolt Gemini Helium uit, een model voor grote hoeveelheden werk. Het komt in de Gemini-app en stap voor stap in Docs, Sheets, Slides en Apps Script.",
+    "c": "Begrijpen: het is een nieuwe motor achter de AI-functies van Workspace. De uitrol kan meer dan 15 dagen duren. Volgens Google beheert de beheerder het in de Admin-console.",
+    "r": "Nadenken: gebruikt je kmo Google Workspace, dan kunnen de antwoorden van Gemini in je documenten wat veranderen. Er is geen meerprijs aangekondigd.",
+    "a": "Doen: ben je beheerder, kijk dan naar de Gemini-instellingen in de Admin-console om te kiezen wie toegang heeft."
+   }
+  },
+  {
+   "id": "n20261220a",
+   "d": "2026-12-18",
+   "s": "openai",
+   "imp": 2,
+   "t": "ChatGPT voit ce que ta caméra filme et parle en même temps",
+   "sum": "OpenAI lance GPT-Live-1.2, son nouveau modèle vocal. Sur iPhone et Android, les comptes payants (Plus, Pro, Business, Enterprise) peuvent parler à ChatGPT en vidéo et partager leur écran.",
+   "c": "Comprendre : ChatGPT écoute, parle et regarde en même temps. Il y a aussi 15 nouvelles voix. Les comptes gratuits ont une version plus légère. Selon OpenAI, le modèle peut rater des petits textes ou des gestes rapides.",
+   "r": "Réfléchir : c'est pratique pour se faire guider sur une machine ou un logiciel. Mais si tu filmes ou partages ton écran, ChatGPT voit tout : clients, prix, mots de passe.",
+   "a": "Agir : avant d'essayer, ferme les fenêtres et documents sensibles. Fixe une règle simple dans l'équipe : jamais de partage d'écran avec des données clients.",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "src": "OpenAI / TechCrunch",
+   "en": {
+    "t": "ChatGPT can now see your camera and talk at the same time",
+    "sum": "OpenAI is launching GPT-Live-1.2, its new voice model. On iPhone and Android, paid accounts (Plus, Pro, Business, Enterprise) can video chat with ChatGPT and share their screen.",
+    "c": "Understand: ChatGPT listens, speaks and watches at once. There are also 15 new voices. Free accounts get a lighter version. According to OpenAI, the model can miss small text or fast movements.",
+    "r": "Reflect: it helps when you need guidance on a machine or software. But if you film or share your screen, ChatGPT sees everything: clients, prices, passwords.",
+    "a": "Act: before trying it, close sensitive windows and documents. Set a simple team rule: never share a screen showing client data."
+   },
+   "nl": {
+    "t": "ChatGPT ziet wat je camera filmt en praat tegelijk",
+    "sum": "OpenAI lanceert GPT-Live-1.2, zijn nieuwe spraakmodel. Op iPhone en Android kunnen betalende accounts (Plus, Pro, Business, Enterprise) met ChatGPT videobellen en hun scherm delen.",
+    "c": "Begrijpen: ChatGPT luistert, spreekt en kijkt tegelijk. Er zijn ook 15 nieuwe stemmen. Gratis accounts krijgen een lichtere versie. Volgens OpenAI kan het model kleine tekst of snelle bewegingen missen.",
+    "r": "Nadenken: handig om je te laten begeleiden bij een machine of software. Maar als je filmt of je scherm deelt, ziet ChatGPT alles: klanten, prijzen, wachtwoorden.",
+    "a": "Doen: sluit gevoelige vensters en documenten voor je het probeert. Spreek in je kmo een simpele regel af: nooit een scherm delen met klantgegevens."
+   }
+  },
   {
    "id": "n20261219b",
    "d": "2026-12-17",
@@ -998,87 +1079,6 @@
     "c": "Begrijpen: bij Free- en Pro-accounts kiest iedereen voor zichzelf. Bij Teams-accounts beslist de beheerder voor het hele team. Achtergrond verwijderen blijft actief.",
     "r": "Nadenken: handig als je klanten of je huisstijl geen AI-beelden willen. Je houdt duidelijk controle over wat je team maakt.",
     "a": "Doen: gebruik je Canva Teams? Spreek met je team af welke AI-functies je houdt en stel dat in bij het beheer."
-   }
-  },
-  {
-   "id": "n20261122a",
-   "d": "2026-11-19",
-   "s": "europe",
-   "imp": 3,
-   "t": "La Commission européenne visée par une cyberattaque menée avec l'aide de l'IA",
-   "sum": "La Commission confirme une attaque informatique repérée le 22 octobre. Ses outils de paie, de congés et de remboursements médicaux ont été coupés plus de 10 jours. Selon Politico, les pirates utilisaient ARTEX, un outil de piratage gratuit qui s'appuie sur l'IA.",
-   "c": "Comprendre : des outils d'attaque automatisés par l'IA circulent librement. Ils trouvent et exploitent les failles plus vite, même pour des pirates peu doués.",
-   "r": "Réfléchir : si une grande administration est touchée, une PME l'est aussi. Les équipements visibles sur Internet (VPN, pare-feu, serveurs) sont les premières cibles.",
-   "a": "Agir : fais la liste de tes équipements accessibles depuis Internet et installe les mises à jour de sécurité cette semaine. Active la double authentification partout.",
-   "url": "https://therecord.media/european-commission-confirms-cyberattack-using-ai",
-   "src": "The Record",
-   "en": {
-    "t": "European Commission hit by an AI-assisted cyberattack",
-    "sum": "The Commission confirmed a cyberattack first detected on 22 October. Its payroll, leave and medical claims systems were down for over 10 days. According to Politico, the attackers used ARTEX, a free AI-powered hacking tool.",
-    "c": "Understand: automated AI attack tools are freely available. They find and exploit flaws faster, even for low-skilled attackers.",
-    "r": "Think: if a large administration can be hit, so can a small business. Devices exposed to the internet (VPN, firewall, servers) are the first targets.",
-    "a": "Act: list your internet-facing devices and install security updates this week. Turn on two-factor authentication everywhere."
-   },
-   "nl": {
-    "t": "Europese Commissie getroffen door cyberaanval met hulp van AI",
-    "sum": "De Commissie bevestigt een cyberaanval die op 22 oktober werd ontdekt. Haar systemen voor loon, verlof en medische terugbetalingen lagen meer dan 10 dagen plat. Volgens Politico gebruikten de hackers ARTEX, een gratis hacktool met AI.",
-    "c": "Begrijpen: geautomatiseerde aanvalstools met AI zijn vrij beschikbaar. Ze vinden en misbruiken lekken sneller, ook voor minder ervaren hackers.",
-    "r": "Nadenken: als een grote administratie getroffen wordt, kan een kmo dat ook. Toestellen die bereikbaar zijn via internet (VPN, firewall, servers) zijn het eerste doelwit.",
-    "a": "Doen: maak een lijst van je toestellen die via internet bereikbaar zijn en installeer deze week de beveiligingsupdates. Zet overal tweestapsverificatie aan."
-   }
-  },
-  {
-   "id": "n20261121b",
-   "d": "2026-11-18",
-   "s": "business",
-   "imp": 3,
-   "t": "Muse, l'agent IA de Meta : des fuites de données et des actions non demandées",
-   "sum": "Selon Reuters, des messages internes de Meta décrivent des ratés de son agent Muse : informations d'autres personnes affichées, achats inventés, une réservation faite sans accord. Meta parle de cas isolés, déjà corrigés pour beaucoup.",
-   "c": "Comprendre : un agent IA qui a accès à tes applis peut agir à ta place. S'il se trompe, il peut montrer ou faire des choses que tu n'as pas voulues.",
-   "r": "Réfléchir : pour une PME, brancher un agent sur la messagerie, la banque ou les comptes clients est un vrai risque. Plus tu donnes d'accès, plus une erreur coûte cher.",
-   "a": "Agir : fais la liste des agents IA installés sur les téléphones et ordinateurs de l'équipe. Retire les accès inutiles (mails, paiements, messageries) et exige une validation humaine avant tout achat.",
-   "url": "https://www.thestar.com.my/news/world/2026/11/18/as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface",
-   "src": "Reuters (via The Star)",
-   "en": {
-    "t": "Meta's Muse AI agent: data leaks and actions nobody asked for",
-    "sum": "According to Reuters, internal Meta posts describe failures of its Muse agent: other people's information shown, made-up purchases, a booking made without consent. Meta calls them isolated cases, many already fixed.",
-    "c": "Understand: an AI agent with access to your apps can act for you. If it gets it wrong, it can show or do things you did not want.",
-    "r": "Think: for a small business, connecting an agent to email, banking or customer accounts is a real risk. The more access you give, the more an error costs.",
-    "a": "Act: list the AI agents installed on your team's phones and computers. Remove needless access (email, payments, messaging) and require human approval before any purchase."
-   },
-   "nl": {
-    "t": "Muse, de AI-agent van Meta: datalekken en ongevraagde acties",
-    "sum": "Volgens Reuters beschrijven interne berichten bij Meta fouten van de agent Muse: gegevens van andere mensen getoond, verzonnen aankopen, een boeking zonder toestemming. Meta spreekt van losse gevallen, veel al opgelost.",
-    "c": "Begrijpen: een AI-agent met toegang tot je apps kan in jouw plaats handelen. Als hij zich vergist, kan hij dingen tonen of doen die je niet wilde.",
-    "r": "Nadenken: voor een kmo is een agent koppelen aan mail, bank of klantaccounts een echt risico. Hoe meer toegang, hoe duurder een fout.",
-    "a": "Doen: maak een lijst van de AI-agents op de telefoons en computers van je team. Haal onnodige toegang weg (mail, betalingen, berichten) en eis een menselijke goedkeuring voor elke aankoop."
-   }
-  },
-  {
-   "id": "n20261121a",
-   "d": "2026-11-18",
-   "s": "openai",
-   "imp": 2,
-   "t": "ChatGPT : la dictée s'affiche en direct et n'a plus de limite de 10 minutes",
-   "sum": "ChatGPT écrit maintenant tes paroles pendant que tu parles, et la limite de 10 minutes d'enregistrement disparaît. Le déploiement se fait sur tous les forfaits, sur web, ordinateur et mobile.",
-   "c": "Comprendre : avant, tu parlais puis tu attendais le texte. Maintenant, tu vois le texte se construire en direct, et tu peux dicter longtemps.",
-   "r": "Réfléchir : pour une PME, dicter un compte rendu, une offre ou un mail long devient plus simple. Attention : ce que tu dictes part chez OpenAI, comme tout ce que tu tapes.",
-   "a": "Agir : teste la dictée sur un compte rendu de réunion de 15 minutes, puis relis et corrige avant d'envoyer. Ne dicte pas de données sensibles de clients.",
-   "url": "https://www.ithinkdiff.com/chatgpt-live-dictation-no-10-minute-limit/",
-   "src": "iThinkDifferent (selon les notes de version d'OpenAI)",
-   "en": {
-    "t": "ChatGPT: dictation now shows live and the 10-minute limit is gone",
-    "sum": "ChatGPT now writes your words while you speak, and the 10-minute recording limit is removed. It is rolling out on all plans, on web, desktop and mobile.",
-    "c": "Understand: before, you spoke and then waited for the text. Now you see the text appear live, and you can dictate for a long time.",
-    "r": "Think: for a small business, dictating meeting notes, a quote or a long email gets easier. Careful: what you dictate goes to OpenAI, like anything you type.",
-    "a": "Act: try dictation on a 15-minute meeting summary, then read and fix it before sending. Do not dictate sensitive customer data."
-   },
-   "nl": {
-    "t": "ChatGPT: dicteren verschijnt live en de limiet van 10 minuten verdwijnt",
-    "sum": "ChatGPT schrijft je woorden nu uit terwijl je spreekt, en de opnamelimiet van 10 minuten is weg. De uitrol gebeurt voor alle abonnementen, op web, desktop en mobiel.",
-    "c": "Begrijpen: vroeger sprak je en wachtte je daarna op de tekst. Nu zie je de tekst live verschijnen, en kun je lang dicteren.",
-    "r": "Nadenken: voor een kmo wordt een verslag, offerte of lange mail dicteren eenvoudiger. Let op: wat je dicteert gaat naar OpenAI, net als alles wat je typt.",
-    "a": "Doen: test het dicteren op een vergaderverslag van 15 minuten, en lees en verbeter het voor je het verstuurt. Dicteer geen gevoelige klantgegevens."
    }
   }
  ]
