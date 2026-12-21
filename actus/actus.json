@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "id": "n20261221a",
+   "d": "2026-12-18",
+   "s": "europe",
+   "imp": 2,
+   "t": "L'Europe alerte : des agents IA mènent déjà des cyberattaques contre des organisations de l'UE",
+   "sum": "Selon un article de GRC Report, l'ENISA, le réseau des CSIRT européens et Europol ont publié le 18 décembre une déclaration commune. Ils constatent que des outils d'attaque à base d'IA, capables d'enchaîner plusieurs étapes seuls, ont déjà servi contre des organisations dans plusieurs pays de l'UE.",
+   "c": "Comprendre : l'IA ne sert plus seulement à écrire des e-mails de phishing. Elle cherche des failles, fabrique des attaques à partir des correctifs publiés et profite des mots de passe exposés ou des comptes avec trop de droits, avec moins d'humains derrière.",
+   "r": "Réfléchir : une attaque plus rapide laisse moins de temps entre la sortie d'un correctif et l'attaque. Une PME qui installe ses mises à jour « quand elle a le temps » devient une cible facile.",
+   "a": "Agir : active les mises à jour automatiques sur tes PC, ton site et ton routeur, retire les droits administrateur inutiles et mets la double authentification sur tous les comptes importants.",
+   "url": "https://www.grcreport.com/post/eu-cybersecurity-authorities-warn-of-rising-cyber-threats-and-ai-driven-attacks",
+   "src": "GRC Report",
+   "en": {
+    "t": "Europe warns: AI agents are already running cyberattacks against EU organisations",
+    "sum": "According to GRC Report, ENISA, the EU CSIRTs Network and Europol issued a joint statement on 18 December. They say AI attack tools that can chain several steps on their own have already been used against organisations in several EU countries.",
+    "c": "Understand: AI is no longer just writing phishing emails. It hunts for flaws, builds attacks from published patches and abuses exposed passwords or over-privileged accounts, with fewer humans involved.",
+    "r": "Think: faster attacks leave less time between a patch release and an attack. An SME that installs updates \"when it has time\" becomes an easy target.",
+    "a": "Act: turn on automatic updates for your PCs, website and router, remove unneeded admin rights and enable two-factor authentication on every important account."
+   },
+   "nl": {
+    "t": "Europa waarschuwt: AI-agents voeren al cyberaanvallen uit op organisaties in de EU",
+    "sum": "Volgens GRC Report publiceerden ENISA, het Europese CSIRT-netwerk en Europol op 18 december een gezamenlijke verklaring. Ze stellen vast dat AI-aanvalstools die zelf meerdere stappen na elkaar uitvoeren al zijn ingezet tegen organisaties in verschillende EU-landen.",
+    "c": "Begrijpen: AI schrijft niet langer alleen phishingmails. Ze zoekt lekken, bouwt aanvallen op basis van gepubliceerde patches en misbruikt gelekte wachtwoorden of accounts met te veel rechten, met minder mensen erachter.",
+    "r": "Nadenken: snellere aanvallen laten minder tijd tussen een patch en een aanval. Een kmo die updates installeert \"als er tijd is\", wordt een makkelijk doelwit.",
+    "a": "Doen: zet automatische updates aan op je pc's, website en router, schrap onnodige beheerdersrechten en activeer tweestapsverificatie op alle belangrijke accounts."
+   }
+  },
+  {
+   "id": "n20261221b",
+   "d": "2026-12-18",
+   "s": "microsoft",
+   "imp": 1,
+   "t": "Microsoft avance à fin 2027 son passage au chiffrement « post-quantique »",
+   "sum": "Microsoft veut protéger ses produits et services critiques avec un chiffrement post-quantique d'ici fin 2027, au lieu de 2029. Selon l'entreprise, l'IA pourrait trouver une faiblesse dans le chiffrement actuel avant même les ordinateurs quantiques.",
+   "c": "Comprendre : Microsoft combinera l'ancien et le nouveau chiffrement en même temps. Il précise que le chiffrement actuel n'est pas cassé et publiera son plan détaillé fin janvier.",
+   "r": "Réfléchir : pour une PME sous Windows ou Microsoft 365, ce sont surtout des mises à jour côté Microsoft. Le vrai risque vient des vieux logiciels et appareils qui ne seront plus mis à jour.",
+   "a": "Culture générale : rien à faire pour l'instant. Garde tes logiciels à jour et repère les vieux appareils sans mises à jour.",
+   "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
+   "src": "The Next Web",
+   "en": {
+    "t": "Microsoft brings its post-quantum encryption deadline forward to end-2027",
+    "sum": "Microsoft wants its critical products and services protected with post-quantum encryption by the end of 2027, instead of 2029. The company says AI could find a weakness in today's encryption even before quantum computers do.",
+    "c": "Understand: Microsoft will run old and new encryption side by side. It says current encryption is not broken and will publish its detailed plan in late January.",
+    "r": "Think: for an SME on Windows or Microsoft 365, this is mostly updates on Microsoft's side. The real risk is old software and devices that no longer get updates.",
+    "a": "General knowledge: nothing to do for now. Keep your software up to date and spot old devices that no longer get updates."
+   },
+   "nl": {
+    "t": "Microsoft vervroegt overstap naar 'post-kwantum'-versleuteling naar eind 2027",
+    "sum": "Microsoft wil zijn kritieke producten en diensten tegen eind 2027 beveiligen met post-kwantumversleuteling, in plaats van 2029. Volgens het bedrijf kan AI een zwakte in de huidige versleuteling vinden nog vóór kwantumcomputers.",
+    "c": "Begrijpen: Microsoft gebruikt oude en nieuwe versleuteling tegelijk. Het zegt dat de huidige versleuteling niet gekraakt is en publiceert eind januari een gedetailleerd plan.",
+    "r": "Nadenken: voor een kmo met Windows of Microsoft 365 gaat het vooral om updates aan de kant van Microsoft. Het echte risico zit in oude software en toestellen zonder updates.",
+    "a": "Algemene kennis: voorlopig niets te doen. Houd je software up-to-date en spoor oude toestellen zonder updates op."
+   }
+  },
   {
    "id": "n20261220c",
    "d": "2026-12-18",
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: de markering geldt vooral voor de aanbieders van tools (OpenAI, Google enz.). De regels voor \"hoog risico\" blijven uitgesteld tot december 2027. De hervorming van de AVG en de cookies is nog niet gestemd: de huidige regels blijven gelden.",
     "r": "Nadenken: een kmo die ChatGPT of Canva gebruikt, moet bijna niets doen. Maar publiceer je beelden of video's gemaakt met AI, dan moet je dat sinds augustus 2026 al vermelden.",
     "a": "Doen: maak een lijst van de AI-tools die beelden, video's of teksten maken die je publiceert. Vraag je leveranciers schriftelijk of ze de markering van de AI Act naleven."
-   }
-  },
-  {
-   "id": "n20261123b",
-   "d": "2026-11-21",
-   "s": "openai",
-   "imp": 2,
-   "t": "ChatGPT en panne pendant 3 h 30 : jusqu'à 75 % des demandes en échec",
-   "sum": "Le 21 novembre, ChatGPT et l'API d'OpenAI ont mal fonctionné pendant environ 3 h 30, en matinée en Europe. Selon OpenAI, une maintenance de base de données a fait tomber le système de connexion. Jusqu'à 75 % des demandes ont échoué, pour les comptes gratuits comme payants.",
-   "c": "Comprendre : un seul incident technique chez OpenAI a bloqué la connexion, les conversations, l'envoi de fichiers et les outils branchés sur l'API. OpenAI dit avoir suspendu ce type de maintenance et renforcé ses secours.",
-   "r": "Réfléchir : si ton équipe ou un outil client dépend de ChatGPT, une panne de quelques heures peut bloquer le travail. Les gros fournisseurs d'IA tombent aussi en panne.",
-   "a": "Agir : prévois un plan B simple, par exemple un deuxième assistant (Claude, Gemini, Copilot ou Mistral) déjà configuré. Garde tes prompts importants dans un document à part.",
-   "url": "https://aiweekly.co/alerts/openai-postgres-replica-failure-peaked-api-chatgpt-errors-at-75",
-   "src": "AI Weekly (d'après la page de statut d'OpenAI)",
-   "en": {
-    "t": "ChatGPT down for 3.5 hours: up to 75% of requests failed",
-    "sum": "On 21 November, ChatGPT and the OpenAI API had problems for about 3.5 hours, in the European morning. According to OpenAI, database maintenance took down the login system. Up to 75% of requests failed, for free and paid accounts alike.",
-    "c": "Understand: one technical incident at OpenAI blocked logins, chats, file uploads and tools built on the API. OpenAI says it paused this kind of maintenance and improved its backups.",
-    "r": "Think: if your team or a customer tool relies on ChatGPT, a few hours of outage can stop work. Big AI providers go down too.",
-    "a": "Act: set up a simple plan B, such as a second assistant (Claude, Gemini, Copilot or Mistral) ready to use. Keep your key prompts in a separate document."
-   },
-   "nl": {
-    "t": "ChatGPT 3,5 uur in storing: tot 75 % van de verzoeken mislukt",
-    "sum": "Op 21 november werkten ChatGPT en de API van OpenAI ongeveer 3,5 uur slecht, in de Europese ochtend. Volgens OpenAI legde onderhoud aan een database het inlogsysteem plat. Tot 75 % van de verzoeken mislukte, voor gratis en betalende accounts.",
-    "c": "Begrijpen: één technisch incident bij OpenAI blokkeerde het inloggen, de gesprekken, het uploaden van bestanden en tools die op de API draaien. OpenAI zegt dat het dit soort onderhoud heeft stopgezet en zijn back-ups versterkt.",
-    "r": "Nadenken: als je team of een klanttool op ChatGPT steunt, kan een storing van enkele uren het werk stilleggen. Ook grote AI-aanbieders vallen uit.",
-    "a": "Doen: voorzie een eenvoudig plan B, bijvoorbeeld een tweede assistent (Claude, Gemini, Copilot of Mistral) die al klaarstaat. Bewaar je belangrijke prompts in een apart document."
-   }
-  },
-  {
-   "id": "n20261122b",
-   "d": "2026-11-19",
-   "s": "business",
-   "imp": 2,
-   "t": "Canva : tu peux maintenant couper les fonctions d'IA générative",
-   "sum": "Canva ajoute un réglage pour désactiver ses outils d'IA générative, comme Magic Write ou Magic Design. Un autre réglage affiche moins de contenus créés par IA dans les résultats de recherche. Le déploiement se fait progressivement.",
-   "c": "Comprendre : sur les comptes Free et Pro, chacun choisit pour lui-même. Sur les comptes Teams, c'est l'administrateur qui décide pour toute l'équipe. Le détourage d'image reste actif.",
-   "r": "Réfléchir : c'est utile si tes clients ou ta charte interdisent les visuels créés par IA. Tu gardes un contrôle clair sur ce que ton équipe produit.",
-   "a": "Agir : si tu utilises Canva Teams, décide avec ton équipe quelles fonctions d'IA garder, puis règle-le dans l'espace administrateur.",
-   "url": "https://petapixel.com/2026/11/19/canva-now-lets-users-turn-off-generative-ai-features/",
-   "src": "PetaPixel",
-   "en": {
-    "t": "Canva now lets you turn off generative AI features",
-    "sum": "Canva is adding a setting to switch off its generative AI tools, such as Magic Write or Magic Design. Another setting shows less AI-made content in search results. The rollout is gradual.",
-    "c": "Understand: on Free and Pro accounts, each user decides for themselves. On Teams accounts, the admin decides for the whole team. Background removal stays on.",
-    "r": "Think: this helps if your clients or your brand rules ban AI-made visuals. You keep clear control over what your team produces.",
-    "a": "Act: if you use Canva Teams, agree with your team which AI features to keep, then set it in the admin area."
-   },
-   "nl": {
-    "t": "Canva: je kunt nu de generatieve AI-functies uitschakelen",
-    "sum": "Canva voegt een instelling toe om zijn generatieve AI-tools uit te zetten, zoals Magic Write of Magic Design. Een andere instelling toont minder AI-inhoud in de zoekresultaten. De uitrol gebeurt geleidelijk.",
-    "c": "Begrijpen: bij Free- en Pro-accounts kiest iedereen voor zichzelf. Bij Teams-accounts beslist de beheerder voor het hele team. Achtergrond verwijderen blijft actief.",
-    "r": "Nadenken: handig als je klanten of je huisstijl geen AI-beelden willen. Je houdt duidelijk controle over wat je team maakt.",
-    "a": "Doen: gebruik je Canva Teams? Spreek met je team af welke AI-functies je houdt en stel dat in bij het beheer."
    }
   }
  ]
