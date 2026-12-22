@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
   {
-   "id": "n20261221a",
-   "d": "2026-12-18",
-   "s": "europe",
+   "id": "n20261222a",
+   "d": "2026-12-21",
+   "s": "anthropic",
    "imp": 2,
-   "t": "L'Europe alerte : des agents IA mènent déjà des cyberattaques contre des organisations de l'UE",
-   "sum": "Selon un article de GRC Report, l'ENISA, le réseau des CSIRT européens et Europol ont publié le 18 décembre une déclaration commune. Ils constatent que des outils d'attaque à base d'IA, capables d'enchaîner plusieurs étapes seuls, ont déjà servi contre des organisations dans plusieurs pays de l'UE.",
-   "c": "Comprendre : l'IA ne sert plus seulement à écrire des e-mails de phishing. Elle cherche des failles, fabrique des attaques à partir des correctifs publiés et profite des mots de passe exposés ou des comptes avec trop de droits, avec moins d'humains derrière.",
-   "r": "Réfléchir : une attaque plus rapide laisse moins de temps entre la sortie d'un correctif et l'attaque. Une PME qui installe ses mises à jour « quand elle a le temps » devient une cible facile.",
-   "a": "Agir : active les mises à jour automatiques sur tes PC, ton site et ton routeur, retire les droits administrateur inutiles et mets la double authentification sur tous les comptes importants.",
-   "url": "https://www.grcreport.com/post/eu-cybersecurity-authorities-warn-of-rising-cyber-threats-and-ai-driven-attacks",
-   "src": "GRC Report",
+   "t": "Claude Opus 5.6 et Sonnet 5.6 arrivent, au même prix",
+   "sum": "Anthropic a lancé le 21 décembre Claude Opus 5.6 et Sonnet 5.6. Les prix ne changent pas, Sonnet 5.6 devient le modèle par défaut du plan gratuit, et les limites d'usage des plans payants doublent jusqu'au 3 janvier, selon Anthropic.",
+   "c": "Comprendre : tu reçois des modèles plus capables sans payer plus. Sonnet coûte moitié moins cher qu'Opus par token. Certaines demandes sensibles (biologie, cryptographie, entraînement de modèles d'IA) sont renvoyées vers l'ancien modèle.",
+   "r": "Réfléchir : pour une PME, Sonnet suffit pour la plupart des tâches de bureau : e-mails, résumés, offres. Attention : selon Anthropic, les échanges avec Opus 5.6 sont gardés 30 jours pour les clients hors contrat Enterprise.",
+   "a": "Agir : profite des limites doublées jusqu'au 3 janvier pour tester Sonnet 5.6 sur une tâche qui te prend du temps, et évite d'y coller des données clients sensibles.",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "src": "Anthropic",
    "en": {
-    "t": "Europe warns: AI agents are already running cyberattacks against EU organisations",
-    "sum": "According to GRC Report, ENISA, the EU CSIRTs Network and Europol issued a joint statement on 18 December. They say AI attack tools that can chain several steps on their own have already been used against organisations in several EU countries.",
-    "c": "Understand: AI is no longer just writing phishing emails. It hunts for flaws, builds attacks from published patches and abuses exposed passwords or over-privileged accounts, with fewer humans involved.",
-    "r": "Think: faster attacks leave less time between a patch release and an attack. An SME that installs updates \"when it has time\" becomes an easy target.",
-    "a": "Act: turn on automatic updates for your PCs, website and router, remove unneeded admin rights and enable two-factor authentication on every important account."
+    "t": "Claude Opus 5.6 and Sonnet 5.6 arrive at the same price",
+    "sum": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December. Prices stay the same, Sonnet 5.6 becomes the default model on the free plan, and usage limits on paid plans double until 3 January, according to Anthropic.",
+    "c": "Understand: you get more capable models without paying more. Sonnet costs half as much as Opus per token. Some sensitive requests (biology, cryptography, training AI models) are sent to the older model.",
+    "r": "Think: for a small business, Sonnet is enough for most office tasks: emails, summaries, quotes. Note: according to Anthropic, Opus 5.6 conversations are kept for 30 days for customers without an Enterprise contract.",
+    "a": "Act: use the doubled limits until 3 January to try Sonnet 5.6 on a task that eats your time, and avoid pasting sensitive customer data."
    },
    "nl": {
-    "t": "Europa waarschuwt: AI-agents voeren al cyberaanvallen uit op organisaties in de EU",
-    "sum": "Volgens GRC Report publiceerden ENISA, het Europese CSIRT-netwerk en Europol op 18 december een gezamenlijke verklaring. Ze stellen vast dat AI-aanvalstools die zelf meerdere stappen na elkaar uitvoeren al zijn ingezet tegen organisaties in verschillende EU-landen.",
-    "c": "Begrijpen: AI schrijft niet langer alleen phishingmails. Ze zoekt lekken, bouwt aanvallen op basis van gepubliceerde patches en misbruikt gelekte wachtwoorden of accounts met te veel rechten, met minder mensen erachter.",
-    "r": "Nadenken: snellere aanvallen laten minder tijd tussen een patch en een aanval. Een kmo die updates installeert \"als er tijd is\", wordt een makkelijk doelwit.",
-    "a": "Doen: zet automatische updates aan op je pc's, website en router, schrap onnodige beheerdersrechten en activeer tweestapsverificatie op alle belangrijke accounts."
+    "t": "Claude Opus 5.6 en Sonnet 5.6 komen eraan, aan dezelfde prijs",
+    "sum": "Anthropic lanceerde op 21 december Claude Opus 5.6 en Sonnet 5.6. De prijzen blijven gelijk, Sonnet 5.6 wordt het standaardmodel van het gratis abonnement en de gebruikslimieten van betaalde abonnementen verdubbelen tot 3 januari, volgens Anthropic.",
+    "c": "Begrijpen: je krijgt sterkere modellen zonder meer te betalen. Sonnet kost per token half zoveel als Opus. Sommige gevoelige vragen (biologie, cryptografie, AI-modellen trainen) gaan naar het oudere model.",
+    "r": "Nadenken: voor een kmo volstaat Sonnet voor de meeste kantoortaken: e-mails, samenvattingen, offertes. Let op: volgens Anthropic worden gesprekken met Opus 5.6 30 dagen bewaard voor klanten zonder Enterprise-contract.",
+    "a": "Doen: gebruik de verdubbelde limieten tot 3 januari om Sonnet 5.6 te testen op een taak die veel tijd kost, en plak er geen gevoelige klantgegevens in."
    }
   },
   {
@@ -53,6 +53,33 @@
     "c": "Begrijpen: Microsoft gebruikt oude en nieuwe versleuteling tegelijk. Het zegt dat de huidige versleuteling niet gekraakt is en publiceert eind januari een gedetailleerd plan.",
     "r": "Nadenken: voor een kmo met Windows of Microsoft 365 gaat het vooral om updates aan de kant van Microsoft. Het echte risico zit in oude software en toestellen zonder updates.",
     "a": "Algemene kennis: voorlopig niets te doen. Houd je software up-to-date en spoor oude toestellen zonder updates op."
+   }
+  },
+  {
+   "id": "n20261221a",
+   "d": "2026-12-18",
+   "s": "europe",
+   "imp": 2,
+   "t": "L'Europe alerte : des agents IA mènent déjà des cyberattaques contre des organisations de l'UE",
+   "sum": "Selon un article de GRC Report, l'ENISA, le réseau des CSIRT européens et Europol ont publié le 18 décembre une déclaration commune. Ils constatent que des outils d'attaque à base d'IA, capables d'enchaîner plusieurs étapes seuls, ont déjà servi contre des organisations dans plusieurs pays de l'UE.",
+   "c": "Comprendre : l'IA ne sert plus seulement à écrire des e-mails de phishing. Elle cherche des failles, fabrique des attaques à partir des correctifs publiés et profite des mots de passe exposés ou des comptes avec trop de droits, avec moins d'humains derrière.",
+   "r": "Réfléchir : une attaque plus rapide laisse moins de temps entre la sortie d'un correctif et l'attaque. Une PME qui installe ses mises à jour « quand elle a le temps » devient une cible facile.",
+   "a": "Agir : active les mises à jour automatiques sur tes PC, ton site et ton routeur, retire les droits administrateur inutiles et mets la double authentification sur tous les comptes importants.",
+   "url": "https://www.grcreport.com/post/eu-cybersecurity-authorities-warn-of-rising-cyber-threats-and-ai-driven-attacks",
+   "src": "GRC Report",
+   "en": {
+    "t": "Europe warns: AI agents are already running cyberattacks against EU organisations",
+    "sum": "According to GRC Report, ENISA, the EU CSIRTs Network and Europol issued a joint statement on 18 December. They say AI attack tools that can chain several steps on their own have already been used against organisations in several EU countries.",
+    "c": "Understand: AI is no longer just writing phishing emails. It hunts for flaws, builds attacks from published patches and abuses exposed passwords or over-privileged accounts, with fewer humans involved.",
+    "r": "Think: faster attacks leave less time between a patch release and an attack. An SME that installs updates \"when it has time\" becomes an easy target.",
+    "a": "Act: turn on automatic updates for your PCs, website and router, remove unneeded admin rights and enable two-factor authentication on every important account."
+   },
+   "nl": {
+    "t": "Europa waarschuwt: AI-agents voeren al cyberaanvallen uit op organisaties in de EU",
+    "sum": "Volgens GRC Report publiceerden ENISA, het Europese CSIRT-netwerk en Europol op 18 december een gezamenlijke verklaring. Ze stellen vast dat AI-aanvalstools die zelf meerdere stappen na elkaar uitvoeren al zijn ingezet tegen organisaties in verschillende EU-landen.",
+    "c": "Begrijpen: AI schrijft niet langer alleen phishingmails. Ze zoekt lekken, bouwt aanvallen op basis van gepubliceerde patches en misbruikt gelekte wachtwoorden of accounts met te veel rechten, met minder mensen erachter.",
+    "r": "Nadenken: snellere aanvallen laten minder tijd tussen een patch en een aanval. Een kmo die updates installeert \"als er tijd is\", wordt een makkelijk doelwit.",
+    "a": "Doen: zet automatische updates aan op je pc's, website en router, schrap onnodige beheerdersrechten en activeer tweestapsverificatie op alle belangrijke accounts."
    }
   },
   {
@@ -1052,33 +1079,6 @@
     "c": "Begrijpen: volgens OpenAI's eigen tests volgt het model gedetailleerde instructies beter en leest het foto's beter. Gratis en Go-accounts hebben het nog niet. Bij Enterprise zet de beheerder het aan.",
     "r": "Nadenken: heeft je team instructies of GPT's die op GPT-5.6 afgesteld zijn? Dan veranderen de antwoorden binnen een maand. Test dus voor het oude model verdwijnt.",
     "a": "Doen: herhaal voor 23 december je 3 meest gebruikte prompts met het nieuwe model en vergelijk de antwoorden."
-   }
-  },
-  {
-   "id": "n20261123a",
-   "d": "2026-11-22",
-   "s": "europe",
-   "imp": 2,
-   "t": "AI Act : deux nouvelles interdictions et le marquage des contenus IA dès le 2 décembre",
-   "sum": "Le 2 décembre 2026, l'AI Act interdit les outils qui créent des images intimes sans consentement ou des contenus pédocriminels. Le même jour, les outils d'IA générative déjà vendus avant août 2026 doivent marquer leurs contenus de façon lisible par une machine.",
-   "c": "Comprendre : le marquage vise d'abord les fournisseurs d'outils (OpenAI, Google, etc.). Les règles « haut risque » restent reportées à décembre 2027. La réforme du RGPD et des cookies, elle, n'est pas encore votée : les règles actuelles s'appliquent toujours.",
-   "r": "Réfléchir : une PME qui utilise ChatGPT ou Canva n'a presque rien à faire. Mais si tu publies des images ou vidéos créées par IA, l'obligation de les signaler comme telles reste en place depuis août 2026.",
-   "a": "Agir : fais la liste des outils IA qui créent des images, des vidéos ou des textes publiés chez toi. Demande par écrit à tes fournisseurs s'ils respectent le marquage AI Act.",
-   "url": "https://kohenavocats.fr/2026/11/22/digital-omnibus-ia-2-decembre-2026-reforme-rgpd-cookies-ce-qui-change-entreprise",
-   "src": "Kohen Avocats",
-   "en": {
-    "t": "AI Act: two new bans and AI content marking from 2 December",
-    "sum": "On 2 December 2026, the AI Act bans tools that create non-consensual intimate images or child sexual abuse material. On the same day, generative AI tools already sold before August 2026 must mark their content in a machine-readable way.",
-    "c": "Understand: marking mainly applies to tool providers (OpenAI, Google, etc.). The \"high-risk\" rules are still postponed to December 2027. The GDPR and cookie reform has not been voted yet: current rules still apply.",
-    "r": "Think: a small business using ChatGPT or Canva has almost nothing to do. But if you publish AI-made images or videos, the duty to label them has applied since August 2026.",
-    "a": "Act: list the AI tools that create images, videos or texts you publish. Ask your providers in writing whether they comply with AI Act marking."
-   },
-   "nl": {
-    "t": "AI Act: twee nieuwe verboden en markering van AI-inhoud vanaf 2 december",
-    "sum": "Op 2 december 2026 verbiedt de AI Act tools die intieme beelden zonder toestemming of kindermisbruikmateriaal maken. Op dezelfde dag moeten generatieve AI-tools die al vóór augustus 2026 verkocht werden, hun inhoud machineleesbaar markeren.",
-    "c": "Begrijpen: de markering geldt vooral voor de aanbieders van tools (OpenAI, Google enz.). De regels voor \"hoog risico\" blijven uitgesteld tot december 2027. De hervorming van de AVG en de cookies is nog niet gestemd: de huidige regels blijven gelden.",
-    "r": "Nadenken: een kmo die ChatGPT of Canva gebruikt, moet bijna niets doen. Maar publiceer je beelden of video's gemaakt met AI, dan moet je dat sinds augustus 2026 al vermelden.",
-    "a": "Doen: maak een lijst van de AI-tools die beelden, video's of teksten maken die je publiceert. Vraag je leveranciers schriftelijk of ze de markering van de AI Act naleven."
    }
   }
  ]
