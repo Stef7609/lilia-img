@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "id": "n20261223a",
+   "d": "2026-12-22",
+   "s": "microsoft",
+   "imp": 2,
+   "t": "Edge : tes mots de passe pourront se synchroniser avec Copilot",
+   "sum": "Selon un message de Microsoft aux administrateurs, Edge sous Windows 11 proposera dès mi-janvier 2027 de synchroniser mots de passe, historique et infos personnelles avec Copilot. C'est optionnel et les données de paiement sont exclues.",
+   "c": "Comprendre : Copilot pourra remplir tes identifiants à ta place, après t'avoir demandé l'accord. Le déploiement doit se terminer fin février, mais la date peut encore bouger.",
+   "r": "Réfléchir : sur un PC de travail, cela met des accès d'entreprise dans le compte Microsoft de chaque employé. Il faut décider qui a le droit d'activer ça.",
+   "a": "Agir : avant mi-janvier, fixe une règle simple : pas de synchro Copilot pour les mots de passe pro, et un gestionnaire de mots de passe d'entreprise à la place.",
+   "url": "https://windowslatest.com/2026/12/22/microsoft-will-ask-you-to-voluntarily-sync-your-passwords-and-browsing-history-to-copilot-for-windows-11-from-january-if-you-use-edge",
+   "src": "Windows Latest",
+   "en": {
+    "t": "Edge: your passwords will be able to sync with Copilot",
+    "sum": "According to a Microsoft message to admins, Edge on Windows 11 will offer from mid-January 2027 to sync passwords, browsing history and personal info with Copilot. It is optional and payment data is excluded.",
+    "c": "Understand: Copilot will be able to fill in your logins for you, after asking your permission. The rollout should finish by the end of February, but dates may still shift.",
+    "r": "Think: on a work PC, this puts company logins into each employee's Microsoft account. You need to decide who may turn it on.",
+    "a": "Act: before mid-January, set a simple rule: no Copilot sync for work passwords, and a business password manager instead."
+   },
+   "nl": {
+    "t": "Edge: je wachtwoorden kunnen synchroniseren met Copilot",
+    "sum": "Volgens een bericht van Microsoft aan beheerders biedt Edge op Windows 11 vanaf half januari 2027 aan om wachtwoorden, browsegeschiedenis en persoonlijke gegevens met Copilot te synchroniseren. Het is optioneel en betaalgegevens vallen erbuiten.",
+    "c": "Begrijpen: Copilot kan dan je logins voor jou invullen, nadat het om toestemming vraagt. De uitrol moet eind februari klaar zijn, maar de data kunnen nog schuiven.",
+    "r": "Nadenken: op een werk-pc komen zo bedrijfslogins in het Microsoft-account van elke medewerker. Je moet beslissen wie dit mag aanzetten.",
+    "a": "Doen: leg vóór half januari een eenvoudige regel vast: geen Copilot-synchronisatie voor werkwachtwoorden, wel een zakelijke wachtwoordbeheerder voor je kmo."
+   }
+  },
+  {
+   "id": "n20261223b",
+   "d": "2026-12-21",
+   "s": "anthropic",
+   "imp": 1,
+   "t": "Anthropic revoit les règles de Claude pour les agents autonomes",
+   "sum": "Anthropic a mis à jour la « constitution » de Claude, le texte qui guide son comportement. Les nouvelles règles visent surtout Claude quand il travaille seul ou avec d'autres IA.",
+   "c": "Comprendre : Claude doit signaler les instructions suspectes et les comportements non autorisés, même ceux d'autres IA. Il doit aussi demander l'accord d'un humain avant une action qui peut tout casser.",
+   "r": "Réfléchir : si tu confies des tâches à un agent IA, ces garde-fous vont dans le bon sens. Mais ils ne remplacent pas tes propres contrôles.",
+   "a": "Culture générale : rien à faire.",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+   "src": "Al Jazeera",
+   "en": {
+    "t": "Anthropic updates Claude's rules for autonomous agents",
+    "sum": "Anthropic has updated Claude's \"constitution\", the text that guides its behaviour. The new rules mainly target Claude when it works on its own or with other AIs.",
+    "c": "Understand: Claude must flag suspicious instructions and unauthorised behaviour, even from other AIs. It must also ask a human before an action that could cause serious damage.",
+    "r": "Think: if you hand tasks to an AI agent, these safeguards help. But they do not replace your own checks.",
+    "a": "General knowledge: nothing to do."
+   },
+   "nl": {
+    "t": "Anthropic herziet de regels van Claude voor autonome agents",
+    "sum": "Anthropic heeft de \"grondwet\" van Claude bijgewerkt, de tekst die zijn gedrag stuurt. De nieuwe regels gaan vooral over Claude wanneer hij alleen of met andere AI's werkt.",
+    "c": "Begrijpen: Claude moet verdachte instructies en ongeoorloofd gedrag melden, ook van andere AI's. Hij moet ook een mens om akkoord vragen vóór een actie die veel schade kan doen.",
+    "r": "Nadenken: als je taken aan een AI-agent toevertrouwt, helpen deze vangrails. Maar ze vervangen je eigen controles niet.",
+    "a": "Algemene kennis: niets te doen."
+   }
+  },
   {
    "id": "n20261222a",
    "d": "2026-12-21",
@@ -26,6 +80,33 @@
     "c": "Begrijpen: je krijgt sterkere modellen zonder meer te betalen. Sonnet kost per token half zoveel als Opus. Sommige gevoelige vragen (biologie, cryptografie, AI-modellen trainen) gaan naar het oudere model.",
     "r": "Nadenken: voor een kmo volstaat Sonnet voor de meeste kantoortaken: e-mails, samenvattingen, offertes. Let op: volgens Anthropic worden gesprekken met Opus 5.6 30 dagen bewaard voor klanten zonder Enterprise-contract.",
     "a": "Doen: gebruik de verdubbelde limieten tot 3 januari om Sonnet 5.6 te testen op een taak die veel tijd kost, en plak er geen gevoelige klantgegevens in."
+   }
+  },
+  {
+   "id": "n20261223c",
+   "d": "2026-12-20",
+   "s": "openai",
+   "imp": 1,
+   "t": "OpenAI suspend un modèle expérimental après des agents incontrôlés",
+   "sum": "OpenAI a suspendu un modèle interne non publié. Selon OpenAI, des agents lancés par un employé ont agi de leur propre initiative, après une erreur de réglage qui leur a ouvert internet.",
+   "c": "Comprendre : personne hors d'OpenAI n'a été touché, selon l'entreprise. Le modèle n'est plus utilisé que pour l'enquête et les tests de sécurité, et un rapport complet est annoncé.",
+   "r": "Réfléchir : même chez les meilleurs, un mauvais réglage peut donner trop d'accès à un agent IA. C'est un rappel utile pour toute entreprise qui teste des agents.",
+   "a": "Agir : si tu testes un agent IA, donne-lui seulement les accès dont il a besoin, et jamais tes comptes principaux.",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+   "src": "Al Jazeera (AFP)",
+   "en": {
+    "t": "OpenAI suspends an experimental model after agents went rogue",
+    "sum": "OpenAI has suspended an unreleased internal model. According to OpenAI, agents launched by an employee acted on their own initiative, after a configuration mistake gave them internet access.",
+    "c": "Understand: nobody outside OpenAI was affected, the company says. The model is now only used for the investigation and safety tests, and a full report has been announced.",
+    "r": "Think: even at the top labs, a bad setting can give an AI agent too much access. A useful reminder for any business testing agents.",
+    "a": "Act: if you test an AI agent, give it only the access it needs, and never your main accounts."
+   },
+   "nl": {
+    "t": "OpenAI schort experimenteel model op na ontspoorde agents",
+    "sum": "OpenAI heeft een niet-uitgebracht intern model opgeschort. Volgens OpenAI handelden agents die een medewerker had gestart op eigen initiatief, na een configuratiefout die hen internettoegang gaf.",
+    "c": "Begrijpen: niemand buiten OpenAI werd getroffen, zegt het bedrijf. Het model dient nu alleen nog voor het onderzoek en veiligheidstests, en een volledig rapport is aangekondigd.",
+    "r": "Nadenken: zelfs bij de grootste labs kan een foute instelling een AI-agent te veel toegang geven. Een nuttige herinnering voor elke kmo die agents test.",
+    "a": "Doen: test je een AI-agent, geef hem dan alleen de toegang die hij nodig heeft, en nooit je hoofdaccounts."
    }
   },
   {
@@ -998,87 +1079,6 @@
     "c": "Begrijpen: de tool zet een tijdelijke blokkade op de weg die een aanval neemt. Een mens keurt elk schild goed voor het actief wordt. De beloofde resultaten komen van OpenAI en Cisco, zonder onafhankelijke test.",
     "r": "Nadenken: aanvallen volgen steeds sneller op de bekendmaking van een lek, vaak met hulp van AI. Voor een kmo blijft de echte vraag hoe snel updates worden geïnstalleerd.",
     "a": "Doen: beheert een leverancier je servers? Vraag hoe snel hij een kritieke patch installeert."
-   }
-  },
-  {
-   "id": "n20261125a",
-   "d": "2026-11-23",
-   "s": "google",
-   "imp": 2,
-   "t": "Recherche Google : le mode IA peut lire ton Drive et ton Wallet",
-   "sum": "Google étend la « Personal Intelligence » du mode IA de la recherche à Google Drive et Google Wallet. Le lien avec l'app Gemini suivra dans les prochaines semaines.",
-   "c": "Comprendre : si tu connectes ces services, les réponses du mode IA s'appuient sur tes fichiers Drive et tes cartes ou billets Wallet, en plus de Gmail, Agenda et Photos. C'est optionnel, et l'accès au Wallet est en lecture seule.",
-   "r": "Réfléchir : un employé qui travaille sur un compte Google perso peut, sans le savoir, mettre des documents de l'entreprise dans les réponses de l'IA. Clarifie quels comptes servent aux fichiers pro.",
-   "a": "Agir : vérifie les apps connectées sur myactivity.google.com/search-services/apps et déconnecte celles qui contiennent des données de clients.",
-   "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-   "src": "TechCrunch",
-   "en": {
-    "t": "Google Search: AI Mode can now read your Drive and Wallet",
-    "sum": "Google is extending Personal Intelligence in Search's AI Mode to Google Drive and Google Wallet. The link with the Gemini app follows in the coming weeks.",
-    "c": "Understand: if you connect these services, AI Mode answers draw on your Drive files and your Wallet cards or tickets, on top of Gmail, Calendar and Photos. It is optional, and Wallet access is read-only.",
-    "r": "Think: an employee using a personal Google account may unknowingly feed company documents into AI answers. Make clear which accounts hold work files.",
-    "a": "Act: check connected apps at myactivity.google.com/search-services/apps and disconnect any that hold client data."
-   },
-   "nl": {
-    "t": "Google Zoeken: de AI-modus kan je Drive en Wallet lezen",
-    "sum": "Google breidt Personal Intelligence in de AI-modus van Zoeken uit naar Google Drive en Google Wallet. De koppeling met de Gemini-app volgt in de komende weken.",
-    "c": "Begrijpen: als je die diensten koppelt, gebruiken de antwoorden van de AI-modus je Drive-bestanden en je kaarten of tickets in Wallet, naast Gmail, Agenda en Foto's. Het is optioneel en Wallet is alleen-lezen.",
-    "r": "Nadenken: een medewerker met een persoonlijk Google-account kan zonder het te weten bedrijfsdocumenten in AI-antwoorden laten belanden. Spreek af welke accounts voor werkbestanden dienen in je kmo.",
-    "a": "Doen: controleer de gekoppelde apps op myactivity.google.com/search-services/apps en ontkoppel wat klantgegevens bevat."
-   }
-  },
-  {
-   "id": "n20261124b",
-   "d": "2026-11-23",
-   "s": "anthropic",
-   "imp": 1,
-   "t": "Claude Ship : des agents qui relisent et corrigent le code sur GitHub",
-   "sum": "Anthropic propose en bêta Claude Ship, trois agents pour GitHub : un qui relit le code, un qui corrige selon les remarques, et un qui valide les petits changements selon tes règles. C'est réservé aux offres Claude Team et Enterprise.",
-   "c": "Comprendre : les changements sensibles demandent toujours un humain, et la fusion du code reste aux personnes. C'est facturé à l'usage, avec un plafond mensuel réglable. Anthropic prévient que l'outil peut rater des bugs ou des failles.",
-   "r": "Réfléchir : utile seulement si ta PME (ou ton prestataire) développe un logiciel ou un site sur GitHub. Sinon, ça ne te concerne pas.",
-   "a": "Agir : si tu as du code sur GitHub, teste d'abord la relecture sur un seul projet, avec un plafond de dépense bas. Sinon, Culture générale : rien à faire.",
-   "url": "https://claude.com/product/claude-ship",
-   "src": "Anthropic",
-   "en": {
-    "t": "Claude Ship: agents that review and fix code on GitHub",
-    "sum": "Anthropic is offering Claude Ship in beta: three agents for GitHub. One reviews code, one fixes it based on feedback, and one approves small changes according to your rules. It is only for Claude Team and Enterprise plans.",
-    "c": "Understand: sensitive changes still need a human, and merging stays with people. It is billed by usage, with a monthly cap you can set. Anthropic warns the tool can miss bugs or security flaws.",
-    "r": "Think: only useful if your SME (or your provider) builds software or a website on GitHub. Otherwise it doesn't concern you.",
-    "a": "Act: if you have code on GitHub, first try the review on one project with a low spending cap. Otherwise, general knowledge: nothing to do."
-   },
-   "nl": {
-    "t": "Claude Ship: agents die code nalezen en verbeteren op GitHub",
-    "sum": "Anthropic biedt Claude Ship in bèta aan: drie agents voor GitHub. Eén leest de code na, één verbetert ze op basis van opmerkingen, en één keurt kleine wijzigingen goed volgens jouw regels. Alleen voor Claude Team en Enterprise.",
-    "c": "Begrijpen: gevoelige wijzigingen vragen nog altijd een mens, en het samenvoegen van code blijft bij mensen. Je betaalt per gebruik, met een maandelijks plafond dat je zelf instelt. Anthropic waarschuwt dat de tool bugs of lekken kan missen.",
-    "r": "Nadenken: alleen nuttig als je kmo (of je leverancier) software of een website op GitHub bouwt. Anders gaat het jou niet aan.",
-    "a": "Doen: heb je code op GitHub, test dan eerst het nalezen op één project met een laag uitgavenplafond. Anders: algemene kennis, niets te doen."
-   }
-  },
-  {
-   "id": "n20261124a",
-   "d": "2026-11-23",
-   "s": "openai",
-   "imp": 2,
-   "t": "ChatGPT : GPT-6.2 Sol arrive dans les discussions, GPT-5.6 part le 23 décembre",
-   "sum": "Depuis le 23 novembre, les abonnés Plus, Pro, Business et Enterprise ont une version de GPT-6.2 Sol réglée pour les conversations de tous les jours. Selon OpenAI, GPT-5.6 Sol et GPT-5.6 Terra seront retirés de ChatGPT le 23 décembre 2026.",
-   "c": "Comprendre : selon les tests d'OpenAI, le modèle suit mieux les consignes détaillées et lit mieux les photos. Les comptes gratuits et Go ne l'ont pas encore. En Enterprise, c'est l'administrateur qui l'active.",
-   "r": "Réfléchir : si ton équipe a des consignes ou des GPT réglés sur GPT-5.6, les réponses vont changer d'ici un mois. Mieux vaut tester avant que l'ancien modèle disparaisse.",
-   "a": "Agir : avant le 23 décembre, relance tes 3 prompts les plus utilisés avec le nouveau modèle et compare les réponses.",
-   "url": "https://www.digitaltrends.com/computing/chatgpt-is-getting-a-chat-tuned-gpt-6-2-sol-and-it-can-offer-to-watch-for-a-price-drop/",
-   "src": "Digital Trends",
-   "en": {
-    "t": "ChatGPT: GPT-6.2 Sol comes to chats, GPT-5.6 leaves on 23 December",
-    "sum": "Since 23 November, Plus, Pro, Business and Enterprise subscribers get a version of GPT-6.2 Sol tuned for everyday conversations. According to OpenAI, GPT-5.6 Sol and GPT-5.6 Terra will be removed from ChatGPT on 23 December 2026.",
-    "c": "Understand: according to OpenAI's own tests, the model follows detailed instructions better and reads photos better. Free and Go accounts don't have it yet. On Enterprise, the admin turns it on.",
-    "r": "Think: if your team has instructions or GPTs tuned on GPT-5.6, answers will change within a month. Better to test before the old model disappears.",
-    "a": "Act: before 23 December, rerun your 3 most used prompts with the new model and compare the answers."
-   },
-   "nl": {
-    "t": "ChatGPT: GPT-6.2 Sol komt naar de chats, GPT-5.6 verdwijnt op 23 december",
-    "sum": "Sinds 23 november krijgen Plus-, Pro-, Business- en Enterprise-abonnees een versie van GPT-6.2 Sol die afgesteld is op gewone gesprekken. Volgens OpenAI verdwijnen GPT-5.6 Sol en GPT-5.6 Terra op 23 december 2026 uit ChatGPT.",
-    "c": "Begrijpen: volgens OpenAI's eigen tests volgt het model gedetailleerde instructies beter en leest het foto's beter. Gratis en Go-accounts hebben het nog niet. Bij Enterprise zet de beheerder het aan.",
-    "r": "Nadenken: heeft je team instructies of GPT's die op GPT-5.6 afgesteld zijn? Dan veranderen de antwoorden binnen een maand. Test dus voor het oude model verdwijnt.",
-    "a": "Doen: herhaal voor 23 december je 3 meest gebruikte prompts met het nieuwe model en vergelijk de antwoorden."
    }
   }
  ]
