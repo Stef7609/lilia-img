@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "id": "n20261224a",
+   "d": "2026-12-23",
+   "s": "openai",
+   "imp": 2,
+   "t": "ChatGPT : GPT-5.6 Sol et Terra disparaissent le 23 décembre",
+   "sum": "Selon OpenAI, GPT-5.6 Sol quitte l'onglet Chat et GPT-5.6 Sol et Terra quittent Work et Codex à partir du 23 décembre. GPT-6.2 Sol et GPT-6.1 Terra prennent le relais ; l'API ne change pas.",
+   "c": "Comprendre : tes conversations basculent automatiquement sur les nouveaux modèles. Seul GPT-5.6 Luna reste dans Work et Codex.",
+   "r": "Réfléchir : un modèle plus récent peut répondre autrement. Tes prompts habituels et tes modèles de textes peuvent donner des résultats différents.",
+   "a": "Agir : relance cette semaine tes 2 ou 3 prompts les plus utilisés et vérifie que le résultat te convient toujours.",
+   "url": "https://enjoy.dev/blog/gpt-5-6-retirement-december-23/",
+   "src": "Enjoy Agentic Industries (d'après OpenAI)",
+   "en": {
+    "t": "ChatGPT: GPT-5.6 Sol and Terra retire on December 23",
+    "sum": "According to OpenAI, GPT-5.6 Sol leaves the Chat tab, and GPT-5.6 Sol and Terra leave Work and Codex, from December 23. GPT-6.2 Sol and GPT-6.1 Terra replace them; the API does not change.",
+    "c": "Understand: your chats move to the new models automatically. Only GPT-5.6 Luna stays in Work and Codex.",
+    "r": "Think: a newer model can answer differently. Your usual prompts and text templates may give different results.",
+    "a": "Act: this week, rerun your 2 or 3 most-used prompts and check the result still suits you."
+   },
+   "nl": {
+    "t": "ChatGPT: GPT-5.6 Sol en Terra verdwijnen op 23 december",
+    "sum": "Volgens OpenAI verdwijnt GPT-5.6 Sol uit het tabblad Chat, en GPT-5.6 Sol en Terra uit Work en Codex, vanaf 23 december. GPT-6.2 Sol en GPT-6.1 Terra nemen het over; de API verandert niet.",
+    "c": "Begrijpen: je gesprekken schakelen automatisch over naar de nieuwe modellen. Alleen GPT-5.6 Luna blijft in Work en Codex.",
+    "r": "Nadenken: een nieuwer model kan anders antwoorden. Je vaste prompts en tekstsjablonen kunnen andere resultaten geven.",
+    "a": "Doen: test deze week je 2 of 3 meest gebruikte prompts opnieuw en kijk of het resultaat nog goed is."
+   }
+  },
+  {
+   "id": "n20261224c",
+   "d": "2026-12-22",
+   "s": "anthropic",
+   "imp": 1,
+   "t": "Le scanner de Claude a fait corriger plus de 21 000 failles open source",
+   "sum": "Selon Anthropic, son outil gratuit OSS Scanner a envoyé 85 077 signalements de failles à 594 projets open source depuis le 8 octobre. Au 15 décembre, 21 337 étaient corrigées, soit environ 25 %.",
+   "c": "Comprendre : l'IA trouve maintenant des failles à très grande échelle dans les logiciels libres, qui sont au cœur de nombreux sites et applis.",
+   "r": "Réfléchir : beaucoup de corrections sortent en ce moment. Un site WordPress ou un logiciel pas mis à jour reste exposé, alors que les pirates utilisent aussi l'IA.",
+   "a": "Agir : active les mises à jour automatiques de ton site, de tes plugins et de tes logiciels, ou demande à ton prestataire de le faire.",
+   "url": "https://cryptobriefing.com/anthropic-oss-scanner-patches-open-source-vulnerabilities/",
+   "src": "Crypto Briefing",
+   "en": {
+    "t": "Claude's scanner got over 21,000 open-source flaws fixed",
+    "sum": "According to Anthropic, its free OSS Scanner sent 85,077 flaw reports to 594 open-source projects since October 8. By December 15, 21,337 were fixed, about 25%.",
+    "c": "Understand: AI now finds flaws at a very large scale in open-source software, which runs many websites and apps.",
+    "r": "Think: many fixes are coming out right now. A WordPress site or software that is not updated stays exposed, while attackers use AI too.",
+    "a": "Act: turn on automatic updates for your website, plugins and software, or ask your provider to do it."
+   },
+   "nl": {
+    "t": "Scanner van Claude liet meer dan 21.000 opensourcelekken dichten",
+    "sum": "Volgens Anthropic stuurde zijn gratis OSS Scanner sinds 8 oktober 85.077 meldingen van lekken naar 594 opensourceprojecten. Op 15 december waren er 21.337 opgelost, ongeveer 25%.",
+    "c": "Begrijpen: AI vindt nu op zeer grote schaal lekken in opensourcesoftware, waarop veel websites en apps draaien.",
+    "r": "Nadenken: er komen nu veel updates uit. Een WordPress-site of software die niet bijgewerkt is, blijft kwetsbaar, terwijl hackers ook AI gebruiken.",
+    "a": "Doen: zet automatische updates aan voor je website, plug-ins en software, of vraag het aan je dienstverlener."
+   }
+  },
   {
    "id": "n20261223a",
    "d": "2026-12-22",
@@ -26,6 +80,33 @@
     "c": "Begrijpen: Copilot kan dan je logins voor jou invullen, nadat het om toestemming vraagt. De uitrol moet eind februari klaar zijn, maar de data kunnen nog schuiven.",
     "r": "Nadenken: op een werk-pc komen zo bedrijfslogins in het Microsoft-account van elke medewerker. Je moet beslissen wie dit mag aanzetten.",
     "a": "Doen: leg vóór half januari een eenvoudige regel vast: geen Copilot-synchronisatie voor werkwachtwoorden, wel een zakelijke wachtwoordbeheerder voor je kmo."
+   }
+  },
+  {
+   "id": "n20261224b",
+   "d": "2026-12-21",
+   "s": "google",
+   "imp": 2,
+   "t": "Google ajoute un « garde du corps » qui contrôle chaque action des agents IA",
+   "sum": "Google DeepMind a présenté un agent de sécurité qui vérifie chaque action d'un agent IA avant qu'elle ne s'exécute : il autorise, demande ton accord ou bloque. Il arrive d'abord dans Antigravity (mode Auto) et l'exécution de code de l'appli Gemini.",
+   "c": "Comprendre : selon Google, ce contrôle réduit nettement les attaques par instructions cachées (« prompt injection »), mais ne les supprime pas. Les chiffres viennent de Google seul.",
+   "r": "Réfléchir : les grands acteurs reconnaissent qu'un agent IA peut être manipulé. Plus un agent a d'accès (mails, fichiers, paiements), plus le risque est grand.",
+   "a": "Agir : si tu utilises un agent IA, garde la validation humaine pour les actions sensibles (envoi, suppression, paiement).",
+   "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
+   "src": "The New Stack",
+   "en": {
+    "t": "Google adds a \"bodyguard\" that checks every AI agent action",
+    "sum": "Google DeepMind presented a security agent that checks each action of an AI agent before it runs: it allows it, asks you, or blocks it. It comes first to Antigravity (Auto mode) and code execution in the Gemini app.",
+    "c": "Understand: according to Google, this check clearly reduces hidden-instruction attacks (prompt injection), but does not remove them. The figures come from Google only.",
+    "r": "Think: the big players admit an AI agent can be manipulated. The more access an agent has (email, files, payments), the bigger the risk.",
+    "a": "Act: if you use an AI agent, keep human approval for sensitive actions (sending, deleting, paying)."
+   },
+   "nl": {
+    "t": "Google voegt een \"bodyguard\" toe die elke actie van AI-agenten controleert",
+    "sum": "Google DeepMind stelde een beveiligingsagent voor die elke actie van een AI-agent controleert voor ze wordt uitgevoerd: toestaan, jou vragen of blokkeren. Hij komt eerst naar Antigravity (Auto-modus) en de code-uitvoering in de Gemini-app.",
+    "c": "Begrijpen: volgens Google vermindert deze controle aanvallen met verborgen instructies (prompt injection) duidelijk, maar niet volledig. De cijfers komen alleen van Google.",
+    "r": "Nadenken: de grote spelers geven toe dat een AI-agent gemanipuleerd kan worden. Hoe meer toegang een agent heeft (mail, bestanden, betalingen), hoe groter het risico.",
+    "a": "Doen: gebruik je een AI-agent, laat dan een mens gevoelige acties goedkeuren (versturen, wissen, betalen)."
    }
   },
   {
@@ -998,87 +1079,6 @@
     "c": "Begrijpen: ARTEX bedenkt geen nieuwe technieken, het werkt gewoon veel sneller. De code circuleert online, dus ook andere hackers kunnen het gebruiken. Microsoft raadt aan te letten op plotse pieken van abnormaal verkeer vanuit één bron.",
     "r": "Nadenken: niet alleen grote doelwitten lopen risico. Een gehackte IT-leverancier kan de deur openen naar zijn kmo-klanten, zoals bij een gemelde aanval op ConnectWise.",
     "a": "Doen: vraag je IT-partner of hij verdacht gedrag opvolgt (niet enkel gekende adressen), en controleer wie nog toegang op afstand heeft tot je computers."
-   }
-  },
-  {
-   "id": "n20261126a",
-   "d": "2026-11-25",
-   "s": "anthropic",
-   "imp": 2,
-   "t": "Claude : tes artifacts s'installent comme de vraies apps sur ton ordinateur",
-   "sum": "Dans Claude Desktop (Mac et Windows), un artifact peut maintenant s'installer comme une app, en bêta et sur tous les forfaits. Tu choisis son niveau d'accès, jusqu'à l'accès complet à l'ordinateur.",
-   "c": "Comprendre : un petit outil créé avec Claude (un calculateur, un tableau de suivi) devient une app avec son icône et ses mises à jour. Le niveau « accès complet » lui permet de lancer des programmes et de modifier ou supprimer des fichiers sans te demander.",
-   "r": "Réfléchir : une PME peut se créer des petits outils maison sans développeur. Mais une app mal réglée peut toucher à tes fichiers, et chaque usage compte dans tes limites Claude.",
-   "a": "Agir : si tu testes, garde le niveau d'accès par défaut. N'accorde jamais l'accès complet sur un poste qui contient des données clients.",
-   "url": "https://www.macrumors.com/2026/11/25/claude-install-artifacts-desktop-apps/",
-   "src": "MacRumors",
-   "en": {
-    "t": "Claude: your artifacts can now be installed as real desktop apps",
-    "sum": "In Claude Desktop (Mac and Windows), an artifact can now be installed as an app, in beta and on all plans. You choose its access level, up to full computer access.",
-    "c": "Understand: a small tool built with Claude (a calculator, a tracker) becomes an app with its own icon and updates. The full access level lets it launch programs and change or delete files without asking you.",
-    "r": "Think: a small business can build simple in-house tools without a developer. But a badly configured app can touch your files, and every use counts toward your Claude limits.",
-    "a": "Act: if you try it, keep the default access level. Never grant full access on a computer that holds customer data."
-   },
-   "nl": {
-    "t": "Claude: je artifacts installeer je nu als echte apps op je computer",
-    "sum": "In Claude Desktop (Mac en Windows) kan je een artifact nu als app installeren, in bèta en voor alle abonnementen. Je kiest zelf het toegangsniveau, tot volledige toegang tot je computer.",
-    "c": "Begrijpen: een kleine tool die je met Claude maakte (een rekenmodule, een opvolgingslijst) wordt een app met eigen icoon en updates. Met volledige toegang kan ze programma's starten en bestanden wijzigen of wissen zonder te vragen.",
-    "r": "Nadenken: een kmo kan zo eenvoudige interne tools maken zonder ontwikkelaar. Maar een slecht ingestelde app kan aan je bestanden komen, en elk gebruik telt mee in je Claude-limieten.",
-    "a": "Doen: test je het, hou dan het standaard toegangsniveau. Geef nooit volledige toegang op een computer met klantgegevens."
-   }
-  },
-  {
-   "id": "n20261126b",
-   "d": "2026-11-24",
-   "s": "business",
-   "imp": 2,
-   "t": "Un agent IA de piratage a trouvé et exploité une faille inconnue en 11 minutes",
-   "sum": "Selon Amazon, des pirates ont utilisé Cairn, un agent IA open source, pour attaquer des universités en septembre. Avec très peu d'aide humaine, il a exploité une faille encore inconnue d'une application médicale.",
-   "c": "Comprendre : l'humain a surtout donné un objectif simple, l'agent a cherché et attaqué seul. La faille a depuis été corrigée. Ces détails viennent uniquement du rapport d'Amazon.",
-   "r": "Réfléchir : les attaques deviennent plus rapides et moins chères. Un logiciel exposé sur Internet et jamais mis à jour devient une cible facile, même pour une petite structure.",
-   "a": "Agir : fais la liste des logiciels et serveurs de ta PME visibles depuis Internet, active les mises à jour automatiques et coupe ce qui ne sert plus.",
-   "url": "https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891",
-   "src": "Gizmodo",
-   "en": {
-    "t": "An AI hacking agent found and exploited an unknown flaw in 11 minutes",
-    "sum": "According to Amazon, attackers used Cairn, an open-source AI agent, to target universities in September. With very little human help, it exploited a previously unknown flaw in a medical imaging app.",
-    "c": "Understand: the human mostly gave a simple goal; the agent searched and attacked on its own. The flaw has since been fixed. These details come only from Amazon's report.",
-    "r": "Think: attacks are getting faster and cheaper. Software exposed to the internet and never updated becomes an easy target, even for a small business.",
-    "a": "Act: list your company's software and servers reachable from the internet, turn on automatic updates and switch off what you no longer use."
-   },
-   "nl": {
-    "t": "Een AI-hackagent vond en misbruikte een onbekend lek in 11 minuten",
-    "sum": "Volgens Amazon gebruikten hackers Cairn, een open source AI-agent, om in september universiteiten aan te vallen. Met heel weinig menselijke hulp misbruikte hij een nog onbekend lek in een medische app.",
-    "c": "Begrijpen: de mens gaf vooral een eenvoudig doel, de agent zocht en viel zelf aan. Het lek is intussen gedicht. Deze details komen enkel uit het rapport van Amazon.",
-    "r": "Nadenken: aanvallen worden sneller en goedkoper. Software die via internet bereikbaar is en nooit wordt bijgewerkt, is een makkelijk doelwit, ook voor een kleine kmo.",
-    "a": "Doen: maak een lijst van de software en servers van je kmo die via internet bereikbaar zijn, zet automatische updates aan en schakel uit wat je niet meer gebruikt."
-   }
-  },
-  {
-   "id": "n20261125b",
-   "d": "2026-11-23",
-   "s": "openai",
-   "imp": 1,
-   "t": "Shirudo : OpenAI et Cisco lancent un bouclier gratuit contre les failles sous Linux",
-   "sum": "OpenAI et Cisco publient Shirudo, un outil open source qui bloque une faille sur un serveur Linux en marche, sans redémarrage, en attendant le correctif. Selon OpenAI, son IA Codex a déjà écrit un tel « bouclier » lors d'un test.",
-   "c": "Comprendre : l'outil pose une protection temporaire sur le chemin qu'emprunte une attaque. Un humain valide chaque bouclier avant son activation. Les gains annoncés viennent d'OpenAI et Cisco, sans test indépendant pour l'instant.",
-   "r": "Réfléchir : les attaques arrivent de plus en plus vite après l'annonce d'une faille, souvent avec l'aide de l'IA. Pour une PME, le vrai sujet reste la vitesse d'application des mises à jour.",
-   "a": "Agir : si un prestataire gère tes serveurs, demande-lui en combien de temps il applique un correctif critique.",
-   "url": "https://openai.com/index/introducing-shirudo/",
-   "src": "OpenAI",
-   "en": {
-    "t": "Shirudo: OpenAI and Cisco launch a free shield against Linux flaws",
-    "sum": "OpenAI and Cisco released Shirudo, an open-source tool that blocks a flaw on a running Linux server, with no restart, until the patch lands. According to OpenAI, its Codex AI already wrote such a shield in a test.",
-    "c": "Understand: the tool places a temporary block on the path an attack uses. A human approves each shield before it goes live. The claimed results come from OpenAI and Cisco, with no independent testing yet.",
-    "r": "Think: attacks now follow flaw disclosures faster and faster, often with AI help. For a small business, the real issue is still how fast updates get applied.",
-    "a": "Act: if a provider manages your servers, ask how quickly they apply a critical patch."
-   },
-   "nl": {
-    "t": "Shirudo: OpenAI en Cisco lanceren een gratis schild tegen Linux-lekken",
-    "sum": "OpenAI en Cisco brengen Shirudo uit, een opensourcetool die een lek op een draaiende Linux-server blokkeert, zonder herstart, tot de patch er is. Volgens OpenAI schreef zijn AI Codex al zo'n schild tijdens een test.",
-    "c": "Begrijpen: de tool zet een tijdelijke blokkade op de weg die een aanval neemt. Een mens keurt elk schild goed voor het actief wordt. De beloofde resultaten komen van OpenAI en Cisco, zonder onafhankelijke test.",
-    "r": "Nadenken: aanvallen volgen steeds sneller op de bekendmaking van een lek, vaak met hulp van AI. Voor een kmo blijft de echte vraag hoe snel updates worden geïnstalleerd.",
-    "a": "Doen: beheert een leverancier je servers? Vraag hoe snel hij een kritieke patch installeert."
    }
   }
  ]
