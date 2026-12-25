@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "id": "n20261225b",
+   "d": "2026-12-23",
+   "s": "business",
+   "imp": 3,
+   "t": "Cyberattaques dopées à l'IA : la vague s'étend",
+   "sum": "Selon le New York Times, l'outil IA libre Artex alimente une vague d'attaques contre des États, des entreprises et des infrastructures. CrowdStrike dit qu'un groupe lié à la Chine a visé près de 300 organisations dans presque 60 pays.",
+   "c": "Comprendre : Artex a été publié en juillet comme kit de défense, puis copié des milliers de fois. Avec lui, des pirates peu doués entrent dans un réseau en quelques heures, voire minutes. Les experts disent que les dégâts restent souvent limités pour l'instant.",
+   "r": "Réfléchir : une PME n'est pas trop petite pour être visée. Ces outils cherchent surtout des failles connues et non corrigées, sur des sites, serveurs ou pare-feu.",
+   "a": "Agir : vérifie cette semaine que ton site, ton routeur ou pare-feu et tes serveurs ont les dernières mises à jour, et active la double authentification partout.",
+   "url": "https://gvwire.com/2026/12/23/what-to-know-about-a-surge-in-global-cyberattacks-fueled-by-ai-tools/",
+   "src": "The New York Times (via GV Wire)",
+   "en": {
+    "t": "AI-powered cyberattacks: the wave is spreading",
+    "sum": "According to The New York Times, the free AI tool Artex is fuelling a wave of attacks on governments, companies and infrastructure. CrowdStrike says a China-linked group targeted nearly 300 organisations in almost 60 countries.",
+    "c": "Understand: Artex was released in July as a defence kit, then copied thousands of times. With it, low-skilled hackers can break into a network in hours or even minutes. Experts say the damage is often limited so far.",
+    "r": "Think: a small business is not too small to be targeted. These tools mostly look for known, unpatched flaws in websites, servers or firewalls.",
+    "a": "Act: this week, check that your website, router or firewall and servers have the latest updates, and turn on two-factor authentication everywhere."
+   },
+   "nl": {
+    "t": "Cyberaanvallen met AI: de golf breidt uit",
+    "sum": "Volgens The New York Times voedt de gratis AI-tool Artex een golf van aanvallen op overheden, bedrijven en infrastructuur. CrowdStrike zegt dat een groep met banden met China bijna 300 organisaties in bijna 60 landen viseerde.",
+    "c": "Begrijpen: Artex verscheen in juli als verdedigingskit en werd daarna duizenden keren gekopieerd. Hiermee raken weinig ervaren hackers in enkele uren of zelfs minuten binnen in een netwerk. Experts zeggen dat de schade voorlopig vaak beperkt blijft.",
+    "r": "Nadenken: een kmo is niet te klein om doelwit te zijn. Deze tools zoeken vooral bekende, niet gedichte lekken in websites, servers of firewalls.",
+    "a": "Doen: controleer deze week of je website, router of firewall en servers de laatste updates hebben, en zet overal tweestapsverificatie aan."
+   }
+  },
+  {
+   "id": "n20261225a",
+   "d": "2026-12-23",
+   "s": "anthropic",
+   "imp": 2,
+   "t": "Claude 5.6 refuse beaucoup de questions de maths",
+   "sum": "Depuis la sortie de Claude Opus 5.6 et Sonnet 5.6, des chercheurs en maths se plaignent de refus en série. Un test rapporté par The Verge montre qu'Opus 5.6 a refusé la moitié des questions d'un banc d'essai de maths.",
+   "c": "Comprendre : Anthropic a ajouté des garde-fous sur le chiffrement. Ils bloquent aussi des sujets proches comme la théorie des nombres. Selon Anthropic, les maths scolaires, les maths appliquées et le chiffrement courant restent permis. Les anciens modèles 5.5 restent disponibles.",
+   "r": "Réfléchir : pour une PME, les calculs de tous les jours (devis, marges, tableaux) ne sont en principe pas touchés. Mais un refus peut tomber sur une question technique normale, sans prévenir.",
+   "a": "Agir : si Claude refuse une question de calcul ou de sécurité légitime, reformule-la ou repasse sur Opus 5.5 ou Sonnet 5.5.",
+   "url": "https://ai.info/news/claude-5-6-math-refusals-researcher-backlash",
+   "src": "AI.info (d'après The Verge et la documentation d'Anthropic)",
+   "en": {
+    "t": "Claude 5.6 refuses many math questions",
+    "sum": "Since Claude Opus 5.6 and Sonnet 5.6 came out, math researchers complain about repeated refusals. A test reported by The Verge shows Opus 5.6 refused half the questions of a math benchmark.",
+    "c": "Understand: Anthropic added safeguards around encryption. They also block related topics such as number theory. According to Anthropic, school math, applied math and everyday encryption work are still allowed. The older 5.5 models remain available.",
+    "r": "Think: for a small business, everyday calculations (quotes, margins, spreadsheets) should not be affected. But a refusal can hit a normal technical question without warning.",
+    "a": "Act: if Claude refuses a legitimate math or security question, rephrase it or switch to Opus 5.5 or Sonnet 5.5."
+   },
+   "nl": {
+    "t": "Claude 5.6 weigert veel wiskundevragen",
+    "sum": "Sinds Claude Opus 5.6 en Sonnet 5.6 uit zijn, klagen wiskundigen over herhaalde weigeringen. Volgens een test die The Verge meldt, weigerde Opus 5.6 de helft van de vragen van een wiskundebenchmark.",
+    "c": "Begrijpen: Anthropic voegde beveiligingen rond encryptie toe. Die blokkeren ook verwante onderwerpen zoals getaltheorie. Volgens Anthropic blijven schoolwiskunde, toegepaste wiskunde en gewone encryptie toegelaten. De oudere 5.5-modellen blijven beschikbaar.",
+    "r": "Nadenken: voor een kmo zou dagelijks rekenwerk (offertes, marges, rekenbladen) niet geraakt worden. Maar een weigering kan zonder waarschuwing een gewone technische vraag treffen.",
+    "a": "Doen: weigert Claude een terechte reken- of beveiligingsvraag, herformuleer ze of schakel over naar Opus 5.5 of Sonnet 5.5."
+   }
+  },
   {
    "id": "n20261224a",
    "d": "2026-12-23",
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: een AI-agent voert zelf de stappen van een aanval uit, en dat razendsnel. Onder de doelwitten waren leveranciers van elektriciteit, water en telecom. Wie erachter zit, is niet bekend.",
     "r": "Nadenken: Zwitserland ligt dichtbij. Deze aanvallen gaan sneller dan een mens, dus een niet-gepatcht lek kan binnen enkele minuten misbruikt worden, ook bij een kleine kmo.",
     "a": "Doen: installeer deze week de openstaande updates, zet overal tweestapsverificatie aan en plan een regelmatige beveiligingstest, zoals het Zwitserse bureau aanraadt."
-   }
-  },
-  {
-   "id": "n20261127c",
-   "d": "2026-11-25",
-   "s": "openai",
-   "imp": 2,
-   "t": "ChatGPT : Chat et Work partagent bientôt les mêmes limites d'usage",
-   "sum": "OpenAI commence à fusionner les modes Chat et Work de ChatGPT avec un seul compteur d'usage, d'abord chez quelques abonnés Pro. Le déploiement plus large est prévu en décembre.",
-   "c": "Comprendre : tes discussions et tes tâches Work puiseront dans la même réserve. Le modèle Instant reste illimité et ne compte pas. Selon OpenAI, la plupart des gens ne verront pas de différence, mais les plus gros utilisateurs atteindront leur limite plus tôt.",
-   "r": "Réfléchir : si ton équipe utilise beaucoup Work pour des tâches longues, le même abonnement pourrait en faire moins. Mieux vaut le savoir avant de compter dessus pour un travail urgent.",
-   "a": "Agir : en décembre, regarde ton compteur d'usage dans ChatGPT. Pour les questions simples, passe sur Instant afin de garder ta réserve pour le travail important.",
-   "url": "https://aiagentnews.io/stories/openai-merges-chatgpt-chat-and-work-warns-heavy-users-may-hit-limits-sooner",
-   "src": "AI Agent News (d'après TechCrunch)",
-   "en": {
-    "t": "ChatGPT: Chat and Work will soon share the same usage limits",
-    "sum": "OpenAI is starting to merge ChatGPT's Chat and Work modes under a single usage meter, first for a few Pro subscribers. A wider rollout is planned for December.",
-    "c": "Understand: your chats and your Work tasks will draw from the same allowance. The Instant model stays unlimited and does not count. According to OpenAI, most people won't notice, but the heaviest users will hit their limit sooner.",
-    "r": "Think: if your team uses Work a lot for long tasks, the same subscription could do less. Better to know before relying on it for urgent work.",
-    "a": "Act: in December, check your usage meter in ChatGPT. Use Instant for simple questions to save your allowance for important work."
-   },
-   "nl": {
-    "t": "ChatGPT: Chat en Work delen binnenkort dezelfde gebruikslimieten",
-    "sum": "OpenAI begint de modi Chat en Work van ChatGPT samen te voegen onder één gebruiksteller, eerst bij enkele Pro-abonnees. Een bredere uitrol is gepland voor december.",
-    "c": "Begrijpen: je gesprekken en je Work-taken putten uit hetzelfde tegoed. Het Instant-model blijft onbeperkt en telt niet mee. Volgens OpenAI merken de meeste mensen niets, maar zware gebruikers bereiken hun limiet sneller.",
-    "r": "Nadenken: gebruikt je team Work veel voor lange taken, dan kan hetzelfde abonnement minder opleveren. Weet dat voor je erop rekent voor dringend werk.",
-    "a": "Doen: kijk in december naar je gebruiksteller in ChatGPT. Gebruik Instant voor eenvoudige vragen, zo hou je je tegoed over voor belangrijk werk."
-   }
-  },
-  {
-   "id": "n20261127b",
-   "d": "2026-11-25",
-   "s": "microsoft",
-   "imp": 2,
-   "t": "Microsoft : des pirates d'État attaquent avec ARTEX, un outil IA ultra-rapide",
-   "sum": "Selon Microsoft, des groupes de pirates liés à la Chine et à la Corée du Nord utilisent ARTEX. Cet outil IA automatise plusieurs étapes d'une intrusion et peut obtenir un accès privilégié en quelques minutes.",
-   "c": "Comprendre : ARTEX n'invente pas de nouvelles techniques, il va juste beaucoup plus vite. Son code circule en ligne, donc d'autres pirates peuvent s'en servir. Microsoft conseille de surveiller les rafales de connexions anormales venant d'une seule source.",
-   "r": "Réfléchir : les grandes cibles ne sont pas les seules visées. Un fournisseur informatique piraté peut ouvrir la porte de ses clients PME, comme dans une attaque déjà signalée contre ConnectWise.",
-   "a": "Agir : demande à ton prestataire informatique s'il surveille les comportements suspects (et pas seulement les adresses connues), et vérifie qui a encore un accès à distance à tes machines.",
-   "url": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
-   "src": "The Record",
-   "en": {
-    "t": "Microsoft: state hackers attack with ARTEX, an ultra-fast AI tool",
-    "sum": "According to Microsoft, hacking groups linked to China and North Korea use ARTEX. This AI tool automates several steps of an intrusion and can gain privileged access within minutes.",
-    "c": "Understand: ARTEX does not invent new techniques, it just goes much faster. Its code circulates online, so other attackers can use it too. Microsoft advises watching for bursts of abnormal traffic from a single source.",
-    "r": "Think: big targets are not the only ones at risk. A hacked IT provider can open the door to its small business clients, as in a reported attack on ConnectWise.",
-    "a": "Act: ask your IT provider whether they monitor suspicious behaviour (not just known addresses), and check who still has remote access to your computers."
-   },
-   "nl": {
-    "t": "Microsoft: staatshackers vallen aan met ARTEX, een razendsnelle AI-tool",
-    "sum": "Volgens Microsoft gebruiken hackersgroepen die banden hebben met China en Noord-Korea ARTEX. Deze AI-tool automatiseert meerdere stappen van een inbraak en kan binnen enkele minuten beheerderstoegang krijgen.",
-    "c": "Begrijpen: ARTEX bedenkt geen nieuwe technieken, het werkt gewoon veel sneller. De code circuleert online, dus ook andere hackers kunnen het gebruiken. Microsoft raadt aan te letten op plotse pieken van abnormaal verkeer vanuit één bron.",
-    "r": "Nadenken: niet alleen grote doelwitten lopen risico. Een gehackte IT-leverancier kan de deur openen naar zijn kmo-klanten, zoals bij een gemelde aanval op ConnectWise.",
-    "a": "Doen: vraag je IT-partner of hij verdacht gedrag opvolgt (niet enkel gekende adressen), en controleer wie nog toegang op afstand heeft tot je computers."
    }
   }
  ]
