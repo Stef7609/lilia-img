@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
+  {
+   "id": "n20261226b",
+   "d": "2026-12-23",
+   "s": "microsoft",
+   "imp": 2,
+   "t": "Microsoft : une cyberattaque par agents IA a coûté environ 30 dollars",
+   "sum": "Microsoft a analysé des centaines de serveurs de pirates mal protégés. Selon Microsoft, une campagne contre 25 sites d'institutions financières a coûté environ 30 dollars d'IA en cinq jours.",
+   "c": "Comprendre : un agent « chef » pilote d'autres agents qui scannent, testent et volent. Ils se trompent parfois et inventent des résultats, mais ils travaillent vite et pour presque rien.",
+   "r": "Réfléchir : le prix d'une attaque chute, donc le nombre d'attaques grimpe. Un compte ou une appli avec trop de droits devient la cible idéale.",
+   "a": "Agir : vérifie qui a accès à quoi dans ton Microsoft 365 ou ton CRM. Retire les droits inutiles et coupe tout de suite un compte qui se comporte bizarrement.",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "src": "Microsoft Security Blog",
+   "en": {
+    "t": "Microsoft: an AI agent cyberattack cost about 30 dollars",
+    "sum": "Microsoft analysed hundreds of poorly protected attacker servers. According to Microsoft, a campaign against 25 financial institution sites cost about 30 dollars of AI over five days.",
+    "c": "Understand: a 'boss' agent steers other agents that scan, test and steal. They sometimes get it wrong and make up results, but they work fast and for almost nothing.",
+    "r": "Think: the price of an attack is falling, so the number of attacks is rising. An account or app with too many rights becomes the ideal target.",
+    "a": "Act: check who has access to what in your Microsoft 365 or CRM. Remove unneeded rights and immediately disable any account that behaves strangely."
+   },
+   "nl": {
+    "t": "Microsoft: een cyberaanval met AI-agents kostte ongeveer 30 dollar",
+    "sum": "Microsoft analyseerde honderden slecht beveiligde servers van hackers. Volgens Microsoft kostte een campagne tegen 25 sites van financiële instellingen ongeveer 30 dollar aan AI over vijf dagen.",
+    "c": "Begrijpen: een 'baas'-agent stuurt andere agents aan die scannen, testen en stelen. Ze vergissen zich soms en verzinnen resultaten, maar ze werken snel en bijna gratis.",
+    "r": "Nadenken: de prijs van een aanval daalt, dus het aantal aanvallen stijgt. Een account of app met te veel rechten wordt het ideale doelwit.",
+    "a": "Doen: controleer wie toegang heeft tot wat in je Microsoft 365 of CRM. Haal onnodige rechten weg en schakel een account dat vreemd doet meteen uit."
+   }
+  },
+  {
+   "id": "n20261226a",
+   "d": "2026-12-23",
+   "s": "business",
+   "imp": 3,
+   "t": "Cloudflare : les appels à l'aide après une cyberattaque ont bondi de 3 000 %",
+   "sum": "Selon Cloudflare, les demandes d'aide à son équipe d'urgence ont augmenté de 3 000 % depuis le 1er décembre, à cause de pirates qui utilisent des agents IA. Cloudflare ne donne pas le nombre réel d'appels.",
+   "c": "Comprendre : les agents IA cherchent seuls les portes oubliées, comme un site de test, un vieux sous-domaine ou une clé API trop large. Dans un cas, une simple clé en lecture seule a suffi pour aspirer des données pendant des heures.",
+   "r": "Réfléchir : une PME n'est pas trop petite pour être visée. L'attaque coûte presque rien et vise tout ce qui traîne en ligne.",
+   "a": "Agir : fais la liste de tes sites, sous-domaines et clés API. Ferme ce qui ne sert plus, limite les droits des clés et change les mots de passe des outils inutilisés.",
+   "url": "https://cryptobriefing.com/cloudflare-cyberattack-calls-jump-ai-hacking/",
+   "src": "Crypto Briefing (d'après Cloudflare et TechCrunch)",
+   "en": {
+    "t": "Cloudflare: calls for help after cyberattacks jumped 3,000%",
+    "sum": "According to Cloudflare, requests to its emergency response team rose 3,000% since December 1, driven by attackers using AI agents. Cloudflare does not give the actual number of calls.",
+    "c": "Understand: AI agents find forgotten doors on their own, like a test site, an old subdomain or an API key with too many rights. In one case, a simple read-only key was enough to pull data for hours.",
+    "r": "Think: an SME is not too small to be a target. The attack costs almost nothing and hits anything left online.",
+    "a": "Act: list your websites, subdomains and API keys. Shut down what you no longer use, limit key permissions and change passwords on unused tools."
+   },
+   "nl": {
+    "t": "Cloudflare: hulpvragen na cyberaanvallen stegen met 3.000%",
+    "sum": "Volgens Cloudflare stegen de oproepen naar zijn noodteam met 3.000% sinds 1 december, door hackers die AI-agents gebruiken. Cloudflare geeft het echte aantal oproepen niet.",
+    "c": "Begrijpen: AI-agents vinden zelf vergeten deuren, zoals een testsite, een oud subdomein of een API-sleutel met te veel rechten. In één geval volstond een sleutel met alleen leesrechten om urenlang gegevens weg te halen.",
+    "r": "Nadenken: een kmo is niet te klein om doelwit te zijn. De aanval kost bijna niets en treft alles wat online blijft rondslingeren.",
+    "a": "Doen: maak een lijst van je websites, subdomeinen en API-sleutels. Sluit wat je niet meer gebruikt, beperk de rechten van sleutels en wijzig de wachtwoorden van ongebruikte tools."
+   }
+  },
   {
    "id": "n20261225b",
    "d": "2026-12-23",
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: met deze kleine apps, met ingebouwde Copilot, zocht je vanuit de taakbalk een collega, een bestand of een afspraak. Microsoft zegt dat verwijderen geen gegevens wist: alles blijft in Outlook, Teams en OneDrive.",
     "r": "Nadenken: gebruiken je medewerkers ze, dan zien ze binnenkort een app die niet meer reageert. Het is ook een kans om geheugen vrij te maken op krappe pc's.",
     "a": "Actie: verwijder People, Files en Calendar (Microsoft 365) van je pc's vóór 16 december en laat je team Outlook en Teams gebruiken."
-   }
-  },
-  {
-   "id": "n20261128b",
-   "d": "2026-11-26",
-   "s": "openai",
-   "imp": 2,
-   "t": "ChatGPT : avec GPT-6.2, tes limites d'usage arrivent plus vite",
-   "sum": "Selon un ingénieur d'OpenAI, un bug de facturation donnait trop de crédit sur GPT-6.2 Astra et Sol. Corrigé, il fait atteindre les limites environ 40 % plus vite sur Astra et 25 % plus vite sur Sol.",
-   "c": "Comprendre : tu paies le même abonnement, mais tu peux faire moins de demandes qu'au lancement. En compensation, les abonnés Go, Plus, Pro et Business reçoivent une remise à zéro supplémentaire, et Business a le mode Fast gratuit jusqu'à fin 2026.",
-   "r": "Réfléchir : les quotas des outils IA bougent souvent, sans prévenir. Si ton équipe compte sur ChatGPT pour des tâches lourdes, un blocage en pleine journée peut te coûter du temps.",
-   "a": "Agir : garde le modèle Astra pour les tâches difficiles et utilise Sol pour le reste, afin de ménager ton quota.",
-   "url": "https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/",
-   "src": "The Decoder",
-   "en": {
-    "t": "ChatGPT: with GPT-6.2, you hit usage limits sooner",
-    "sum": "According to an OpenAI engineer, a billing bug gave too much credit on GPT-6.2 Astra and Sol. Now fixed, users hit limits about 40% faster on Astra and 25% faster on Sol.",
-    "c": "Understand: you pay the same subscription but can send fewer requests than at launch. To compensate, Go, Plus, Pro and Business subscribers get one extra reset, and Business gets free Fast mode until the end of 2026.",
-    "r": "Think: AI tool quotas change often, without warning. If your team relies on ChatGPT for heavy tasks, getting blocked mid-day can cost you time.",
-    "a": "Act: keep the Astra model for hard tasks and use Sol for the rest to save your quota."
-   },
-   "nl": {
-    "t": "ChatGPT: met GPT-6.2 bereik je je gebruikslimiet sneller",
-    "sum": "Volgens een ingenieur van OpenAI gaf een factureringsfout te veel tegoed op GPT-6.2 Astra en Sol. Na de correctie bereik je de limiet zo'n 40% sneller op Astra en 25% sneller op Sol.",
-    "c": "Begrijpen: je betaalt hetzelfde abonnement, maar je kunt minder vragen stellen dan bij de lancering. Als compensatie krijgen Go-, Plus-, Pro- en Business-abonnees een extra reset, en Business krijgt de Fast-modus gratis tot eind 2026.",
-    "r": "Nadenken: de quota van AI-tools veranderen vaak en zonder waarschuwing. Als je team voor zware taken op ChatGPT rekent, kost een blokkering midden op de dag je tijd.",
-    "a": "Actie: gebruik Astra voor moeilijke taken en Sol voor de rest, zo spaar je je quotum."
-   }
-  },
-  {
-   "id": "n20261127a",
-   "d": "2026-11-26",
-   "s": "business",
-   "imp": 3,
-   "t": "Suisse : des agents IA ont servi dans cinq cyberattaques, quatre ont réussi",
-   "sum": "Selon l'Office fédéral suisse de la cybersécurité (OFCS), cinq attaques récentes contre des entreprises et des services essentiels ont utilisé des agents IA. Quatre ont réussi à pénétrer les systèmes.",
-   "c": "Comprendre : un agent IA enchaîne seul les étapes d'une attaque, très vite. Parmi les cibles, il y avait des fournisseurs d'électricité, d'eau et de télécoms. L'office n'a pas dit qui est derrière.",
-   "r": "Réfléchir : la Suisse est tout près de nous. Ces attaques vont plus vite qu'un humain, donc une faille non corrigée peut être exploitée en quelques minutes, même dans une petite structure.",
-   "a": "Agir : fais les mises à jour en attente cette semaine, active la double authentification partout et prévois un test de sécurité régulier, comme le conseille l'office suisse.",
-   "url": "https://kfgo.com/2026/11/26/ai-agents-used-in-five-cyber-attacks-in-switzerland-government-says/",
-   "src": "Reuters (via KFGO)",
-   "en": {
-    "t": "Switzerland: AI agents were used in five cyberattacks, four succeeded",
-    "sum": "According to the Swiss Federal Office for Cybersecurity (BACS), five recent attacks on companies and essential services used AI agents. Four managed to break into systems.",
-    "c": "Understand: an AI agent chains the steps of an attack on its own, very fast. Targets included electricity, water and telecom providers. The office did not say who is behind it.",
-    "r": "Think: Switzerland is close to us. These attacks move faster than a human, so an unpatched flaw can be exploited within minutes, even in a small business.",
-    "a": "Act: install pending updates this week, turn on two-factor authentication everywhere and plan a regular security test, as the Swiss office advises."
-   },
-   "nl": {
-    "t": "Zwitserland: AI-agents gebruikt bij vijf cyberaanvallen, vier geslaagd",
-    "sum": "Volgens het Zwitserse federale bureau voor cyberveiligheid (BACS) gebruikten vijf recente aanvallen op bedrijven en essentiële diensten AI-agents. Vier ervan drongen de systemen binnen.",
-    "c": "Begrijpen: een AI-agent voert zelf de stappen van een aanval uit, en dat razendsnel. Onder de doelwitten waren leveranciers van elektriciteit, water en telecom. Wie erachter zit, is niet bekend.",
-    "r": "Nadenken: Zwitserland ligt dichtbij. Deze aanvallen gaan sneller dan een mens, dus een niet-gepatcht lek kan binnen enkele minuten misbruikt worden, ook bij een kleine kmo.",
-    "a": "Doen: installeer deze week de openstaande updates, zet overal tweestapsverificatie aan en plan een regelmatige beveiligingstest, zoals het Zwitserse bureau aanraadt."
    }
   }
  ]
