@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "id": "n20261227b",
+   "d": "2026-12-24",
+   "s": "openai",
+   "imp": 2,
+   "t": "ChatGPT crée maintenant des bruitages, des musiques et des voix",
+   "sum": "OpenAI ajoute la création de sons à tous les abonnements payants de ChatGPT, dès l'offre Go, en mode Work sur le web et l'appli de bureau. ChatGPT peut faire des bruitages, des ambiances, des musiques sans paroles et des voix de synthèse.",
+   "c": "Comprendre : tu décris le son voulu et ChatGPT le fabrique, et peut même le caler sur une vidéo. Pas de chansons avec paroles, pas d'imitation d'artiste, pas de copie de voix.",
+   "r": "Réfléchir : une PME peut habiller ses petites vidéos (réseaux sociaux, présentation) sans banque de sons payante. Vérifie quand même les règles d'usage commercial avant de publier.",
+   "a": "Agir : si tu as un abonnement payant, essaie de créer une courte musique de fond pour ta prochaine vidéo, et lis la page d'aide d'OpenAI sur les droits d'usage.",
+   "url": "https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users/",
+   "src": "Neowin",
+   "en": {
+    "t": "ChatGPT now makes sound effects, music and voices",
+    "sum": "OpenAI is adding sound generation to all paid ChatGPT plans, from Go up, in Work mode on web and desktop. ChatGPT can make sound effects, ambience, instrumental music and synthetic voices.",
+    "c": "Understand: you describe the sound and ChatGPT makes it, and can even time it to a video. No songs with lyrics, no artist imitation, no voice cloning.",
+    "r": "Think: an SME can add sound to its short videos (social media, presentations) without a paid sound library. Still check the commercial use rules before publishing.",
+    "a": "Act: if you have a paid plan, try making a short background track for your next video, and read OpenAI's help page on usage rights."
+   },
+   "nl": {
+    "t": "ChatGPT maakt nu geluidseffecten, muziek en stemmen",
+    "sum": "OpenAI voegt geluidscreatie toe aan alle betaalde ChatGPT-abonnementen, vanaf Go, in de Work-modus op web en desktop. ChatGPT kan geluidseffecten, sfeergeluid, instrumentale muziek en synthetische stemmen maken.",
+    "c": "Begrijpen: je beschrijft het geluid en ChatGPT maakt het, zelfs afgestemd op een video. Geen liedjes met tekst, geen imitatie van artiesten, geen stemklonen.",
+    "r": "Nadenken: een kmo kan zijn korte video's (sociale media, presentaties) van geluid voorzien zonder betaalde geluidsbank. Controleer wel de regels voor commercieel gebruik voor je iets publiceert.",
+    "a": "Doen: heb je een betaald abonnement, maak dan een korte achtergrondmuziek voor je volgende video en lees de hulppagina van OpenAI over gebruiksrechten."
+   }
+  },
+  {
+   "id": "n20261227a",
+   "d": "2026-12-24",
+   "s": "business",
+   "imp": 3,
+   "t": "PaperCut : des attaques créées par IA visent les serveurs d'impression",
+   "sum": "Selon PaperCut, des pirates utilisent des attaques fabriquées par IA contre les serveurs PaperCut NG et MF accessibles depuis internet. Le correctif (versions 26.0.8 et 25.0.15) sort dans la nuit du 28 au 29 décembre.",
+   "c": "Comprendre : une faille inconnue est déjà exploitée et il n'existe pas encore de correctif. Les versions 24 et plus anciennes ne seront pas corrigées : il faut d'abord passer en version 26.",
+   "r": "Réfléchir : beaucoup de PME gèrent leurs imprimantes avec PaperCut sans le savoir. Un serveur d'impression piraté peut ouvrir la porte à tout le réseau de l'entreprise.",
+   "a": "Agir : demande à ton informaticien si tu utilises PaperCut NG ou MF. Si oui, coupe son accès depuis internet (VPN pour le télétravail), puis installe la mise à jour dès sa sortie.",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "src": "BleepingComputer",
+   "en": {
+    "t": "PaperCut: AI-built attacks target print servers",
+    "sum": "According to PaperCut, attackers are using AI-built attacks against internet-facing PaperCut NG and MF servers. The fix (versions 26.0.8 and 25.0.15) ships on the night of 28 to 29 December.",
+    "c": "Understand: an unknown flaw is already being exploited and no patch exists yet. Version 24 and older will not be fixed: you must first move to version 26.",
+    "r": "Think: many SMEs manage their printers with PaperCut without knowing it. A hacked print server can open the door to the whole company network.",
+    "a": "Act: ask your IT person whether you use PaperCut NG or MF. If so, cut its internet access (use a VPN for remote work), then install the update as soon as it is out."
+   },
+   "nl": {
+    "t": "PaperCut: door AI gemaakte aanvallen viseren printservers",
+    "sum": "Volgens PaperCut gebruiken hackers door AI gemaakte aanvallen tegen PaperCut NG- en MF-servers die via internet bereikbaar zijn. De oplossing (versies 26.0.8 en 25.0.15) komt in de nacht van 28 op 29 december.",
+    "c": "Begrijpen: een onbekend lek wordt al misbruikt en er is nog geen patch. Versie 24 en ouder krijgt geen oplossing: je moet eerst naar versie 26.",
+    "r": "Nadenken: veel kmo's beheren hun printers met PaperCut zonder het te weten. Een gehackte printserver kan de deur openen naar het hele bedrijfsnetwerk.",
+    "a": "Doen: vraag je IT-partner of je PaperCut NG of MF gebruikt. Zo ja, sluit de toegang via internet af (gebruik een VPN voor telewerk) en installeer de update zodra ze er is."
+   }
+  },
   {
    "id": "n20261226b",
    "d": "2026-12-23",
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: de aanvallers kraakten geen wachtwoord, ze gebruikten toegangstokens die al open stonden. Volgens de pers verving SAP zijn ondertekeningssleutels en beperkte het de toegang tot GitHub. Een rol van AI is niet bevestigd.",
     "r": "Nadenken: zelfs een softwarereus trapt in gestolen toegang. Ook in jouw kmo zijn open tokens en koppelingen (AI-tools, Google, Microsoft, GitHub) een toegangspoort.",
     "a": "Actie: kijk welke apps en AI-tools gekoppeld zijn aan je Google- of Microsoft-account en verwijder wat je niet meer gebruikt."
-   }
-  },
-  {
-   "id": "n20261129b",
-   "d": "2026-11-26",
-   "s": "openai",
-   "imp": 1,
-   "t": "Allemagne : OpenAI attaqué en justice pour la résiliation et les prix de ChatGPT",
-   "sum": "La Verbraucherzentrale Brandenburg, une association de consommateurs allemande, a porté plainte contre OpenAI le 23 novembre. Elle vise le bouton de résiliation de ChatGPT et une clause qui permet à OpenAI de changer ses prix quand il le veut.",
-   "c": "Comprendre : selon l'association, résilier ChatGPT est plus compliqué que s'abonner, et la clause de prix est trop vague. Elle avait mis OpenAI en demeure en juillet, sans réponse. OpenAI n'a pas commenté publiquement.",
-   "r": "Réfléchir : la plainte protège d'abord les particuliers, mais le fond te concerne aussi : un abonnement IA peut augmenter sans grand préavis. Mieux vaut savoir où et comment résilier.",
-   "a": "Agir : note pour chaque abonnement IA de ton entreprise où il a été pris (site, App Store, Google Play) et qui peut le résilier.",
-   "url": "https://www.computerbase.de/news/wirtschaft/verbraucherzentrale-klagt-chatgpt-abo-schnell-abgeschlossen-aber-schwer-gekuendigt.100530/",
-   "src": "ComputerBase",
-   "en": {
-    "t": "Germany: OpenAI sued over ChatGPT cancellation and pricing",
-    "sum": "The Verbraucherzentrale Brandenburg, a German consumer group, sued OpenAI on 23 November. It targets the ChatGPT cancellation button and a clause that lets OpenAI change its prices whenever it wants.",
-    "c": "Understand: according to the group, cancelling ChatGPT is harder than subscribing, and the pricing clause is too vague. It sent OpenAI a formal warning in July, with no answer. OpenAI has not commented publicly.",
-    "r": "Think: the lawsuit mainly protects consumers, but the point matters to you too: an AI subscription can go up without much notice. Better know where and how to cancel.",
-    "a": "Act: for each AI subscription in your business, write down where it was bought (website, App Store, Google Play) and who can cancel it."
-   },
-   "nl": {
-    "t": "Duitsland: OpenAI voor de rechter om opzegging en prijzen van ChatGPT",
-    "sum": "De Verbraucherzentrale Brandenburg, een Duitse consumentenorganisatie, daagde OpenAI op 23 november voor de rechter. Ze viseert de opzegknop van ChatGPT en een clausule waarmee OpenAI zijn prijzen kan wijzigen wanneer het wil.",
-    "c": "Begrijpen: volgens de organisatie is ChatGPT opzeggen moeilijker dan je abonneren, en is de prijsclausule te vaag. Ze stuurde OpenAI in juli een ingebrekestelling, zonder antwoord. OpenAI reageerde niet publiek.",
-    "r": "Nadenken: de klacht beschermt vooral particulieren, maar ook voor jouw kmo telt het: een AI-abonnement kan zonder veel waarschuwing duurder worden. Weet dus waar en hoe je opzegt.",
-    "a": "Actie: noteer voor elk AI-abonnement van je kmo waar het afgesloten is (website, App Store, Google Play) en wie het kan opzeggen."
-   }
-  },
-  {
-   "id": "n20261129a",
-   "d": "2026-11-26",
-   "s": "microsoft",
-   "imp": 2,
-   "t": "Microsoft 365 : les apps People, Files et Calendar s'arrêtent le 16 décembre",
-   "sum": "Microsoft retire les trois apps « Companion » installées d'office sur les PC Windows 11 avec Microsoft 365 Business ou Enterprise. Elles ne marcheront plus à partir du 16 décembre 2026. Selon Windows Latest, Microsoft reconnaît qu'elles consommaient beaucoup de mémoire.",
-   "c": "Comprendre : ces petites apps, avec Copilot intégré, servaient à chercher un collègue, un fichier ou un rendez-vous depuis la barre des tâches. Microsoft dit que les supprimer n'efface aucune donnée : tout reste dans Outlook, Teams et OneDrive.",
-   "r": "Réfléchir : si tes employés les utilisent, ils verront une app qui ne répond plus. C'est aussi l'occasion de libérer de la mémoire sur des PC un peu justes.",
-   "a": "Agir : désinstalle People, Files et Calendar (Microsoft 365) de tes PC avant le 16 décembre, et dis à ton équipe d'utiliser Outlook et Teams à la place.",
-   "url": "https://windowslatest.com/2026/11/26/a-lot-of-memory-and-issues-microsoft-reveals-why-its-force-installed-copilot-filled-microsoft-365-apps-are-being-removed-from-windows-11-saying-they-came-at-a-very-high-cost",
-   "src": "Windows Latest",
-   "en": {
-    "t": "Microsoft 365: the People, Files and Calendar apps stop on 16 December",
-    "sum": "Microsoft is retiring the three \"Companion\" apps installed by default on Windows 11 PCs with Microsoft 365 Business or Enterprise. They will stop working on 16 December 2026. According to Windows Latest, Microsoft admits they used a lot of memory.",
-    "c": "Understand: these small apps, with Copilot built in, let you find a colleague, a file or a meeting from the taskbar. Microsoft says removing them deletes no data: everything stays in Outlook, Teams and OneDrive.",
-    "r": "Think: if your staff use them, they will see an app that no longer responds. It is also a chance to free up memory on PCs that are a bit tight.",
-    "a": "Act: uninstall People, Files and Calendar (Microsoft 365) from your PCs before 16 December, and tell your team to use Outlook and Teams instead."
-   },
-   "nl": {
-    "t": "Microsoft 365: de apps People, Files en Calendar stoppen op 16 december",
-    "sum": "Microsoft schrapt de drie \"Companion\"-apps die standaard op Windows 11-pc's met Microsoft 365 Business of Enterprise stonden. Vanaf 16 december 2026 werken ze niet meer. Volgens Windows Latest geeft Microsoft toe dat ze veel geheugen gebruikten.",
-    "c": "Begrijpen: met deze kleine apps, met ingebouwde Copilot, zocht je vanuit de taakbalk een collega, een bestand of een afspraak. Microsoft zegt dat verwijderen geen gegevens wist: alles blijft in Outlook, Teams en OneDrive.",
-    "r": "Nadenken: gebruiken je medewerkers ze, dan zien ze binnenkort een app die niet meer reageert. Het is ook een kans om geheugen vrij te maken op krappe pc's.",
-    "a": "Actie: verwijder People, Files en Calendar (Microsoft 365) van je pc's vóór 16 december en laat je team Outlook en Teams gebruiken."
    }
   }
  ]
