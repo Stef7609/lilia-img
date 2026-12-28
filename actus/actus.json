@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "id": "n20261228b",
+   "d": "2026-12-27",
+   "s": "anthropic",
+   "imp": 2,
+   "t": "Panne de Claude Code et Cowork : des fichiers récents peuvent être abîmés",
+   "sum": "Le 27 décembre, Claude Code et Claude Cowork ont connu une panne liée à un fournisseur cloud, selon la page d'état d'Anthropic. Claude.ai et l'API fonctionnaient normalement.",
+   "c": "Comprendre : selon Anthropic, la plupart des sessions sont revenues, mais certains fichiers récents dans les sessions cloud peuvent manquer ou être endommagés.",
+   "r": "Réfléchir : un outil IA dans le cloud peut tomber en panne et perdre ton travail en cours. Il ne doit pas être le seul endroit où tes fichiers existent.",
+   "a": "Agir : si tu as travaillé dans une session cloud le 27 décembre, vérifie tes fichiers récents. Garde toujours une copie de tes documents importants ailleurs.",
+   "url": "https://www.pcguide.com/news/is-claude-down-anthropic-confirms-problems-with-claude-code/",
+   "src": "PC Guide",
+   "en": {
+    "t": "Claude Code and Cowork outage: some recent files may be damaged",
+    "sum": "On 27 December, Claude Code and Claude Cowork went down because of a cloud provider issue, according to Anthropic's status page. Claude.ai and the API worked normally.",
+    "c": "Understand: according to Anthropic, most sessions are back, but some recent files in cloud sessions may be missing or damaged.",
+    "r": "Think: a cloud AI tool can go down and lose your work in progress. It should not be the only place your files live.",
+    "a": "Act: if you worked in a cloud session on 27 December, check your recent files. Always keep a copy of important documents somewhere else."
+   },
+   "nl": {
+    "t": "Storing bij Claude Code en Cowork: sommige recente bestanden kunnen beschadigd zijn",
+    "sum": "Op 27 december lagen Claude Code en Claude Cowork plat door een probleem bij een cloudleverancier, volgens de statuspagina van Anthropic. Claude.ai en de API werkten normaal.",
+    "c": "Begrijpen: volgens Anthropic werken de meeste sessies weer, maar sommige recente bestanden in cloudsessies kunnen ontbreken of beschadigd zijn.",
+    "r": "Nadenken: een AI-tool in de cloud kan uitvallen en je lopende werk kwijtraken. Het mag niet de enige plek zijn waar je bestanden staan.",
+    "a": "Doen: werkte je op 27 december in een cloudsessie? Controleer je recente bestanden. Bewaar altijd een kopie van belangrijke documenten elders."
+   }
+  },
+  {
+   "id": "n20261228a",
+   "d": "2026-12-26",
+   "s": "business",
+   "imp": 3,
+   "t": "Des pirates nord-coréens utilisent ChatGPT, Gemini et Claude pour leurs arnaques",
+   "sum": "Selon le Wall Street Journal, repris par TechCrunch, des pirates nord-coréens se sont servis de chatbots américains pendant un an. Leur opération, « FaceStealer » pour le FBI, aurait volé plus de 400 millions de dollars en cryptomonnaies.",
+   "c": "Comprendre : les pirates piratent le compte d'un contact connu et t'invitent à un faux appel vidéo. Le son ne marche pas, on te demande d'installer un « correctif » : c'est un logiciel espion. L'IA les aide à chaque étape. OpenAI et Anthropic disent avoir fermé leurs comptes.",
+   "r": "Réfléchir : l'arnaque ne vise pas que la crypto. Elle passe par un contact en qui tu as confiance, donc tes équipes peuvent tomber dedans.",
+   "a": "Agir : rappelle à ton équipe une règle simple : on n'installe jamais un programme demandé pendant un appel. En cas de doute, appelle la personne sur son numéro habituel.",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "src": "TechCrunch (d'après le Wall Street Journal)",
+   "en": {
+    "t": "North Korean hackers use ChatGPT, Gemini and Claude for their scams",
+    "sum": "According to the Wall Street Journal, reported by TechCrunch, North Korean hackers used US chatbots for a year. Their operation, called FaceStealer by the FBI, reportedly stole over $400 million in crypto.",
+    "c": "Understand: the hackers take over a known contact's account and invite you to a fake video call. The sound fails and you are asked to install a fix: it is spyware. AI helps them at every step. OpenAI and Anthropic say they closed the accounts.",
+    "r": "Think: this scam is not only about crypto. It comes through a contact you trust, so your staff can fall for it.",
+    "a": "Act: remind your team of one simple rule: never install software someone asks for during a call. If in doubt, call the person on their usual number."
+   },
+   "nl": {
+    "t": "Noord-Koreaanse hackers gebruiken ChatGPT, Gemini en Claude voor oplichting",
+    "sum": "Volgens de Wall Street Journal, overgenomen door TechCrunch, gebruikten Noord-Koreaanse hackers een jaar lang Amerikaanse chatbots. Hun operatie, door de FBI FaceStealer genoemd, zou meer dan 400 miljoen dollar aan crypto gestolen hebben.",
+    "c": "Begrijpen: de hackers kapen het account van een bekend contact en nodigen je uit voor een nep-videogesprek. Het geluid werkt niet en je moet een 'oplossing' installeren: dat is spyware. AI helpt hen bij elke stap. OpenAI en Anthropic zeggen dat ze de accounts hebben afgesloten.",
+    "r": "Nadenken: deze oplichting gaat niet alleen over crypto. Ze komt via een contact dat je vertrouwt, dus ook je medewerkers kunnen erin trappen.",
+    "a": "Doen: herinner je team aan één eenvoudige regel: installeer nooit software die iemand vraagt tijdens een gesprek. Bij twijfel bel je de persoon op zijn gewone nummer."
+   }
+  },
   {
    "id": "n20261227b",
    "d": "2026-12-24",
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: de AI leest je e-mails om je te helpen. Een valse mail kan haar verborgen opdrachten geven, zonder dat je ergens op klikt.",
     "r": "Nadenken: hoe meer bestanden Copilot kan lezen, hoe duurder een lek kan zijn. Het risico zit in te ruime toegangsrechten, niet alleen in bugs.",
     "a": "Actie: controleer welke SharePoint- en OneDrive-mappen Copilot kan lezen en haal de toegang weg tot gevoelige documenten die dat niet nodig hebben."
-   }
-  },
-  {
-   "id": "n20261205c",
-   "d": "2026-11-27",
-   "s": "microsoft",
-   "imp": 3,
-   "t": "Copilot : Claude s'active par défaut dans les entreprises européennes le 9 décembre",
-   "sum": "Selon Microsoft, les modèles Claude d'Anthropic seront activés le 9 décembre dans Microsoft 365 Copilot pour les entreprises de l'UE qui n'ont rien choisi. Les données de Claude seront traitées dans l'UE.",
-   "c": "Comprendre : si ton administrateur n'a jamais touché ce réglage, tes employés auront accès à Claude dans Copilot sans rien faire.",
-   "r": "Réfléchir : Anthropic devient un sous-traitant de tes données. Ça peut être utile, mais ton registre RGPD et tes règles internes doivent le refléter.",
-   "a": "Agir : avant le 9 décembre, va dans le centre d'administration Microsoft 365 > Copilot > Paramètres > fournisseurs d'IA > Anthropic, et choisis qui y a droit.",
-   "url": "https://www.notebookcheck.net/Microsoft-365-Copilot-turns-on-Claude-in-EU-and-UK-on-December-9.1449506.0.html",
-   "src": "Notebookcheck / Microsoft (MC1546438)",
-   "en": {
-    "t": "Copilot: Claude turns on by default for European businesses on December 9",
-    "sum": "According to Microsoft, Anthropic's Claude models will be switched on in Microsoft 365 Copilot on December 9 for EU businesses that made no choice. Claude data will be processed inside the EU.",
-    "c": "Understand: if your admin never touched this setting, your staff will get Claude in Copilot without doing anything.",
-    "r": "Think: Anthropic becomes a processor of your data. That can be useful, but your GDPR records and internal rules should reflect it.",
-    "a": "Act: before December 9, go to the Microsoft 365 admin center > Copilot > Settings > AI providers > Anthropic, and choose who gets access."
-   },
-   "nl": {
-    "t": "Copilot: Claude gaat op 9 december standaard aan bij Europese bedrijven",
-    "sum": "Volgens Microsoft worden de Claude-modellen van Anthropic op 9 december ingeschakeld in Microsoft 365 Copilot voor EU-bedrijven die niets gekozen hebben. De Claude-gegevens worden in de EU verwerkt.",
-    "c": "Begrijpen: heeft je beheerder deze instelling nooit aangeraakt? Dan krijgen je medewerkers Claude in Copilot zonder iets te doen.",
-    "r": "Nadenken: Anthropic wordt verwerker van je gegevens. Dat kan nuttig zijn, maar je GDPR-register en interne regels moeten dat weergeven.",
-    "a": "Actie: ga vóór 9 december naar het Microsoft 365-beheercentrum > Copilot > Instellingen > AI-providers > Anthropic en kies wie toegang krijgt."
-   }
-  },
-  {
-   "id": "n20261128a",
-   "d": "2026-11-27",
-   "s": "business",
-   "imp": 2,
-   "t": "SAP victime d'une cyberattaque : du code modifié sur GitHub",
-   "sum": "SAP confirme enquêter sur une cyberattaque. Selon Der Spiegel, des pirates ont volé des jetons de connexion d'employés pour copier et modifier du code sur GitHub. SAP dit n'avoir trouvé aucune trace d'accès aux données de ses clients.",
-   "c": "Comprendre : les pirates n'ont pas cassé un mot de passe, ils ont réutilisé des jetons d'accès déjà ouverts. Selon la presse, SAP a changé ses clés de signature et limité l'accès à GitHub. Le rôle de l'IA dans l'attaque n'est pas confirmé.",
-   "r": "Réfléchir : même un géant du logiciel se fait piéger par des accès volés. Chez toi, les jetons et connexions restées ouvertes (outils IA, Google, Microsoft, GitHub) sont une porte d'entrée aussi.",
-   "a": "Agir : fais le tri des applications et outils IA connectés à tes comptes Google ou Microsoft, et retire ceux que tu n'utilises plus.",
-   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-   "src": "SecurityWeek",
-   "en": {
-    "t": "SAP hit by a cyberattack: code altered on GitHub",
-    "sum": "SAP confirms it is investigating a cyberattack. According to Der Spiegel, hackers stole employee login tokens to copy and change code on GitHub. SAP says it found no sign of access to customer business data.",
-    "c": "Understand: the attackers did not crack a password, they reused access tokens that were already open. According to the press, SAP replaced its signing keys and restricted GitHub access. Any role of AI in the attack is not confirmed.",
-    "r": "Think: even a software giant gets caught by stolen access. In your business, tokens and connections left open (AI tools, Google, Microsoft, GitHub) are an entry point too.",
-    "a": "Act: review the apps and AI tools connected to your Google or Microsoft accounts, and remove the ones you no longer use."
-   },
-   "nl": {
-    "t": "SAP getroffen door cyberaanval: code aangepast op GitHub",
-    "sum": "SAP bevestigt dat het een cyberaanval onderzoekt. Volgens Der Spiegel stalen hackers inlogtokens van werknemers om code op GitHub te kopiëren en te wijzigen. SAP zegt geen sporen te vinden van toegang tot klantgegevens.",
-    "c": "Begrijpen: de aanvallers kraakten geen wachtwoord, ze gebruikten toegangstokens die al open stonden. Volgens de pers verving SAP zijn ondertekeningssleutels en beperkte het de toegang tot GitHub. Een rol van AI is niet bevestigd.",
-    "r": "Nadenken: zelfs een softwarereus trapt in gestolen toegang. Ook in jouw kmo zijn open tokens en koppelingen (AI-tools, Google, Microsoft, GitHub) een toegangspoort.",
-    "a": "Actie: kijk welke apps en AI-tools gekoppeld zijn aan je Google- of Microsoft-account en verwijder wat je niet meer gebruikt."
    }
   }
  ]
