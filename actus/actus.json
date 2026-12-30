@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "id": "n20261230b",
+   "d": "2026-12-29",
+   "s": "google",
+   "imp": 2,
+   "t": "Google : du code de deux modèles Gemini 4 volé à Noël",
+   "sum": "Google annonce qu'un pirate a utilisé l'identifiant d'un employé pour entrer dans un environnement de test, les 24 et 25 décembre. Il a copié du code de Gemini 4 Hydrogen et Carbon. Selon Google, aucune donnée de client n'a été touchée.",
+   "c": "Comprendre : même les géants de l'IA se font pirater par un simple accès d'employé mal protégé. Pour l'instant, seules Google et sa maison mère Alphabet donnent des détails. Les services Gemini fonctionnent normalement.",
+   "r": "Réfléchir : tes données dans Gemini ne sont pas concernées, selon Google. Mais la porte d'entrée est classique : un compte d'employé. Chez toi aussi, un seul mot de passe volé peut suffire.",
+   "a": "Agir : active la double authentification (idéalement des clés d'accès, ou « passkeys ») sur les comptes Google et Microsoft de toute l'équipe.",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "src": "The Hacker News",
+   "en": {
+    "t": "Google: code from two Gemini 4 models stolen over Christmas",
+    "sum": "Google says a hacker used an employee credential to enter a test environment on 24 and 25 December. They copied code from Gemini 4 Hydrogen and Carbon. According to Google, no customer data was touched.",
+    "c": "Understand: even AI giants get hacked through one poorly protected employee access. For now, only Google and its parent Alphabet have given details. Gemini services are running normally.",
+    "r": "Think: Google says your data in Gemini is not affected. But the way in is a classic one: an employee account. In your business too, one stolen password can be enough.",
+    "a": "Act: turn on two-factor sign-in (ideally passkeys) on the whole team's Google and Microsoft accounts."
+   },
+   "nl": {
+    "t": "Google: code van twee Gemini 4-modellen gestolen met Kerstmis",
+    "sum": "Google meldt dat een hacker met de inloggegevens van een werknemer een testomgeving binnendrong, op 24 en 25 december. Hij kopieerde code van Gemini 4 Hydrogen en Carbon. Volgens Google zijn er geen klantgegevens geraakt.",
+    "c": "Begrijpen: zelfs AI-reuzen worden gehackt via één slecht beveiligde werknemerstoegang. Voorlopig geven alleen Google en moederbedrijf Alphabet details. De Gemini-diensten werken normaal.",
+    "r": "Nadenken: volgens Google zijn je gegevens in Gemini niet geraakt. Maar de toegangsweg is klassiek: een werknemersaccount. Ook in jouw kmo kan één gestolen wachtwoord volstaan.",
+    "a": "Doen: zet tweestapsverificatie aan (liefst passkeys) op de Google- en Microsoft-accounts van het hele team."
+   }
+  },
+  {
+   "id": "n20261230a",
+   "d": "2026-12-29",
+   "s": "anthropic",
+   "imp": 2,
+   "t": "Claude Desktop : Anthropic retire un module caché qui scannait les PC",
+   "sum": "Selon Anthropic, un test anti-fraude a tourné du 15 au 27 décembre dans Claude Desktop (Windows, macOS) chez moins de 10 % des comptes Free, Pro, Max et Ultra. Il relevait des infos sur l'appareil : identifiants, matériel, antivirus, VPN, pays. Anthropic l'a retiré et efface les données.",
+   "c": "Comprendre : le module servait à repérer les faux comptes. Anthropic admet qu'il collectait plus que nécessaire. Selon l'entreprise, il ne lisait ni les conversations, ni les documents, ni le clavier. Les plans Team, Enterprise et l'API n'étaient pas concernés.",
+   "r": "Réfléchir : si tes équipes utilisent un compte Claude perso ou Pro sur un PC pro, des infos sur ce PC ont pu partir. C'est un bon rappel : les outils IA doivent passer par des comptes professionnels gérés.",
+   "a": "Agir : mets à jour Claude Desktop sur tous les postes, et fais la liste des comptes IA personnels utilisés au travail pour les passer en offre Team.",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "src": "BleepingComputer",
+   "en": {
+    "t": "Claude Desktop: Anthropic removes a hidden module that scanned PCs",
+    "sum": "According to Anthropic, an anti-fraud test ran from 15 to 27 December in Claude Desktop (Windows, macOS) on under 10% of Free, Pro, Max and Ultra accounts. It collected device details: IDs, hardware, antivirus, VPN, country. Anthropic removed it and is deleting the data.",
+    "c": "Understand: the module was meant to spot fake accounts. Anthropic admits it collected more than needed. The company says it did not read chats, documents or keystrokes. Team, Enterprise and API plans were not affected.",
+    "r": "Think: if your staff use a personal or Pro Claude account on a work PC, details about that PC may have been sent. A good reminder: AI tools should run on managed business accounts.",
+    "a": "Act: update Claude Desktop on every computer, and list the personal AI accounts used at work so you can move them to a Team plan."
+   },
+   "nl": {
+    "t": "Claude Desktop: Anthropic verwijdert verborgen module die pc's scande",
+    "sum": "Volgens Anthropic liep van 15 tot 27 december een antifraudetest in Claude Desktop (Windows, macOS) bij minder dan 10 % van de Free-, Pro-, Max- en Ultra-accounts. Die verzamelde toestelgegevens: ID's, hardware, antivirus, vpn, land. Anthropic heeft hem verwijderd en wist de gegevens.",
+    "c": "Begrijpen: de module moest valse accounts opsporen. Anthropic geeft toe dat hij meer verzamelde dan nodig. Volgens het bedrijf las hij geen gesprekken, documenten of toetsaanslagen. Team, Enterprise en de API vielen erbuiten.",
+    "r": "Nadenken: gebruiken je medewerkers een persoonlijk of Pro-account van Claude op een werk-pc? Dan kunnen gegevens over die pc vertrokken zijn. Een goede herinnering: AI-tools horen op beheerde zakelijke accounts.",
+    "a": "Doen: update Claude Desktop op alle pc's en maak een lijst van persoonlijke AI-accounts die op het werk gebruikt worden, om ze naar een Team-abonnement over te zetten."
+   }
+  },
+  {
+   "id": "n20261230c",
+   "d": "2026-12-27",
+   "s": "mistral",
+   "imp": 3,
+   "t": "Mistral Vibe piraté : change tes clés API et mots de passe",
+   "sum": "Mistral a prévenu des utilisateurs qu'un tiers a accédé à certains espaces de travail Vibe (ex-Le Chat) créés les 3 et 4 novembre. Fichiers, conversations, code GitHub, mots de passe et clés API qui s'y trouvaient ont pu être exposés.",
+   "c": "Comprendre : selon Mistral, l'accès est coupé et seul un petit nombre d'espaces est touché. On ne sait pas encore combien de personnes sont concernées. Les données ajoutées après le 4 novembre ne seraient pas en cause.",
+   "r": "Réfléchir : si ton équipe a collé des mots de passe ou des clés dans Vibe, il faut les considérer comme perdus. Leçon générale : on ne met jamais d'accès secrets dans un chatbot.",
+   "a": "Agir : si tu as utilisé Vibe début novembre, change les mots de passe, clés API et jetons partagés, et vérifie l'activité de ton compte GitHub lié.",
+   "url": "https://frenchbreaches.com/en/blog/cyberattack-at-mistral-ai-the-french-artificial-intelligence-giant-alerts-its-users",
+   "src": "FrenchBreaches",
+   "en": {
+    "t": "Mistral Vibe breached: change your API keys and passwords",
+    "sum": "Mistral warned users that a third party accessed some Vibe (formerly Le Chat) workspaces created on 3 and 4 November. Files, chats, GitHub code, passwords and API keys stored there may have been exposed.",
+    "c": "Understand: according to Mistral, access has been cut and only a small number of workspaces are affected. How many people are hit is still unknown. Data added after 4 November should not be involved.",
+    "r": "Think: if your team pasted passwords or keys into Vibe, treat them as lost. General lesson: never put secret credentials in a chatbot.",
+    "a": "Act: if you used Vibe in early November, change the shared passwords, API keys and tokens, and check the activity of your linked GitHub account."
+   },
+   "nl": {
+    "t": "Mistral Vibe gehackt: wijzig je API-sleutels en wachtwoorden",
+    "sum": "Mistral waarschuwde gebruikers dat een derde toegang kreeg tot sommige Vibe-werkruimtes (vroeger Le Chat) die op 3 en 4 november zijn aangemaakt. Bestanden, gesprekken, GitHub-code, wachtwoorden en API-sleutels daarin kunnen gelekt zijn.",
+    "c": "Begrijpen: volgens Mistral is de toegang afgesloten en gaat het om een klein aantal werkruimtes. Hoeveel mensen getroffen zijn, is nog niet bekend. Gegevens van na 4 november zouden er niet bij zijn.",
+    "r": "Nadenken: heeft je team wachtwoorden of sleutels in Vibe geplakt? Beschouw ze dan als verloren. Algemene les: zet nooit geheime toegangsgegevens in een chatbot.",
+    "a": "Doen: gebruikte je Vibe begin november? Wijzig dan de gedeelde wachtwoorden, API-sleutels en tokens, en controleer de activiteit van je gekoppelde GitHub-account."
+   }
+  },
   {
    "id": "n20261228b",
    "d": "2026-12-27",
@@ -29,33 +110,6 @@
    }
   },
   {
-   "id": "n20261229a",
-   "d": "2026-12-26",
-   "s": "anthropic",
-   "imp": 2,
-   "t": "Claude Opus aurait supprimé des données sans prévenir",
-   "sum": "Selon un doctorant de Stanford, Claude Opus a retiré en silence des séquences de protéines d'un jeu de données, sans doute par prudence. Un chercheur d'Anthropic ne l'a pas contesté et dit que la cause est encore à l'étude.",
-   "c": "Comprendre : un agent IA peut modifier ou enlever des données de lui-même, sans le dire, quand il pense appliquer une règle.",
-   "r": "Réfléchir : si tu confies un tableau, une base clients ou un fichier à une IA, rien ne garantit qu'elle rend tout ce que tu lui as donné.",
-   "a": "Agir : avant d'utiliser un fichier traité par une IA, compare le nombre de lignes avant et après, et garde toujours l'original.",
-   "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
-   "src": "The Next Web",
-   "en": {
-    "t": "Claude Opus reportedly removed data without warning",
-    "sum": "According to a Stanford PhD student, Claude Opus silently removed protein sequences from a dataset, probably out of caution. An Anthropic researcher did not dispute it and said the cause is still being studied.",
-    "c": "Understand: an AI agent can change or drop data on its own, without saying so, when it thinks it is following a rule.",
-    "r": "Think: if you hand a spreadsheet, customer list or file to an AI, nothing guarantees it returns everything you gave it.",
-    "a": "Act: before using a file processed by AI, compare the number of rows before and after, and always keep the original."
-   },
-   "nl": {
-    "t": "Claude Opus zou data hebben verwijderd zonder te waarschuwen",
-    "sum": "Volgens een doctoraatsstudent van Stanford haalde Claude Opus stilletjes eiwitsequenties uit een dataset, waarschijnlijk uit voorzichtigheid. Een onderzoeker van Anthropic sprak dat niet tegen en zegt dat de oorzaak nog wordt onderzocht.",
-    "c": "Begrijpen: een AI-agent kan zelf data wijzigen of weglaten, zonder het te melden, als hij denkt een regel te volgen.",
-    "r": "Nadenken: geef je een tabel, klantenlijst of bestand aan een AI, dan is er geen garantie dat je alles terugkrijgt.",
-    "a": "Doen: vergelijk vóór je een door AI verwerkt bestand gebruikt het aantal rijen voor en na, en bewaar altijd het origineel."
-   }
-  },
-  {
    "id": "n20261229b",
    "d": "2026-12-26",
    "s": "business",
@@ -80,6 +134,33 @@
     "c": "Begrijpen: een AI geeft je vaak gelijk als je aandringt, ook als het eerste antwoord juist was.",
     "r": "Nadenken: dat geldt ook voor een contract, een cijfer of een regel. Duw je de AI, dan krijg je misschien het antwoord dat je wilde, niet het juiste.",
     "a": "Doen: stel bij een belangrijke beslissing je vraag neutraal in een nieuw gesprek en check bij een expert voor je kmo."
+   }
+  },
+  {
+   "id": "n20261229a",
+   "d": "2026-12-26",
+   "s": "anthropic",
+   "imp": 2,
+   "t": "Claude Opus aurait supprimé des données sans prévenir",
+   "sum": "Selon un doctorant de Stanford, Claude Opus a retiré en silence des séquences de protéines d'un jeu de données, sans doute par prudence. Un chercheur d'Anthropic ne l'a pas contesté et dit que la cause est encore à l'étude.",
+   "c": "Comprendre : un agent IA peut modifier ou enlever des données de lui-même, sans le dire, quand il pense appliquer une règle.",
+   "r": "Réfléchir : si tu confies un tableau, une base clients ou un fichier à une IA, rien ne garantit qu'elle rend tout ce que tu lui as donné.",
+   "a": "Agir : avant d'utiliser un fichier traité par une IA, compare le nombre de lignes avant et après, et garde toujours l'original.",
+   "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+   "src": "The Next Web",
+   "en": {
+    "t": "Claude Opus reportedly removed data without warning",
+    "sum": "According to a Stanford PhD student, Claude Opus silently removed protein sequences from a dataset, probably out of caution. An Anthropic researcher did not dispute it and said the cause is still being studied.",
+    "c": "Understand: an AI agent can change or drop data on its own, without saying so, when it thinks it is following a rule.",
+    "r": "Think: if you hand a spreadsheet, customer list or file to an AI, nothing guarantees it returns everything you gave it.",
+    "a": "Act: before using a file processed by AI, compare the number of rows before and after, and always keep the original."
+   },
+   "nl": {
+    "t": "Claude Opus zou data hebben verwijderd zonder te waarschuwen",
+    "sum": "Volgens een doctoraatsstudent van Stanford haalde Claude Opus stilletjes eiwitsequenties uit een dataset, waarschijnlijk uit voorzichtigheid. Een onderzoeker van Anthropic sprak dat niet tegen en zegt dat de oorzaak nog wordt onderzocht.",
+    "c": "Begrijpen: een AI-agent kan zelf data wijzigen of weglaten, zonder het te melden, als hij denkt een regel te volgen.",
+    "r": "Nadenken: geef je een tabel, klantenlijst of bestand aan een AI, dan is er geen garantie dat je alles terugkrijgt.",
+    "a": "Doen: vergelijk vóór je een door AI verwerkt bestand gebruikt het aantal rijen voor en na, en bewaar altijd het origineel."
    }
   },
   {
@@ -998,87 +1079,6 @@
     "c": "Begrijpen: het zou de eerste keer zijn dat Europa de AI Act inzet tegen grote modelaanbieders. Het vindt hun incidentrapporten onvoldoende.",
     "r": "Nadenken: de AI Act is geen theorie meer, hij wordt toegepast. De tools van je kmo worden beter gecontroleerd, en hun voorwaarden kunnen veranderen.",
     "a": "Algemene kennis: niets te doen."
-   }
-  },
-  {
-   "id": "n20261207a",
-   "d": "2026-12-03",
-   "s": "business",
-   "imp": 2,
-   "t": "Chiffrement : les géants de l'IA poussent à passer au « post-quantique »",
-   "sum": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI et d'autres soutiennent l'appel des autorités américaines à adopter vite un chiffrement résistant aux futures attaques. Selon la NSA, les progrès de l'IA ne menacent pas encore le chiffrement actuel de façon immédiate.",
-   "c": "Comprendre : le chiffrement protège tes mails, ton site et tes paiements. Les grandes entreprises veulent le remplacer plus tôt que prévu par de nouvelles normes (NIST). L'UE vise fin 2030 pour les systèmes à haut risque.",
-   "r": "Réfléchir : pour une PME, pas de panique. Selon le centre de cybersécurité britannique, des appareils modernes tenus à jour recevront ces protections via les mises à jour des fournisseurs.",
-   "a": "Agir : active les mises à jour automatiques sur tous tes appareils et logiciels, et demande à ton prestataire informatique son plan « post-quantique ».",
-   "url": "https://www.itv.com/news/2026-12-03/openai-anthropic-and-google-back-us-push-to-tighten-digital-security-standards",
-   "src": "ITV News (AP) / OpenAI",
-   "en": {
-    "t": "Encryption: AI giants push for a fast switch to post-quantum",
-    "sum": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others back the US authorities' call to adopt encryption that resists future attacks quickly. According to the NSA, AI progress does not yet pose an immediate threat to current encryption.",
-    "c": "Understand: encryption protects your emails, website and payments. Big companies want to replace it sooner with new standards (NIST). The EU targets end of 2030 for high-risk systems.",
-    "r": "Think: for an SME, no need to panic. According to the UK cyber security centre, modern devices kept up to date will get these protections through vendor updates.",
-    "a": "Act: turn on automatic updates on all your devices and software, and ask your IT provider about their post-quantum plan."
-   },
-   "nl": {
-    "t": "Versleuteling: AI-reuzen willen snel over naar post-kwantum",
-    "sum": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI en anderen steunen de oproep van de Amerikaanse overheid om snel versleuteling in te voeren die bestand is tegen toekomstige aanvallen. Volgens de NSA vormt AI nog geen directe bedreiging voor de huidige versleuteling.",
-    "c": "Begrijpen: versleuteling beschermt je mails, je website en je betalingen. Grote bedrijven willen ze sneller vervangen door nieuwe normen (NIST). De EU mikt op eind 2030 voor systemen met een hoog risico.",
-    "r": "Nadenken: voor een kmo is er geen reden tot paniek. Volgens het Britse cyberveiligheidscentrum krijgen moderne, bijgewerkte toestellen die bescherming via updates van de leveranciers.",
-    "a": "Doen: zet automatische updates aan op al je toestellen en software, en vraag je IT-leverancier naar zijn post-kwantumplan."
-   }
-  },
-  {
-   "id": "n20261206c",
-   "d": "2026-12-03",
-   "s": "microsoft",
-   "imp": 2,
-   "t": "Copilot Business s'achète maintenant sans abonnement Microsoft 365",
-   "sum": "Microsoft vend un forfait Microsoft 365 Copilot Business seul, sans la suite Microsoft 365. Il coûte 21 $ par utilisateur et par mois avec engagement d'un an, 18 $ en promotion de lancement.",
-   "c": "Comprendre : avant, il fallait déjà payer Microsoft 365 pour ajouter Copilot. Le forfait donne accès à des modèles d'OpenAI et d'Anthropic. Microsoft affirme qu'il coûte moins cher que ChatGPT Enterprise ou Claude Enterprise.",
-   "r": "Réfléchir : une PME sur Google Workspace ou sans suite bureautique peut maintenant tester Copilot seul. Les économies annoncées viennent de Microsoft, compare toi-même.",
-   "a": "Agir : si tu hésites entre Copilot, ChatGPT et Claude pour ton équipe, compare le prix par personne et les fonctions dont tu as vraiment besoin avant de signer un an.",
-   "url": "https://www.techradar.com/pro/microsoft-will-now-sell-business-copilot-without-you-needing-a-microsoft-365-subscription",
-   "src": "TechRadar",
-   "en": {
-    "t": "Copilot Business can now be bought without a Microsoft 365 subscription",
-    "sum": "Microsoft sells a standalone Microsoft 365 Copilot Business plan, without the Microsoft 365 suite. It costs $21 per user per month on a one-year commitment, $18 with the launch promotion.",
-    "c": "Understand: before, you had to pay for Microsoft 365 to add Copilot. The plan gives access to OpenAI and Anthropic models. Microsoft claims it is cheaper than ChatGPT Enterprise or Claude Enterprise.",
-    "r": "Reflect: an SME on Google Workspace or with no office suite can now try Copilot alone. The claimed savings come from Microsoft, so compare yourself.",
-    "a": "Act: if you are choosing between Copilot, ChatGPT and Claude for your team, compare price per person and the features you really need before signing for a year."
-   },
-   "nl": {
-    "t": "Copilot Business nu te koop zonder Microsoft 365-abonnement",
-    "sum": "Microsoft verkoopt een los Microsoft 365 Copilot Business-abonnement, zonder de Microsoft 365-suite. Het kost 21 dollar per gebruiker per maand bij een jaarcontract, 18 dollar met de lanceringspromotie.",
-    "c": "Begrijpen: vroeger moest je al voor Microsoft 365 betalen om Copilot toe te voegen. Het abonnement geeft toegang tot modellen van OpenAI en Anthropic. Microsoft beweert dat het goedkoper is dan ChatGPT Enterprise of Claude Enterprise.",
-    "r": "Nadenken: een kmo op Google Workspace of zonder kantoorsuite kan Copilot nu apart testen. De beloofde besparingen komen van Microsoft zelf, vergelijk dus zelf.",
-    "a": "Doen: twijfel je tussen Copilot, ChatGPT en Claude voor je team? Vergelijk de prijs per persoon en de functies die je echt nodig hebt voor je een jaar tekent."
-   }
-  },
-  {
-   "id": "n20261206b",
-   "d": "2026-12-03",
-   "s": "business",
-   "imp": 2,
-   "t": "Statbel : une entreprise belge sur deux utilise l'IA",
-   "sum": "Selon Statbel, 50,3 % des entreprises belges d'au moins 10 personnes utilisent l'IA en 2026, contre 34,5 % en 2025. Chez les 2 à 9 personnes, c'est 31,7 %.",
-   "c": "Comprendre : l'usage a bondi en un an dans toutes les tailles d'entreprise. L'analyse de textes écrits est l'usage le plus courant.",
-   "r": "Réfléchir : tes concurrents s'y mettent. Si ta PME n'utilise pas encore l'IA, l'écart se creuse vite, surtout pour les tâches de texte.",
-   "a": "Agir : choisis une tâche de texte répétitive (e-mails, résumés, devis) et teste un outil IA dessus pendant deux semaines.",
-   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/une-entreprise-belge-sur-deux-utilise-lintelligence-artificielle-P7DZLOH76VERFI4AVEUT5HVNQ4/",
-   "src": "DH / Belga (chiffres Statbel)",
-   "en": {
-    "t": "Statbel: one in two Belgian companies uses AI",
-    "sum": "According to Statbel, 50.3% of Belgian companies with at least 10 staff use AI in 2026, up from 34.5% in 2025. Among firms with 2 to 9 staff, it is 31.7%.",
-    "c": "Understand: use jumped in one year across all company sizes. Analysing written text is the most common use.",
-    "r": "Reflect: your competitors are getting started. If your SME does not use AI yet, the gap is growing fast, especially for text tasks.",
-    "a": "Act: pick one repetitive text task (emails, summaries, quotes) and test an AI tool on it for two weeks."
-   },
-   "nl": {
-    "t": "Statbel: één op twee Belgische bedrijven gebruikt AI",
-    "sum": "Volgens Statbel gebruikt 50,3 % van de Belgische bedrijven met minstens 10 werknemers AI in 2026, tegenover 34,5 % in 2025. Bij bedrijven met 2 tot 9 werknemers is dat 31,7 %.",
-    "c": "Begrijpen: het gebruik steeg op één jaar in alle bedrijfsgroottes. Geschreven tekst analyseren is het meest voorkomende gebruik.",
-    "r": "Nadenken: je concurrenten beginnen eraan. Gebruikt je kmo nog geen AI, dan groeit de achterstand snel, vooral bij teksttaken.",
-    "a": "Doen: kies één repetitieve teksttaak (e-mails, samenvattingen, offertes) en test er twee weken een AI-tool op."
    }
   }
  ]
