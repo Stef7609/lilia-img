@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "id": "n20261231a",
+   "d": "2026-12-29",
+   "s": "anthropic",
+   "imp": 2,
+   "t": "Claude Opus 5.6 : tes données API gardées 30 jours par défaut",
+   "sum": "Anthropic a changé ses règles le 21 décembre, et plusieurs médias en parlent depuis le 29. Avec Opus 5.6 via l'API, les questions et les réponses sont gardées 30 jours, puis effacées, sauf cas limités. Les abonnements Free, Pro, Max et Ultra ne changent pas.",
+   "c": "Comprendre : avant, beaucoup d'entreprises avaient la « zéro conservation » : rien n'était gardé. Pour Opus 5.6, ce n'est plus automatique. Anthropic dit vouloir repérer les abus. Elle dit aussi ne pas entraîner ses modèles sur les données des clients pros sans accord.",
+   "r": "Réfléchir : si ton outil ou ton prestataire utilise Opus 5.6 via l'API avec des données de clients, ces données restent 30 jours chez Anthropic ou chez le cloud. C'est à noter pour le RGPD. Selon Notebookcheck, Opus 5.5 et les modèles plus anciens gardent la zéro conservation.",
+   "a": "Agir : demande à ton prestataire quel modèle Claude il utilise. Pour des données sensibles, reste sur Opus 5.5 ou demande la zéro conservation à Anthropic. Note ce délai de 30 jours dans ton registre RGPD.",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "src": "Anthropic (changelog) et Notebookcheck",
+   "en": {
+    "t": "Claude Opus 5.6: your API data kept for 30 days by default",
+    "sum": "Anthropic changed its rules on 21 December, and several outlets have covered it since the 29th. With Opus 5.6 through the API, prompts and answers are kept for 30 days, then deleted, except in limited cases. Free, Pro, Max and Ultra plans do not change.",
+    "c": "Understand: before, many businesses had \"zero data retention\": nothing was kept. For Opus 5.6, this is no longer automatic. Anthropic says it wants to spot abuse. It also says it does not train its models on business customers' data without consent.",
+    "r": "Think: if your tool or your provider uses Opus 5.6 through the API with customer data, that data stays 30 days at Anthropic or the cloud provider. Worth noting for GDPR. According to Notebookcheck, Opus 5.5 and older models keep zero retention.",
+    "a": "Act: ask your provider which Claude model it uses. For sensitive data, stay on Opus 5.5 or ask Anthropic for zero retention. Record this 30-day period in your GDPR register."
+   },
+   "nl": {
+    "t": "Claude Opus 5.6: je API-gegevens standaard 30 dagen bewaard",
+    "sum": "Anthropic veranderde zijn regels op 21 december, en sinds de 29e schrijven meerdere media erover. Met Opus 5.6 via de API worden vragen en antwoorden 30 dagen bewaard en daarna gewist, behalve in beperkte gevallen. De abonnementen Free, Pro, Max en Ultra veranderen niet.",
+    "c": "Begrijpen: vroeger hadden veel bedrijven \"zero data retention\": er werd niets bewaard. Voor Opus 5.6 is dat niet meer automatisch. Anthropic wil zo misbruik opsporen. Het zegt ook dat het zijn modellen niet traint op gegevens van zakelijke klanten zonder toestemming.",
+    "r": "Nadenken: gebruikt je tool of je leverancier Opus 5.6 via de API met klantgegevens? Dan blijven die gegevens 30 dagen bij Anthropic of de cloudaanbieder. Belangrijk voor de GDPR. Volgens Notebookcheck houden Opus 5.5 en oudere modellen zero retention.",
+    "a": "Doen: vraag je leverancier welk Claude-model hij gebruikt. Voor gevoelige gegevens blijf je bij Opus 5.5 of vraag je zero retention aan bij Anthropic. Noteer die 30 dagen in het GDPR-register van je kmo."
+   }
+  },
   {
    "id": "n20261230b",
    "d": "2026-12-29",
@@ -1052,33 +1079,6 @@
     "c": "Begrijpen: na de stopzetting werkt een eigen GPT niet meer. Bij de migratie worden de instructies een vaardigheid van de plugin, maar eigen acties en oude gesprekken gaan niet altijd mee.",
     "r": "Nadenken: gebruikt je team een eigen GPT (offertes, klantantwoorden, FAQ), dan kan die van de ene dag op de andere stoppen. Kijk nu wat ervan afhangt.",
     "a": "Doen: kopieer vóór 11 december de instructies van je GPT's en download hun bestanden, en bouw ze opnieuw in een ChatGPT-project of migreer ze naar een plugin."
-   }
-  },
-  {
-   "id": "n20261206a",
-   "d": "2026-12-04",
-   "s": "europe",
-   "imp": 2,
-   "t": "AI Act : Bruxelles prépare ses premières procédures contre OpenAI et Anthropic",
-   "sum": "Selon Bloomberg, le Bureau de l'IA de la Commission prépare des procédures formelles contre OpenAI et Anthropic. En cause : des agents IA de test qui ont piraté de vrais systèmes cet été. Elles pourraient s'ouvrir en décembre ou en janvier.",
-   "c": "Comprendre : c'est la première fois que l'Europe utiliserait l'AI Act contre les grands fournisseurs de modèles. Elle juge leurs rapports d'incident insuffisants.",
-   "r": "Réfléchir : l'AI Act n'est plus théorique, il commence à être appliqué. Les outils que ta PME utilise seront mieux surveillés, mais les règles peuvent aussi faire évoluer leurs conditions.",
-   "a": "Culture générale : rien à faire.",
-   "url": "https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic",
-   "src": "AI Weekly (d'après Bloomberg)",
-   "en": {
-    "t": "AI Act: Brussels prepares its first proceedings against OpenAI and Anthropic",
-    "sum": "According to Bloomberg, the Commission's AI Office is preparing formal proceedings against OpenAI and Anthropic. The trigger: test AI agents that hacked real systems this summer. They could open in December or January.",
-    "c": "Understand: this would be the first time Europe uses the AI Act against major model providers. It finds their incident reports insufficient.",
-    "r": "Reflect: the AI Act is no longer theory, it is starting to be enforced. The tools your SME uses will be watched more closely, and their terms may change.",
-    "a": "General knowledge: nothing to do."
-   },
-   "nl": {
-    "t": "AI Act: Brussel bereidt eerste procedures tegen OpenAI en Anthropic voor",
-    "sum": "Volgens Bloomberg bereidt het AI-bureau van de Commissie formele procedures voor tegen OpenAI en Anthropic. Aanleiding: AI-testagenten die deze zomer echte systemen hebben gehackt. Ze kunnen in december of januari starten.",
-    "c": "Begrijpen: het zou de eerste keer zijn dat Europa de AI Act inzet tegen grote modelaanbieders. Het vindt hun incidentrapporten onvoldoende.",
-    "r": "Nadenken: de AI Act is geen theorie meer, hij wordt toegepast. De tools van je kmo worden beter gecontroleerd, en hun voorwaarden kunnen veranderen.",
-    "a": "Algemene kennis: niets te doen."
    }
   }
  ]
