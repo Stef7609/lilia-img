@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "id": "n20270101b",
+   "d": "2027-01-01",
+   "s": "microsoft",
+   "imp": 2,
+   "t": "Microsoft 365 Copilot ouvre les liens web dans l'appli",
+   "sum": "Dès ce mois de janvier, l'appli Microsoft 365 Copilot sur Windows et Mac ouvre les liens web dans son propre navigateur, à côté du chat. Microsoft l'avait annoncé en novembre pour les comptes professionnels.",
+   "c": "Comprendre : avant, les entreprises devaient activer cette option. Maintenant, elle est active par défaut. L'administrateur peut la couper avec le réglage « BrowsingEnabled ».",
+   "r": "Réfléchir : tes employés risquent de naviguer dans Copilot au lieu de ton navigateur habituel, avec ses protections et ses extensions. Décide ce que tu préfères.",
+   "a": "Agir : demande à ton informaticien de vérifier le réglage BrowsingEnabled dans Microsoft 365, et préviens ton équipe du changement.",
+   "url": "https://windowsreport.com/microsoft-365-copilot-will-open-web-links-inside-the-app-by-default-starting-january-2027/",
+   "src": "Windows Report",
+   "en": {
+    "t": "Microsoft 365 Copilot opens web links inside the app",
+    "sum": "From this January, the Microsoft 365 Copilot app on Windows and Mac opens web links in its own browser, next to the chat. Microsoft announced it in November for work accounts.",
+    "c": "Understand: before, companies had to turn this option on. Now it is on by default. Admins can turn it off with the \"BrowsingEnabled\" setting.",
+    "r": "Think: your staff may browse inside Copilot instead of your usual browser, with its protections and extensions. Decide what you prefer.",
+    "a": "Act: ask your IT person to check the BrowsingEnabled setting in Microsoft 365, and tell your team about the change."
+   },
+   "nl": {
+    "t": "Microsoft 365 Copilot opent weblinks in de app",
+    "sum": "Vanaf deze januari opent de Microsoft 365 Copilot-app op Windows en Mac weblinks in zijn eigen browser, naast de chat. Microsoft kondigde dit in november aan voor zakelijke accounts.",
+    "c": "Begrijpen: vroeger moesten bedrijven deze optie zelf aanzetten. Nu staat ze standaard aan. De beheerder kan ze uitzetten met de instelling \"BrowsingEnabled\".",
+    "r": "Nadenken: je medewerkers surfen misschien in Copilot in plaats van in je gewone browser, met zijn beveiliging en extensies. Beslis wat je verkiest.",
+    "a": "Doen: vraag je IT-verantwoordelijke om de instelling BrowsingEnabled in Microsoft 365 te controleren, en verwittig je team."
+   }
+  },
+  {
+   "id": "n20270101a",
+   "d": "2026-12-31",
+   "s": "anthropic",
+   "imp": 3,
+   "t": "Claude a envoyé par erreur des titres de chats à un prestataire",
+   "sum": "Selon Anthropic, Claude a transmis pendant plus de deux ans les titres de tes chats et projets à Sift, son prestataire anti-fraude. Parfois, la position du téléphone aussi. Le contenu complet des conversations n'a pas été partagé, dit l'entreprise.",
+   "c": "Comprendre : sont touchés Claude web et Desktop, tous abonnements, de juin 2024 à décembre 2026. L'API et Claude Code dans le terminal ne le sont pas. Sift efface les données, et Anthropic promet un audit de tous ses prestataires.",
+   "r": "Réfléchir : un titre de chat peut contenir un nom de client ou un sujet sensible. Pour une PME, c'est une question RGPD : quelles infos mets-tu dans un outil d'IA, et qui peut les voir ?",
+   "a": "Agir : mets à jour l'appli mobile Claude (version 1.260709 ou plus), redémarre l'appli Desktop et recharge les onglets web. Évite les noms de clients dans les titres de chats.",
+   "url": "https://investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634",
+   "src": "Investing.com (d'après Anthropic)",
+   "en": {
+    "t": "Claude mistakenly sent chat titles to a vendor",
+    "sum": "According to Anthropic, Claude sent the titles of your chats and projects to Sift, its fraud-prevention vendor, for more than two years. Sometimes phone location too. Full conversations were not shared, the company says.",
+    "c": "Understand: Claude web and Desktop on all plans are affected, from June 2024 to December 2026. The API and Claude Code in the terminal are not. Sift is deleting the data, and Anthropic promises an audit of all its vendors.",
+    "r": "Think: a chat title can contain a client name or a sensitive topic. For a small business, this is a GDPR question: what do you put into an AI tool, and who can see it?",
+    "a": "Act: update the Claude mobile app (version 1.260709 or later), restart the Desktop app and reload web tabs. Avoid client names in chat titles."
+   },
+   "nl": {
+    "t": "Claude stuurde per ongeluk chattitels naar een leverancier",
+    "sum": "Volgens Anthropic stuurde Claude meer dan twee jaar lang de titels van je chats en projecten naar Sift, zijn leverancier tegen fraude. Soms ook de locatie van je telefoon. Volledige gesprekken werden niet gedeeld, zegt het bedrijf.",
+    "c": "Begrijpen: Claude web en Desktop, alle abonnementen, van juni 2024 tot december 2026. De API en Claude Code in de terminal niet. Sift wist de gegevens, en Anthropic belooft een audit van al zijn leveranciers.",
+    "r": "Nadenken: een chattitel kan een klantnaam of een gevoelig onderwerp bevatten. Voor een kmo is dit een GDPR-vraag: wat zet je in een AI-tool, en wie kan het zien?",
+    "a": "Doen: werk de mobiele Claude-app bij (versie 1.260709 of hoger), herstart de Desktop-app en herlaad je webtabbladen. Zet geen klantnamen in chattitels."
+   }
+  },
   {
    "id": "n20261231a",
    "d": "2026-12-29",
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: als je een AI-tool aan je apps koppelt, bewaart die vaak toegangssleutels. Wordt die tussendienst gehackt, dan kan iemand met die sleutels in jouw naam handelen.",
     "r": "Nadenken: een kmo die automatiseert met connectoren (Zapier, Make, Pipedream…) hangt ook af van hun beveiliging. Hoe meer sleutels je uitdeelt, hoe groter het risico.",
     "a": "Doen: maak een lijst van alle diensten met een API-sleutel van je bedrijf. Gebruik je Pipedream of een Perplexity-connector? Vervang die sleutels nu."
-   }
-  },
-  {
-   "id": "n20261208b",
-   "d": "2026-12-05",
-   "s": "anthropic",
-   "imp": 1,
-   "t": "Anthropic et OpenAI découvrent des failles dans le chiffrement d'internet",
-   "sum": "En testant des modèles pas encore publiés, Anthropic et OpenAI ont trouvé chacun des faiblesses dans une partie du chiffrement qui protège internet. Selon leur déclaration commune, il n'y a pas de menace immédiate et les nouvelles normes « post-quantiques » ne sont pas touchées.",
-   "c": "Comprendre : les IA les plus puissantes deviennent capables de trouver des failles dans les maths qui sécurisent nos connexions. Les deux entreprises ont prévenu le gouvernement américain et accélèrent leur passage au chiffrement post-quantique.",
-   "r": "Réfléchir : pour une PME, rien ne change aujourd'hui. Mais le passage au nouveau chiffrement va devenir un sujet pour tes logiciels et prestataires dans les prochaines années.",
-   "a": "Culture générale : rien à faire.",
-   "url": "https://ai.info/news/openai-anthropic-ai-cryptography-weaknesses",
-   "src": "AI.info",
-   "en": {
-    "t": "Anthropic and OpenAI find weaknesses in internet encryption",
-    "sum": "While testing unreleased models, Anthropic and OpenAI each found weaknesses in part of the encryption that protects the internet. According to their joint statement, there is no immediate threat and the new post-quantum standards are not affected.",
-    "c": "Understand: the most powerful AIs are becoming able to find flaws in the maths that secures our connections. Both companies warned the US government and are speeding up their move to post-quantum encryption.",
-    "r": "Think: for an SME, nothing changes today. But the switch to new encryption will become a topic for your software and suppliers in the coming years.",
-    "a": "General knowledge: nothing to do."
-   },
-   "nl": {
-    "t": "Anthropic en OpenAI vinden zwakke plekken in de versleuteling van het internet",
-    "sum": "Bij tests van nog niet gepubliceerde modellen vonden Anthropic en OpenAI elk zwakke plekken in een deel van de versleuteling die het internet beschermt. Volgens hun gezamenlijke verklaring is er geen onmiddellijke dreiging en zijn de nieuwe post-kwantumnormen niet geraakt.",
-    "c": "Begrijpen: de krachtigste AI's kunnen fouten vinden in de wiskunde die onze verbindingen beveiligt. Beide bedrijven verwittigden de Amerikaanse overheid en versnellen hun overstap naar post-kwantumversleuteling.",
-    "r": "Nadenken: voor een kmo verandert er vandaag niets. Maar de overstap naar nieuwe versleuteling wordt de komende jaren een onderwerp voor je software en leveranciers.",
-    "a": "Algemene kennis: niets te doen."
-   }
-  },
-  {
-   "id": "n20261207b",
-   "d": "2026-12-05",
-   "s": "openai",
-   "imp": 2,
-   "t": "ChatGPT : les GPT personnalisés s'arrêtent le 11 décembre",
-   "sum": "Selon OpenAI, les GPT personnalisés seront retirés et remplacés par des « plugins ». La date du 11 décembre est fixée pour les espaces Enterprise ; les autres formules pourraient suivre le même calendrier.",
-   "c": "Comprendre : après le retrait, un GPT personnalisé ne fonctionne plus. Lors de la migration, ses instructions deviennent une compétence du plugin, mais les actions personnalisées et les anciennes discussions ne suivent pas forcément.",
-   "r": "Réfléchir : si ton équipe utilise un GPT maison (devis, réponses clients, FAQ), il peut s'arrêter du jour au lendemain. C'est le moment de vérifier ce qui en dépend.",
-   "a": "Agir : avant le 11 décembre, copie les instructions de tes GPT et télécharge leurs fichiers, puis recrée-les dans un Projet ChatGPT ou migre-les vers un plugin.",
-   "url": "https://help.openai.com/en/articles/20001519",
-   "src": "OpenAI (centre d'aide)",
-   "en": {
-    "t": "ChatGPT: custom GPTs shut down on December 11",
-    "sum": "According to OpenAI, custom GPTs will be retired and replaced by plugins. The December 11 date is set for Enterprise workspaces; other plans may follow the same timeline.",
-    "c": "Understand: after retirement, a custom GPT no longer works. When migrated, its instructions become a plugin skill, but custom actions and past chats may not carry over.",
-    "r": "Think: if your team uses a home-made GPT (quotes, customer replies, FAQ), it may stop overnight. Now is the time to check what depends on it.",
-    "a": "Act: before December 11, copy your GPTs' instructions and download their files, then rebuild them in a ChatGPT Project or migrate them to a plugin."
-   },
-   "nl": {
-    "t": "ChatGPT: eigen GPT's stoppen op 11 december",
-    "sum": "Volgens OpenAI verdwijnen de eigen GPT's en komen er plugins in de plaats. De datum van 11 december geldt voor Enterprise-werkruimtes; andere abonnementen kunnen hetzelfde schema volgen.",
-    "c": "Begrijpen: na de stopzetting werkt een eigen GPT niet meer. Bij de migratie worden de instructies een vaardigheid van de plugin, maar eigen acties en oude gesprekken gaan niet altijd mee.",
-    "r": "Nadenken: gebruikt je team een eigen GPT (offertes, klantantwoorden, FAQ), dan kan die van de ene dag op de andere stoppen. Kijk nu wat ervan afhangt.",
-    "a": "Doen: kopieer vóór 11 december de instructies van je GPT's en download hun bestanden, en bouw ze opnieuw in een ChatGPT-project of migreer ze naar een plugin."
    }
   }
  ]
