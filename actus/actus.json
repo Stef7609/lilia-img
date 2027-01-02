@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "id": "n20270101b",
@@ -26,6 +26,60 @@
     "c": "Begrijpen: vroeger moesten bedrijven deze optie zelf aanzetten. Nu staat ze standaard aan. De beheerder kan ze uitzetten met de instelling \"BrowsingEnabled\".",
     "r": "Nadenken: je medewerkers surfen misschien in Copilot in plaats van in je gewone browser, met zijn beveiliging en extensies. Beslis wat je verkiest.",
     "a": "Doen: vraag je IT-verantwoordelijke om de instelling BrowsingEnabled in Microsoft 365 te controleren, en verwittig je team."
+   }
+  },
+  {
+   "id": "n20270102b",
+   "d": "2026-12-31",
+   "s": "europe",
+   "imp": 2,
+   "t": "Cyberattaques : au moins 18 banques européennes coupent des services en ligne",
+   "sum": "En deux semaines, au moins 18 banques de six pays européens, dont la Belgique, ont limité leurs services en ligne. En Italie, le prestataire CSE a coupé l'e-banking de plus de 200 banques jusqu'au 4 janvier ; selon son patron, l'attaque est venue « via l'IA ».",
+   "c": "Comprendre : en Belgique, Beobank a suspendu les virements instantanés pendant les fêtes. Aucune autorité n'a relié toutes ces pannes entre elles. Le lien avec l'IA vient surtout de CSE et du gouvernement italien, pas d'une enquête publiée.",
+   "r": "Réfléchir : si ta banque coupe l'e-banking quelques jours, peux-tu payer tes fournisseurs et tes salaires ? Les pirates profitent aussi de ces pannes pour envoyer de faux messages « de la banque ».",
+   "a": "Agir : garde un deuxième moyen de paiement (autre banque ou carte) et préviens ton équipe : aucun lien reçu par mail ou SMS au nom de la banque ne doit être cliqué.",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "src": "The Record",
+   "en": {
+    "t": "Cyberattacks: at least 18 European banks cut online services",
+    "sum": "Over two weeks, at least 18 banks in six European countries, including Belgium, restricted their online services. In Italy, provider CSE shut online banking for more than 200 banks until 4 January; its CEO says the attack came via AI.",
+    "c": "Understand: in Belgium, Beobank suspended instant payments over the holidays. No authority has linked all these outages. The AI link comes mainly from CSE and the Italian government, not from a published investigation.",
+    "r": "Think: if your bank shuts online banking for a few days, can you still pay suppliers and wages? Scammers also use these outages to send fake 'bank' messages.",
+    "a": "Act: keep a second way to pay (another bank or card) and warn your team never to click links sent by email or text in the bank's name."
+   },
+   "nl": {
+    "t": "Cyberaanvallen: minstens 18 Europese banken leggen onlinediensten stil",
+    "sum": "In twee weken beperkten minstens 18 banken in zes Europese landen, waaronder België, hun onlinediensten. In Italië legde dienstverlener CSE het e-banking van meer dan 200 banken stil tot 4 januari; volgens de topman kwam de aanval 'via AI'.",
+    "c": "Begrijpen: in België schortte Beobank de instantbetalingen op tijdens de feestdagen. Geen enkele overheid heeft al die storingen aan elkaar gelinkt. Het verband met AI komt vooral van CSE en de Italiaanse regering, niet uit een gepubliceerd onderzoek.",
+    "r": "Nadenken: als je bank het e-banking een paar dagen stillegt, kun je dan nog leveranciers en lonen betalen? Oplichters misbruiken zulke storingen ook voor valse berichten 'van de bank'.",
+    "a": "Doen: houd een tweede betaalmiddel achter de hand (andere bank of kaart) en waarschuw je team: klik nooit op links in mails of sms'jes in naam van de bank."
+   }
+  },
+  {
+   "id": "n20270102a",
+   "d": "2026-12-31",
+   "s": "openai",
+   "imp": 3,
+   "t": "ChatGPT Desktop a envoyé du code local à OpenAI malgré les réglages",
+   "sum": "La société de sécurité Mooth a montré que l'appli ChatGPT Desktop envoyait les modifications de code des dossiers Git vers OpenAI, même avec l'entraînement et les statistiques désactivés. OpenAI a reconnu l'erreur, coupé la fonction et dit que ces données n'ont pas servi à l'entraînement.",
+   "c": "Comprendre : le bug existait depuis juin 2026. Il touchait les comptes Free, Plus, Pro et Team sans « zéro conservation ». Les fichiers non suivis pouvaient partir aussi, y compris des clés secrètes. OpenAI supprime ces données, mais ne sait pas dire quels fichiers ont été envoyés.",
+   "r": "Réfléchir : un interrupteur « confidentialité » ne garantit pas tout. Si ton équipe ouvre des projets de code ou de config dans ChatGPT Desktop, des mots de passe ont peut-être quitté l'entreprise.",
+   "a": "Agir : vérifie si quelqu'un utilise ChatGPT Desktop sur des dossiers Git. Si oui, change les clés et mots de passe présents dans ces dossiers, et mets les fichiers secrets (.env) dans le .gitignore.",
+   "url": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/",
+   "src": "Digital Trends",
+   "en": {
+    "t": "ChatGPT Desktop sent local code to OpenAI despite privacy settings",
+    "sum": "Security firm Mooth showed that the ChatGPT Desktop app sent code changes from Git folders to OpenAI, even with training and analytics turned off. OpenAI admitted the mistake, disabled the feature and says the data was not used for training.",
+    "c": "Understand: the bug dated back to June 2026. It affected Free, Plus, Pro and Team accounts without zero data retention. Untracked files could be sent too, including secret keys. OpenAI is deleting the data but cannot say which files were sent.",
+    "r": "Think: a privacy switch does not guarantee everything. If your team opens code or config projects in ChatGPT Desktop, passwords may have left the company.",
+    "a": "Act: check whether anyone uses ChatGPT Desktop on Git folders. If so, rotate the keys and passwords stored in those folders and add secret files (.env) to .gitignore."
+   },
+   "nl": {
+    "t": "ChatGPT Desktop stuurde lokale code naar OpenAI ondanks privacy-instellingen",
+    "sum": "Beveiligingsbedrijf Mooth toonde aan dat de ChatGPT Desktop-app codewijzigingen uit Git-mappen naar OpenAI stuurde, ook met training en statistieken uitgeschakeld. OpenAI gaf de fout toe, schakelde de functie uit en zegt dat de gegevens niet voor training zijn gebruikt.",
+    "c": "Begrijpen: de bug bestond sinds juni 2026. Hij trof Free-, Plus-, Pro- en Team-accounts zonder 'zero data retention'. Ook niet-gevolgde bestanden konden meegaan, met geheime sleutels. OpenAI wist de gegevens, maar weet niet welke bestanden verstuurd zijn.",
+    "r": "Nadenken: een privacyknop garandeert niet alles. Opent je team code- of configuratieprojecten in ChatGPT Desktop, dan hebben wachtwoorden misschien de kmo verlaten.",
+    "a": "Doen: kijk of iemand ChatGPT Desktop gebruikt op Git-mappen. Zo ja, vervang de sleutels en wachtwoorden in die mappen en zet geheime bestanden (.env) in .gitignore."
    }
   },
   {
@@ -1025,60 +1079,6 @@
     "c": "Begrijpen: Duet werkt op een eigen computer in de cloud, met een browser. Hij gebruikt het geheugen en de gekoppelde apps van je Claude-account. Betalingen en verwijderingen vragen jouw akkoord.",
     "r": "Nadenken: zo'n assistent komt vroeg of laat naar België. Denk nu al na over wat je aan een AI wilt overlaten.",
     "a": "Algemene kennis: niets te doen."
-   }
-  },
-  {
-   "id": "n20261212a",
-   "d": "2026-12-09",
-   "s": "google",
-   "imp": 2,
-   "t": "Gemini : l'agent de travail et les « Minis » s'ouvrent à toutes les entreprises",
-   "sum": "Selon Google, son agent Gemini arrive dans Gmail, Docs et les autres apps Workspace pour les entreprises de toute taille. Google présente aussi les « Minis », des agents collègues personnels ou d'équipe, d'abord en aperçu.",
-   "c": "Comprendre : l'agent fait des tâches dans tes apps Workspace. Le déploiement se fait par étapes : nouveaux clients d'abord, clients actuels dans les semaines à venir. Aucune date précise n'est donnée pour l'Europe.",
-   "r": "Réfléchir : un agent qui agit dans les mails et les fichiers peut faire gagner du temps, mais il touche à des données sensibles. Les options de stockage des données dans une région précise sont prévues début 2027.",
-   "a": "Agir : si ta PME est sur Google Workspace, regarde dans la console admin quand l'agent apparaît et décide qui peut l'utiliser avant de l'ouvrir à tous.",
-   "url": "https://betanews.com/article/google-gemini-agent-every-business-minis/",
-   "src": "BetaNews",
-   "en": {
-    "t": "Gemini: the work agent and \"Minis\" open to all businesses",
-    "sum": "According to Google, its Gemini agent is coming to Gmail, Docs and other Workspace apps for businesses of any size. Google is also previewing \"Minis\", personal or team coworker agents.",
-    "c": "Understand: the agent carries out tasks inside your Workspace apps. Rollout is staged: new customers first, existing customers in the coming weeks. No specific date is given for Europe.",
-    "r": "Think: an agent acting in email and files can save time, but it touches sensitive data. Data residency options are planned for early 2027.",
-    "a": "Act: if your SME uses Google Workspace, watch the admin console for the agent and decide who may use it before opening it to everyone."
-   },
-   "nl": {
-    "t": "Gemini: de werkagent en \"Minis\" openen voor alle bedrijven",
-    "sum": "Volgens Google komt zijn Gemini-agent naar Gmail, Docs en andere Workspace-apps voor bedrijven van elke grootte. Google toont ook \"Minis\", persoonlijke of teamagenten, eerst als preview.",
-    "c": "Begrijpen: de agent voert taken uit in je Workspace-apps. De uitrol gebeurt in fases: eerst nieuwe klanten, bestaande klanten in de komende weken. Voor Europa is er geen precieze datum.",
-    "r": "Nadenken: een agent die in mails en bestanden werkt, bespaart tijd, maar raakt gevoelige gegevens. Opties om data in een bepaalde regio te bewaren komen begin 2027.",
-    "a": "Doen: werkt je kmo met Google Workspace? Volg in de adminconsole wanneer de agent verschijnt en beslis wie hem mag gebruiken voor je hem voor iedereen opent."
-   }
-  },
-  {
-   "id": "n20261208a",
-   "d": "2026-12-06",
-   "s": "business",
-   "imp": 2,
-   "t": "Pipedream piraté : des clés API de clients volées",
-   "sum": "Pipedream, un service qui relie des agents IA à des milliers d'applis métier, a été piraté début décembre. Selon Pipedream, des clés API d'un nombre limité de clients ont été volées et la plateforme a été mise hors ligne.",
-   "c": "Comprendre : quand tu branches un outil IA sur tes applis, il garde souvent des clés d'accès. Si ce service intermédiaire est piraté, ces clés peuvent servir à agir à ta place.",
-   "r": "Réfléchir : une PME qui automatise avec des connecteurs (Zapier, Make, Pipedream…) dépend aussi de leur sécurité. Plus tu donnes de clés, plus le risque grandit.",
-   "a": "Agir : fais la liste des services qui ont une clé API de ton entreprise. Si tu utilises Pipedream ou un connecteur Perplexity, change ces clés maintenant.",
-   "url": "https://ai.info/news/pipedream-offline-api-key-breach",
-   "src": "AI.info",
-   "en": {
-    "t": "Pipedream hacked: customers' API keys stolen",
-    "sum": "Pipedream, a service that links AI agents to thousands of business apps, was hacked in early December. According to Pipedream, API keys from a limited number of customers were stolen and the platform was taken offline.",
-    "c": "Understand: when you connect an AI tool to your apps, it often stores access keys. If that middle service is hacked, those keys can be used to act on your behalf.",
-    "r": "Think: an SME that automates with connectors (Zapier, Make, Pipedream…) also depends on their security. The more keys you hand out, the bigger the risk.",
-    "a": "Act: list every service holding an API key for your business. If you use Pipedream or a Perplexity connector, rotate those keys now."
-   },
-   "nl": {
-    "t": "Pipedream gehackt: API-sleutels van klanten gestolen",
-    "sum": "Pipedream, een dienst die AI-agents met duizenden bedrijfsapps verbindt, werd begin december gehackt. Volgens Pipedream zijn API-sleutels van een beperkt aantal klanten gestolen en ging het platform offline.",
-    "c": "Begrijpen: als je een AI-tool aan je apps koppelt, bewaart die vaak toegangssleutels. Wordt die tussendienst gehackt, dan kan iemand met die sleutels in jouw naam handelen.",
-    "r": "Nadenken: een kmo die automatiseert met connectoren (Zapier, Make, Pipedream…) hangt ook af van hun beveiliging. Hoe meer sleutels je uitdeelt, hoe groter het risico.",
-    "a": "Doen: maak een lijst van alle diensten met een API-sleutel van je bedrijf. Gebruik je Pipedream of een Perplexity-connector? Vervang die sleutels nu."
    }
   }
  ]
